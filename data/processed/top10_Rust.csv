@@ -1,11 +1,11 @@
 Ranking,Project Name,Stars,Forks,Open Issues,Created At,Last Commit,Size,Description,Language,Repo URL
-1,claw-code,194948,107511,1,31/03/2026,04/11/2026,26.38 MB,"An agent-managed museum exhibit, built in Rust with Gajae-Code / LazyCodex — developed and maintained with no human intervention.",Rust,https://github.com/ultraworkers/claw-code
-2,clash-verge-rev,156549,11250,566,21/11/2023,05/11/2026,86.51 MB,"A modern GUI client based on Tauri, designed to run in Windows, macOS and Linux for tailored proxy experience",Rust,https://github.com/clash-verge-rev/clash-verge-rev
-3,cc-switch,152121,9999,1085,04/08/2025,05/11/2026,110.87 MB,"A cross-platform desktop All-in-One assistant for Claude Code, Codex, OpenCode,DeepSeek Harness and more. Only official website: ccswitch.io",Rust,https://github.com/farion1231/cc-switch
-4,codex,133356,21131,26622,13/04/2025,06/11/2026,720.77 MB,Lightweight coding agent that runs in your terminal,Rust,https://github.com/openai/codex
-5,rustdesk,128337,20368,213,28/09/2020,05/11/2026,86.17 MB,"An open-source remote desktop application designed for self-hosting, as an alternative to TeamViewer.",Rust,https://github.com/rustdesk/rustdesk
-6,rust,121152,17352,12595,16/06/2010,06/11/2026,1015.89 MB,Empowering everyone to build reliable and efficient software.,Rust,https://github.com/rust-lang/rust
-7,tauri,112537,4162,1499,13/07/2019,05/11/2026,110.91 MB,"Build smaller, faster, and more secure desktop and mobile applications with a web frontend.",Rust,https://github.com/tauri-apps/tauri
-8,deno,108850,6584,1694,15/05/2018,29/10/2026,247.68 MB,A modern runtime for JavaScript and TypeScript.,Rust,https://github.com/denoland/deno
-9,impeccable,103963,6159,65,16/11/2025,05/11/2026,877.66 MB,"The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, catch AI slop before it ships.",Rust,https://github.com/pbakaus/impeccable
-10,RuView,102583,13311,569,07/06/2025,06/11/2026,416.54 MB,"π RuView turns commodity WiFi signals into real-time spatial intelligence, vital sign monitoring, and presence detection — all without a single pixel of video.",Rust,https://github.com/ruvnet/RuView
+1,claw-code,194784,107330,3,31/03/2026,10/11/2026,26.80 MB,"An agent-managed museum exhibit, built in Rust with Gajae-Code / LazyCodex — developed and maintained with no human intervention.",Rust,https://github.com/ultraworkers/claw-code
+2,clash-verge-rev,158040,11370,573,21/11/2023,13/11/2026,87.46 MB,"A modern GUI client based on Tauri, designed to run in Windows, macOS and Linux for tailored proxy experience",Rust,https://github.com/clash-verge-rev/clash-verge-rev
+3,cc-switch,153959,10107,943,04/08/2025,12/11/2026,114.79 MB,"A cross-platform desktop All-in-One assistant for Claude Code, Codex, OpenCode,DeepSeek Harness and more. Only official website: ccswitch.io",Rust,https://github.com/farion1231/cc-switch
+4,codex,135053,21417,27471,13/04/2025,13/11/2026,732.08 MB,Lightweight coding agent that runs in your terminal,Rust,https://github.com/openai/codex
+5,rustdesk,129226,20618,216,28/09/2020,12/11/2026,86.48 MB,"An open-source remote desktop application designed for self-hosting, as an alternative to TeamViewer.",Rust,https://github.com/rustdesk/rustdesk
+6,rust,121855,16661,12573,16/06/2010,13/11/2026,1020.94 MB,Empowering everyone to build reliable and efficient software.,Rust,https://github.com/rust-lang/rust
+7,tauri,112856,4218,1510,13/07/2019,12/11/2026,110.83 MB,"Build smaller, faster, and more secure desktop and mobile applications with a web frontend.",Rust,https://github.com/tauri-apps/tauri
+8,impeccable,109003,6493,74,16/11/2025,12/11/2026,883.49 MB,"The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, catch AI slop before it ships.",Rust,https://github.com/pbakaus/impeccable
+9,deno,108871,7249,1728,15/05/2018,29/10/2026,247.68 MB,A modern runtime for JavaScript and TypeScript.,Rust,https://github.com/denoland/deno
+10,RuView,104172,13558,573,07/06/2025,13/11/2026,418.89 MB,"π RuView turns commodity WiFi signals into real-time spatial intelligence, vital sign monitoring, and presence detection — all without a single pixel of video.",Rust,https://github.com/ruvnet/RuView

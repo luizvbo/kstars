@@ -1,11 +1,11 @@
 Ranking,Project Name,Stars,Forks,Open Issues,Created At,Last Commit,Size,Description,Language,Repo URL
-1,anoma,33552,4111,122,02/02/2021,15/06/2026,76.64 MB,Reference implementation of Anoma,Elixir,https://github.com/anoma/anoma
-2,analytics,29781,1934,47,04/12/2018,05/11/2026,698.82 MB,"Open source, privacy-first web analytics. Lightweight, cookie-free Google Analytics alternative. Self-hosted or cloud.",Elixir,https://github.com/plausible/analytics
-3,symphony,27949,2892,0,26/02/2026,15/09/2026,29.90 MB,"Symphony turns project work into isolated, autonomous implementation runs, allowing teams to manage work instead of supervising coding agents.",Elixir,https://github.com/openai/symphony
-4,elixir,26706,3718,17,09/01/2011,05/11/2026,71.41 MB,Simple from zero to scale,Elixir,https://github.com/elixir-lang/elixir
-5,phoenix,23214,3217,50,20/01/2014,02/11/2026,25.05 MB,Peace of mind from prototype to production,Elixir,https://github.com/phoenixframework/phoenix
-6,awesome-elixir,13168,1191,42,01/07/2014,12/10/2025,2.73 MB,"A curated list of amazingly awesome Elixir and Erlang libraries, resources and shiny things. Updates:",Elixir,https://github.com/h4cc/awesome-elixir
-7,teslamate,9235,1039,70,31/03/2019,05/11/2026,98.47 MB,A self-hosted data logger for your Tesla  🚘 [main maintainer=@JakobLichterfeld],Elixir,https://github.com/teslamate-org/teslamate
-8,firezone,9169,465,390,22/04/2020,06/11/2026,437.88 MB,Blazing-fast remote access,Elixir,https://github.com/firezone/firezone
-9,realtime,7677,480,94,23/09/2019,06/11/2026,16.45 MB,"Broadcast, Presence, and Postgres Changes via WebSockets",Elixir,https://github.com/supabase/realtime
-10,phoenix_live_view,6835,1063,30,12/09/2018,05/11/2026,23.19 MB,"Rich, real-time user experiences with server-rendered HTML",Elixir,https://github.com/phoenixframework/phoenix_live_view
+1,anoma,33546,4111,122,02/02/2021,15/06/2026,76.64 MB,Reference implementation of Anoma,Elixir,https://github.com/anoma/anoma
+2,analytics,29834,1938,53,04/12/2018,12/11/2026,706.16 MB,"Open source, privacy-first web analytics. Lightweight, cookie-free Google Analytics alternative. Self-hosted or cloud.",Elixir,https://github.com/plausible/analytics
+3,symphony,28031,2892,0,26/02/2026,15/09/2026,29.90 MB,"Symphony turns project work into isolated, autonomous implementation runs, allowing teams to manage work instead of supervising coding agents.",Elixir,https://github.com/openai/symphony
+4,elixir,26715,3719,24,09/01/2011,12/11/2026,71.66 MB,Simple from zero to scale,Elixir,https://github.com/elixir-lang/elixir
+5,phoenix,23216,3215,49,20/01/2014,11/11/2026,24.91 MB,Peace of mind from prototype to production,Elixir,https://github.com/phoenixframework/phoenix
+6,awesome-elixir,13166,1194,46,01/07/2014,12/10/2025,2.73 MB,"A curated list of amazingly awesome Elixir and Erlang libraries, resources and shiny things. Updates:",Elixir,https://github.com/h4cc/awesome-elixir
+7,teslamate,9255,1040,74,31/03/2019,11/11/2026,97.88 MB,A self-hosted data logger for your Tesla  🚘 [main maintainer=@JakobLichterfeld],Elixir,https://github.com/teslamate-org/teslamate
+8,firezone,9182,467,419,22/04/2020,13/11/2026,442.72 MB,Blazing-fast remote access,Elixir,https://github.com/firezone/firezone
+9,realtime,7682,485,95,23/09/2019,12/11/2026,17.12 MB,"Broadcast, Presence, and Postgres Changes via WebSockets",Elixir,https://github.com/supabase/realtime
+10,phoenix_live_view,6840,1064,32,12/09/2018,11/11/2026,23.92 MB,"Rich, real-time user experiences with server-rendered HTML",Elixir,https://github.com/phoenixframework/phoenix_live_view

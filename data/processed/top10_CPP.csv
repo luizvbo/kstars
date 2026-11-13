@@ -1,11 +1,11 @@
 Ranking,Project Name,Stars,Forks,Open Issues,Created At,Last Commit,Size,Description,Language,Repo URL
-1,tensorflow,201324,78240,3506,07/11/2015,06/11/2026,1.36 GB,An Open Source Machine Learning Framework for Everyone,C++,https://github.com/tensorflow/tensorflow
-2,llama.cpp,133492,25187,2567,10/03/2023,06/11/2026,464.83 MB,LLM inference in C/C++,C++,https://github.com/ggml-org/llama.cpp
-3,react-native,126861,25474,1367,09/01/2015,05/11/2026,970.36 MB,A framework for building native applications using React,C++,https://github.com/react/react-native
-4,electron,123791,17885,787,12/04/2013,06/11/2026,226.83 MB,":electron: Build cross-platform desktop apps with JavaScript, HTML, and CSS",C++,https://github.com/electron/electron
-5,godot,119636,27375,18978,04/01/2014,05/11/2026,1.84 GB,Godot Engine – Multi-platform 2D and 3D game engine,C++,https://github.com/godotengine/godot
-6,terminal,105328,9724,1770,11/08/2017,05/11/2026,177.43 MB,"The new Windows Terminal and the original Windows console host, all in the same place!",C++,https://github.com/microsoft/terminal
-7,opencv,91469,57085,2907,19/07/2012,05/11/2026,557.65 MB,Open Source Computer Vision Library,C++,https://github.com/opencv/opencv
-8,bitcoin,90611,39440,770,19/12/2010,06/11/2026,324.24 MB,Bitcoin Core integration/staging tree,C++,https://github.com/bitcoin/bitcoin
-9,tesseract,77378,10896,489,12/08/2014,02/11/2026,53.54 MB,Tesseract Open Source OCR Engine (main repository),C++,https://github.com/tesseract-ocr/tesseract
-10,gpt4all,77339,8255,775,27/03/2023,27/05/2025,43.63 MB,GPT4All: Run Local LLMs on Any Device. Open-source and available for commercial use.,C++,https://github.com/nomic-ai/gpt4all
+1,tensorflow,201585,77948,3439,07/11/2015,13/11/2026,1.36 GB,An Open Source Machine Learning Framework for Everyone,C++,https://github.com/tensorflow/tensorflow
+2,llama.cpp,134557,25508,2581,10/03/2023,13/11/2026,485.41 MB,LLM inference in C/C++,C++,https://github.com/ggml-org/llama.cpp
+3,react-native,126910,25491,1410,09/01/2015,12/11/2026,978.25 MB,A framework for building native applications using React,C++,https://github.com/react/react-native
+4,electron,123874,17937,778,12/04/2013,13/11/2026,227.84 MB,":electron: Build cross-platform desktop apps with JavaScript, HTML, and CSS",C++,https://github.com/electron/electron
+5,godot,120045,27469,19023,04/01/2014,12/11/2026,1.85 GB,Godot Engine – Multi-platform 2D and 3D game engine,C++,https://github.com/godotengine/godot
+6,terminal,105377,9742,1779,11/08/2017,11/11/2026,177.53 MB,"The new Windows Terminal and the original Windows console host, all in the same place!",C++,https://github.com/microsoft/terminal
+7,opencv,91551,57115,2941,19/07/2012,12/11/2026,558.32 MB,Open Source Computer Vision Library,C++,https://github.com/opencv/opencv
+8,bitcoin,90670,39458,782,19/12/2010,12/11/2026,324.70 MB,Bitcoin Core integration/staging tree,C++,https://github.com/bitcoin/bitcoin
+9,tesseract,77485,10913,495,12/08/2014,11/11/2026,53.59 MB,Tesseract Open Source OCR Engine (main repository),C++,https://github.com/tesseract-ocr/tesseract
+10,gpt4all,77354,8259,775,27/03/2023,27/05/2025,43.63 MB,GPT4All: Run Local LLMs on Any Device. Open-source and available for commercial use.,C++,https://github.com/nomic-ai/gpt4all
