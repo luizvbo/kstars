@@ -1,11 +1,11 @@
 Ranking,Project Name,Stars,Forks,Open Issues,Created At,Last Commit,Size,Description,Language,Repo URL
-1,linux,255527,67135,3,04/09/2011,12/11/2026,6.18 GB,Linux kernel source tree,C,https://github.com/torvalds/linux
-2,scrcpy,154685,14193,2950,21/11/2017,12/11/2026,9.10 MB,Display and control your Android device,C,https://github.com/Genymobile/scrcpy
-3,PowerToys,140921,8733,8077,01/05/2019,12/11/2026,582.64 MB,Microsoft PowerToys is a collection of utilities that supercharge productivity and customization on Windows,C,https://github.com/microsoft/PowerToys
-4,Ventoy,80849,5088,1017,10/03/2020,22/10/2026,221.66 MB,A new bootable USB solution.,C,https://github.com/ventoy/Ventoy
-5,obs-studio,79472,11233,1201,01/10/2013,11/11/2026,85.91 MB,OBS Studio - Free and open source software for live streaming and screen recording,C,https://github.com/obsproject/obs-studio
-6,redis,77485,25055,3115,21/03/2009,12/11/2026,215.84 MB,"For developers, who are building real-time data-driven applications, Redis is the preferred, fastest, and most feature-rich cache, data structure server, and document and vector query engine.",C,https://github.com/redis/redis
-7,FFmpeg,67148,14619,3,14/04/2011,13/11/2026,496.45 MB,Mirror of https://git.ffmpeg.org/ffmpeg.git,C,https://github.com/FFmpeg/FFmpeg
-8,git,64285,28757,416,23/07/2008,13/11/2026,317.82 MB,Git Source Code Mirror - This is a publish-only repository but pull requests can be turned into patches to the mailing list via GitGitGadget (https://gitgitgadget.github.io/). Please follow Documentation/SubmittingPatches procedure for any of your improvements.,C,https://github.com/git/git
-9,colibri,50469,5958,218,01/07/2026,12/11/2026,48.39 MB,"A hierarchical inference engine for frontier MoE models: hot experts on the GPU (CUDA, Vulkan), warm ones in RAM, cold ones streamed from NVMe. Written in C, runs on the hardware you already own.",C,https://github.com/JustVugg/colibri
-10,tmux,50302,3013,56,03/06/2015,12/11/2026,23.90 MB,tmux source code,C,https://github.com/tmux/tmux
+1,linux,256123,67548,3,04/09/2011,19/11/2026,6.17 GB,Linux kernel source tree,C,https://github.com/torvalds/linux
+2,scrcpy,155229,14255,2960,21/11/2017,19/11/2026,9.11 MB,Display and control your Android device,C,https://github.com/Genymobile/scrcpy
+3,PowerToys,141186,8747,8111,01/05/2019,19/11/2026,583.48 MB,Microsoft PowerToys is a collection of utilities that supercharge productivity and customization on Windows,C,https://github.com/microsoft/PowerToys
+4,Ventoy,81001,5096,1015,10/03/2020,20/11/2026,221.66 MB,A new bootable USB solution.,C,https://github.com/ventoy/Ventoy
+5,obs-studio,79776,11310,1208,01/10/2013,20/11/2026,83.61 MB,OBS Studio - Free and open source software for live streaming and screen recording,C,https://github.com/obsproject/obs-studio
+6,redis,77569,25069,3134,21/03/2009,19/11/2026,216.50 MB,"For developers, who are building real-time data-driven applications, Redis is the preferred, fastest, and most feature-rich cache, data structure server, and document and vector query engine.",C,https://github.com/redis/redis
+7,FFmpeg,67653,14688,3,14/04/2011,20/11/2026,497.56 MB,Mirror of https://git.ffmpeg.org/ffmpeg.git,C,https://github.com/FFmpeg/FFmpeg
+8,git,64422,28773,416,23/07/2008,20/11/2026,318.17 MB,Git Source Code Mirror - This is a publish-only repository but pull requests can be turned into patches to the mailing list via GitGitGadget (https://gitgitgadget.github.io/). Please follow Documentation/SubmittingPatches procedure for any of your improvements.,C,https://github.com/git/git
+9,colibri,52244,6326,183,01/07/2026,19/11/2026,53.24 MB,"A hierarchical inference engine for frontier MoE models: hot experts on the GPU (CUDA, Vulkan), warm ones in RAM, cold ones streamed from NVMe. Written in C, runs on the hardware you already own.",C,https://github.com/JustVugg/colibri
+10,tmux,50548,3029,54,03/06/2015,18/11/2026,23.95 MB,tmux source code,C,https://github.com/tmux/tmux
