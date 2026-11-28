@@ -1,11 +1,11 @@
 Ranking,Project Name,Stars,Forks,Open Issues,Created At,Last Commit,Size,Description,Language,Repo URL
-1,pandoc,47005,4426,1070,20/03/2010,20/11/2026,73.84 MB,Universal markup converter,Haskell,https://github.com/jgm/pandoc
-2,shellcheck,40360,1979,1077,17/11/2012,09/11/2026,6.04 MB,"ShellCheck, a static analysis tool for shell scripts",Haskell,https://github.com/koalaman/shellcheck
-3,postgrest,27764,1240,406,13/06/2014,19/11/2026,18.02 MB,REST API for any Postgres database,Haskell,https://github.com/PostgREST/postgrest
-4,simplex-chat,19728,1320,1210,21/12/2019,19/11/2026,581.38 MB,"SimpleX - the first messaging network operating without user identifiers of any kind - 100% private by design! iOS, Android and desktop apps 📱!",Haskell,https://github.com/simplex-chat/simplex-chat
-5,hadolint,12539,514,197,15/11/2015,19/10/2026,4.35 MB,"Dockerfile linter, validate inline bash, written in Haskell",Haskell,https://github.com/hadolint/hadolint
-6,semantic,9041,469,0,15/03/2019,01/04/2025,33.72 MB,"Parsing, analyzing, and comparing source code across many languages",Haskell,https://github.com/github/semantic
-7,purescript,8924,575,307,30/09/2013,15/11/2026,13.51 MB,A strongly-typed language that compiles to JavaScript,Haskell,https://github.com/purescript/purescript
-8,compiler,7942,690,309,19/04/2012,02/11/2026,9.86 MB,"Compiler for Elm, a functional language for reliable webapps.",Haskell,https://github.com/elm/compiler
-9,unison,6799,320,62,06/05/2015,20/11/2026,151.47 MB,A friendly programming language from the future,Haskell,https://github.com/unisonweb/unison
-10,Carp,6105,190,148,11/01/2016,04/11/2026,11.95 MB,"A statically typed lisp, without a GC, for real-time applications.",Haskell,https://github.com/carp-lang/Carp
+1,pandoc,47099,4404,1041,20/03/2010,26/11/2026,74.32 MB,Universal markup converter,Haskell,https://github.com/jgm/pandoc
+2,shellcheck,40388,1982,1061,17/11/2012,26/11/2026,5.90 MB,"ShellCheck, a static analysis tool for shell scripts",Haskell,https://github.com/koalaman/shellcheck
+3,postgrest,27767,1239,406,13/06/2014,26/11/2026,18.50 MB,REST API for any Postgres database,Haskell,https://github.com/PostgREST/postgrest
+4,simplex-chat,19784,1333,1078,21/12/2019,26/11/2026,590.62 MB,"SimpleX - the first messaging network operating without user identifiers of any kind - 100% private by design! iOS, Android and desktop apps 📱!",Haskell,https://github.com/simplex-chat/simplex-chat
+5,hadolint,12553,515,199,15/11/2015,19/10/2026,4.35 MB,"Dockerfile linter, validate inline bash, written in Haskell",Haskell,https://github.com/hadolint/hadolint
+6,semantic,9040,469,0,15/03/2019,01/04/2025,33.72 MB,"Parsing, analyzing, and comparing source code across many languages",Haskell,https://github.com/github/semantic
+7,purescript,8932,575,307,30/09/2013,15/11/2026,13.51 MB,A strongly-typed language that compiles to JavaScript,Haskell,https://github.com/purescript/purescript
+8,compiler,7945,689,309,19/04/2012,02/11/2026,9.86 MB,"Compiler for Elm, a functional language for reliable webapps.",Haskell,https://github.com/elm/compiler
+9,unison,6805,320,61,06/05/2015,26/11/2026,151.54 MB,A friendly programming language from the future,Haskell,https://github.com/unisonweb/unison
+10,Carp,6114,190,148,11/01/2016,04/11/2026,11.95 MB,"A statically typed lisp, without a GC, for real-time applications.",Haskell,https://github.com/carp-lang/Carp

@@ -1,11 +1,11 @@
 Ranking,Project Name,Stars,Forks,Open Issues,Created At,Last Commit,Size,Description,Language,Repo URL
-1,cloc,23676,1126,26,07/09/2015,18/11/2026,7.12 MB,"cloc counts blank lines, comment lines, and physical lines of source code in many programming languages.",Perl,https://github.com/AlDanial/cloc
-2,FlameGraph,19846,2110,174,16/12/2011,20/10/2024,1.87 MB,Stack trace visualizer,Perl,https://github.com/brendangregg/FlameGraph
-3,diff-so-fancy,18124,352,2,04/02/2016,15/11/2026,873.00 KB,Make your diffs human readable for improved code quality and faster defect detection. :tada:,Perl,https://github.com/so-fancy/diff-so-fancy
-4,nikto,10865,1484,0,24/11/2012,15/11/2026,5.94 MB,Nikto web server scanner,Perl,https://github.com/sullo/nikto
-5,MySQLTuner-perl,9476,1282,30,29/05/2009,16/11/2026,37.77 MB,MySQLTuner is a script written in Perl that will assist you with your MySQL configuration and make recommendations for increased performance and stability.,Perl,https://github.com/major/MySQLTuner-perl
-6,gitolite,8600,1001,6,24/08/2009,29/09/2026,3.12 MB,"Hosting git repositories -- Gitolite allows you to setup git hosting on a central server, with very fine-grained access control and many (many!) more powerful features.",Perl,https://github.com/sitaramc/gitolite
+1,cloc,23690,1127,26,07/09/2015,18/11/2026,7.12 MB,"cloc counts blank lines, comment lines, and physical lines of source code in many programming languages.",Perl,https://github.com/AlDanial/cloc
+2,FlameGraph,19859,2109,174,16/12/2011,20/10/2024,1.87 MB,Stack trace visualizer,Perl,https://github.com/brendangregg/FlameGraph
+3,diff-so-fancy,18127,353,3,04/02/2016,20/11/2026,909.00 KB,Make your diffs human readable for improved code quality and faster defect detection. :tada:,Perl,https://github.com/so-fancy/diff-so-fancy
+4,nikto,10883,1484,0,24/11/2012,15/11/2026,5.94 MB,Nikto web server scanner,Perl,https://github.com/sullo/nikto
+5,MySQLTuner-perl,9475,1280,32,29/05/2009,24/11/2026,36.47 MB,MySQLTuner is a script written in Perl that will assist you with your MySQL configuration and make recommendations for increased performance and stability.,Perl,https://github.com/major/MySQLTuner-perl
+6,gitolite,8599,1001,6,24/08/2009,29/09/2026,3.12 MB,"Hosting git repositories -- Gitolite allows you to setup git hosting on a central server, with very fine-grained access control and many (many!) more powerful features.",Perl,https://github.com/sitaramc/gitolite
 7,book,7448,32,1,06/06/2026,16/11/2026,363.00 KB,"The canonical reference for Astrid: kernel, capsules, host ABI, IPC, and the security model.",Perl,https://github.com/astrid-runtime/book
-8,exiftool,5278,507,19,09/05/2018,16/11/2026,58.42 MB,ExifTool meta information reader/writer,Perl,https://github.com/exiftool/exiftool
-9,git-it-electron,4886,1212,137,08/05/2015,10/04/2024,78.53 MB,":computer: :mortar_board: Git-it is a (Mac, Win, Linux) Desktop App for Learning Git and GitHub",Perl,https://github.com/jlord/git-it-electron
-10,Expose,4426,257,22,28/08/2015,16/03/2022,409.00 KB,A simple static site generator for photoessays,Perl,https://github.com/Jack000/Expose
+8,exiftool,5324,508,20,09/05/2018,16/11/2026,58.42 MB,ExifTool meta information reader/writer,Perl,https://github.com/exiftool/exiftool
+9,git-it-electron,4884,1211,137,08/05/2015,10/04/2024,78.53 MB,":computer: :mortar_board: Git-it is a (Mac, Win, Linux) Desktop App for Learning Git and GitHub",Perl,https://github.com/jlord/git-it-electron
+10,Expose,4425,257,22,28/08/2015,16/03/2022,409.00 KB,A simple static site generator for photoessays,Perl,https://github.com/Jack000/Expose

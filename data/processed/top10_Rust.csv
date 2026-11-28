@@ -1,11 +1,11 @@
 Ranking,Project Name,Stars,Forks,Open Issues,Created At,Last Commit,Size,Description,Language,Repo URL
-1,claw-code,194760,107209,10,31/03/2026,10/11/2026,26.80 MB,"An agent-managed museum exhibit, built in Rust with Gajae-Code / LazyCodex — developed and maintained with no human intervention.",Rust,https://github.com/ultraworkers/claw-code
-2,clash-verge-rev,159424,11483,581,21/11/2023,19/11/2026,87.96 MB,"A modern GUI client based on Tauri, designed to run in Windows, macOS and Linux for tailored proxy experience",Rust,https://github.com/clash-verge-rev/clash-verge-rev
-3,cc-switch,155813,10199,870,04/08/2025,20/11/2026,116.51 MB,"A cross-platform desktop All-in-One assistant for Claude Code, Codex, OpenCode,DeepSeek Harness and more. Only official website: ccswitch.io",Rust,https://github.com/farion1231/cc-switch
-4,codex,135896,21551,27981,13/04/2025,20/11/2026,746.67 MB,Lightweight coding agent that runs in your terminal,Rust,https://github.com/openai/codex
-5,rustdesk,130299,20953,225,28/09/2020,19/11/2026,88.12 MB,"An open-source remote desktop application designed for self-hosting, as an alternative to TeamViewer.",Rust,https://github.com/rustdesk/rustdesk
-6,rust,122286,16660,12586,16/06/2010,20/11/2026,1.01 GB,Empowering everyone to build reliable and efficient software.,Rust,https://github.com/rust-lang/rust
-7,impeccable,113493,6765,63,16/11/2025,19/11/2026,907.36 MB,"The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, catch AI slop before it ships.",Rust,https://github.com/pbakaus/impeccable
-8,tauri,113008,4237,1489,13/07/2019,19/11/2026,111.99 MB,"Build smaller, faster, and more secure desktop and mobile applications with a web frontend.",Rust,https://github.com/tauri-apps/tauri
-9,deno,109086,7495,1752,15/05/2018,17/11/2026,253.93 MB,A modern runtime for JavaScript and TypeScript.,Rust,https://github.com/denoland/deno
-10,RuView,104643,13596,606,07/06/2025,20/11/2026,419.31 MB,"π RuView turns commodity WiFi signals into real-time spatial intelligence, vital sign monitoring, and presence detection — all without a single pixel of video.",Rust,https://github.com/ruvnet/RuView
+1,claw-code,194725,107071,1,31/03/2026,26/11/2026,26.12 MB,"An agent-managed museum exhibit, built in Rust with Gajae-Code / LazyCodex — developed and maintained with no human intervention.",Rust,https://github.com/ultraworkers/claw-code
+2,cc-switch,157429,10279,766,04/08/2025,26/11/2026,120.56 MB,"A cross-platform desktop All-in-One assistant for Claude Code, Codex, OpenCode,DeepSeek Harness and more. Only official website: ccswitch.io",Rust,https://github.com/farion1231/cc-switch
+3,codex,136583,21648,28738,13/04/2025,27/11/2026,761.20 MB,Lightweight coding agent that runs in your terminal,Rust,https://github.com/openai/codex
+4,rustdesk,131671,21310,235,28/09/2020,26/11/2026,88.05 MB,"An open-source remote desktop application designed for self-hosting, as an alternative to TeamViewer.",Rust,https://github.com/rustdesk/rustdesk
+5,rust,122543,16629,12637,16/06/2010,26/11/2026,1.01 GB,Empowering everyone to build reliable and efficient software.,Rust,https://github.com/rust-lang/rust
+6,impeccable,117550,7043,74,16/11/2025,26/11/2026,910.30 MB,"The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, catch AI slop before it ships.",Rust,https://github.com/pbakaus/impeccable
+7,tauri,113222,4237,1473,13/07/2019,26/11/2026,112.63 MB,"Build smaller, faster, and more secure desktop and mobile applications with a web frontend.",Rust,https://github.com/tauri-apps/tauri
+8,deno,109034,6614,1758,15/05/2018,17/11/2026,253.93 MB,A modern runtime for JavaScript and TypeScript.,Rust,https://github.com/denoland/deno
+9,RuView,105294,13668,649,07/06/2025,27/11/2026,419.47 MB,"π RuView turns commodity WiFi signals into real-time spatial intelligence, vital sign monitoring, and presence detection — all without a single pixel of video.",Rust,https://github.com/ruvnet/RuView
+10,bun,96996,5225,5991,14/04/2021,27/11/2026,1.65 GB,"Incredibly fast JavaScript runtime, bundler, test runner, and package manager – all in one",Rust,https://github.com/oven-sh/bun
