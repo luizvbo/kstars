@@ -1,214 +1,214 @@
 Ranking,Project Name,Stars,Forks,Open Issues,Created At,Last Commit,Size,Description,Language,Repo URL
-1,FiraCode,82218,3200,430,11/11/2014,18/11/2026,88.93 MB,Free monospaced font with programming ligatures,Clojure,https://github.com/tonsky/FiraCode
-2,penpot,62789,4471,941,29/12/2015,26/11/2026,436.78 MB,Penpot: The open-source design platform for Product teams that need scalable collaboration.,Clojure,https://github.com/penpot/penpot
-3,metabase,50598,7056,4807,02/02/2015,27/11/2026,2.49 GB,The easy-to-use open source Business Intelligence and Embedded Analytics tool that lets everyone work with data :bar_chart:,Clojure,https://github.com/metabase/metabase
-4,logseq,45720,2882,921,23/05/2020,26/11/2026,464.42 MB,"A privacy-first, open-source platform for knowledge management and collaboration. Download link:  http://github.com/logseq/logseq/releases. roadmap: https://logseq.io/p/NX4mc_ggEV",Clojure,https://github.com/logseq/logseq
-5,LightTable,11685,907,181,27/06/2012,17/06/2022,19.19 MB,The Light Table IDE ⛺,Clojure,https://github.com/LightTable/LightTable
-6,clojurescript,9391,787,9,20/07/2011,22/11/2026,18.23 MB,Clojure to JS compiler,Clojure,https://github.com/clojure/clojurescript
-7,jepsen,7607,760,70,14/04/2013,24/11/2026,46.80 MB,"A framework for distributed systems verification, with fault injection",Clojure,https://github.com/jepsen-io/jepsen
-8,leiningen,7292,1553,94,01/11/2009,11/11/2026,7.42 MB,Moved to Codeberg; this is a temporary convenience mirror,Clojure,https://github.com/technomancy/leiningen
+1,FiraCode,82225,3201,426,11/11/2014,30/11/2026,88.95 MB,Free monospaced font with programming ligatures,Clojure,https://github.com/tonsky/FiraCode
+2,penpot,63127,4528,838,29/12/2015,04/12/2026,440.66 MB,Penpot: The open-source design platform for Product teams that need scalable collaboration.,Clojure,https://github.com/penpot/penpot
+3,metabase,50784,7096,4664,02/02/2015,04/12/2026,2.50 GB,The easy-to-use open source Business Intelligence and Embedded Analytics tool that lets everyone work with data :bar_chart:,Clojure,https://github.com/metabase/metabase
+4,logseq,45782,2891,932,23/05/2020,03/12/2026,474.41 MB,"A privacy-first, open-source platform for knowledge management and collaboration. Download link:  http://github.com/logseq/logseq/releases. roadmap: https://logseq.io/p/NX4mc_ggEV",Clojure,https://github.com/logseq/logseq
+5,LightTable,11683,907,181,27/06/2012,17/06/2022,19.19 MB,The Light Table IDE ⛺,Clojure,https://github.com/LightTable/LightTable
+6,clojurescript,9392,787,8,20/07/2011,30/11/2026,18.27 MB,Clojure to JS compiler,Clojure,https://github.com/clojure/clojurescript
+7,jepsen,7611,760,68,14/04/2013,29/11/2026,46.81 MB,"A framework for distributed systems verification, with fault injection",Clojure,https://github.com/jepsen-io/jepsen
+8,leiningen,7290,1551,94,01/11/2009,02/12/2026,7.42 MB,Moved to Codeberg; this is a temporary convenience mirror,Clojure,https://github.com/technomancy/leiningen
 9,om,6613,351,81,11/12/2013,17/08/2020,2.13 MB,ClojureScript interface to Facebook's React,Clojure,https://github.com/omcljs/om
-10,athens,6298,395,318,31/03/2020,03/02/2023,76.45 MB,"Athens is no longer maintainted. Athens was an open-source, collaborative knowledge graph, backed by YC W21",Clojure,https://github.com/athensresearch/athens
-11,overtone,6237,455,96,23/08/2010,24/01/2026,9.23 MB,Collaborative Programmable Music ,Clojure,https://github.com/overtone/overtone
-12,datascript,5797,319,76,15/04/2014,15/08/2026,1.92 MB,"Immutable database and Datalog query engine for Clojure, ClojureScript and JS",Clojure,https://github.com/tonsky/datascript
-13,re-frame,5543,710,23,05/12/2014,05/05/2026,13.12 MB,"A ClojureScript framework for building user interfaces, leveraging React",Clojure,https://github.com/day8/re-frame
+10,athens,6298,394,318,31/03/2020,03/02/2023,76.45 MB,"Athens is no longer maintainted. Athens was an open-source, collaborative knowledge graph, backed by YC W21",Clojure,https://github.com/athensresearch/athens
+11,overtone,6240,455,96,23/08/2010,24/01/2026,9.23 MB,Collaborative Programmable Music ,Clojure,https://github.com/overtone/overtone
+12,datascript,5798,319,76,15/04/2014,15/08/2026,1.92 MB,"Immutable database and Datalog query engine for Clojure, ClojureScript and JS",Clojure,https://github.com/tonsky/datascript
+13,re-frame,5544,709,23,05/12/2014,05/05/2026,13.12 MB,"A ClojureScript framework for building user interfaces, leveraging React",Clojure,https://github.com/day8/re-frame
 14,reagent,4899,413,20,18/12/2013,22/11/2026,5.39 MB,A minimalistic ClojureScript interface to React.js,Clojure,https://github.com/reagent-project/reagent
-15,babashka,4646,285,31,09/08/2019,25/11/2026,18.50 MB,"Native, fast starting Clojure interpreter for scripting",Clojure,https://github.com/babashka/babashka
-16,riemann,4266,501,30,08/02/2012,05/04/2026,7.50 MB,"A network event stream processing system, in Clojure.",Clojure,https://github.com/riemann/riemann
-17,swarm-forge,4126,412,53,17/04/2026,07/09/2026,6.44 MB,A simple tool for coordinating several AI agents.,Clojure,https://github.com/unclebob/swarm-forge
-18,compojure,4116,259,7,01/05/2008,15/09/2025,5.73 MB,A concise routing library for Ring/Clojure,Clojure,https://github.com/weavejester/compojure
-19,status-legacy,4023,984,453,22/02/2016,22/07/2026,429.13 MB,"a free (libre) open source, mobile OS for Ethereum",Clojure,https://github.com/status-im/status-legacy
-20,ring,3891,526,40,29/04/2012,10/11/2026,7.38 MB,Clojure HTTP server abstraction,Clojure,https://github.com/ring-clojure/ring
-21,clojure-koans,3800,2123,9,02/11/2010,28/05/2024,283.00 KB,A set of exercises for learning Clojure,Clojure,https://github.com/functional-koans/clojure-koans
-22,maelstrom,3772,217,18,12/04/2017,10/07/2026,1.29 MB,A workbench for writing toy implementations of distributed systems.,Clojure,https://github.com/jepsen-io/maelstrom
-23,icepick,3714,202,26,13/07/2013,26/05/2021,945.00 KB,Android Instance State made easy,Clojure,https://github.com/frankiesardo/icepick
-24,swarmpit,3509,314,177,06/02/2017,13/10/2026,8.19 MB,Lightweight AI-friendly Docker Swarm management,Clojure,https://github.com/swarmpit/swarmpit
+15,babashka,4652,286,31,09/08/2019,03/12/2026,18.66 MB,"Native, fast starting Clojure interpreter for scripting",Clojure,https://github.com/babashka/babashka
+16,riemann,4267,501,30,08/02/2012,05/04/2026,7.50 MB,"A network event stream processing system, in Clojure.",Clojure,https://github.com/riemann/riemann
+17,swarm-forge,4133,412,53,17/04/2026,07/09/2026,6.44 MB,A simple tool for coordinating several AI agents.,Clojure,https://github.com/unclebob/swarm-forge
+18,compojure,4115,259,7,01/05/2008,15/09/2025,5.73 MB,A concise routing library for Ring/Clojure,Clojure,https://github.com/weavejester/compojure
+19,status-legacy,4022,984,453,22/02/2016,22/07/2026,429.13 MB,"a free (libre) open source, mobile OS for Ethereum",Clojure,https://github.com/status-im/status-legacy
+20,ring,3890,526,40,29/04/2012,10/11/2026,7.38 MB,Clojure HTTP server abstraction,Clojure,https://github.com/ring-clojure/ring
+21,clojure-koans,3798,2122,9,02/11/2010,28/05/2024,283.00 KB,A set of exercises for learning Clojure,Clojure,https://github.com/functional-koans/clojure-koans
+22,maelstrom,3777,216,18,12/04/2017,10/07/2026,1.29 MB,A workbench for writing toy implementations of distributed systems.,Clojure,https://github.com/jepsen-io/maelstrom
+23,icepick,3713,202,26,13/07/2013,26/05/2021,945.00 KB,Android Instance State made easy,Clojure,https://github.com/frankiesardo/icepick
+24,swarmpit,3511,313,177,06/02/2017,13/10/2026,8.19 MB,Lightweight AI-friendly Docker Swarm management,Clojure,https://github.com/swarmpit/swarmpit
 25,mori,3371,142,64,11/05/2012,06/03/2026,272.00 KB,ClojureScript's persistent data structures and supporting API from the comfort of vanilla JavaScript,Clojure,https://github.com/swannodette/mori
-26,xtdb,3104,200,675,19/03/2018,26/11/2026,239.06 MB,"An immutable SQL database for application development, time-travel reporting and data compliance. Developed by @juxt",Clojure,https://github.com/xtdb/xtdb
+26,xtdb,3108,201,704,19/03/2018,03/12/2026,239.48 MB,"An immutable SQL database for application development, time-travel reporting and data compliance. Developed by @juxt",Clojure,https://github.com/xtdb/xtdb
 27,quil,3053,171,47,05/03/2012,24/04/2026,11.00 MB,Main repo. Quil source code.,Clojure,https://github.com/quil/quil
-28,modern-cljs,2909,278,37,03/11/2012,09/10/2020,33.37 MB,A series of tutorials on ClojureScript,Clojure,https://github.com/magomimmo/modern-cljs
-29,lein-figwheel,2871,203,97,18/04/2014,26/03/2024,3.65 MB,Figwheel builds your ClojureScript code and hot loads it into the browser as you are coding!,Clojure,https://github.com/bhauman/lein-figwheel
+28,modern-cljs,2909,277,37,03/11/2012,09/10/2020,33.37 MB,A series of tutorials on ClojureScript,Clojure,https://github.com/magomimmo/modern-cljs
+29,lein-figwheel,2869,203,97,18/04/2014,26/03/2024,3.65 MB,Figwheel builds your ClojureScript code and hot loads it into the browser as you are coding!,Clojure,https://github.com/bhauman/lein-figwheel
 30,hiccup,2855,179,27,02/11/2009,19/06/2025,470.00 KB,Fast library for rendering HTML in Clojure,Clojure,https://github.com/weavejester/hiccup
-31,awesome-clojure,2854,216,1,09/07/2014,15/09/2026,284.00 KB,A curated list of awesome Clojure libraries and resources. Inspired by awesome-... stuff,Clojure,https://github.com/razum2um/awesome-clojure
-32,instaparse,2832,152,43,03/02/2013,30/05/2024,1.25 MB,,Clojure,https://github.com/Engelberg/instaparse
-33,pedestal,2780,314,17,04/03/2013,26/11/2026,9.48 MB,The Pedestal Server-side Libraries,Clojure,https://github.com/pedestal/pedestal
-34,code-maat,2656,240,11,08/08/2013,03/07/2025,1.39 MB,A command line tool to mine and analyze data from version-control systems,Clojure,https://github.com/adamtornhill/code-maat
+31,awesome-clojure,2854,216,0,09/07/2014,27/11/2026,285.00 KB,A curated list of awesome Clojure libraries and resources. Inspired by awesome-... stuff,Clojure,https://github.com/razum2um/awesome-clojure
+32,instaparse,2834,152,43,03/02/2013,30/05/2024,1.25 MB,,Clojure,https://github.com/Engelberg/instaparse
+33,pedestal,2780,315,20,04/03/2013,03/12/2026,9.28 MB,The Pedestal Server-side Libraries,Clojure,https://github.com/pedestal/pedestal
+34,code-maat,2658,242,11,08/08/2013,03/07/2025,1.39 MB,A command line tool to mine and analyze data from version-control systems,Clojure,https://github.com/adamtornhill/code-maat
 35,specter,2630,102,37,26/02/2015,30/09/2025,1.89 MB,Clojure(Script)'s missing piece,Clojure,https://github.com/redplanetlabs/specter
 36,clojure-cookbook,2621,430,39,12/06/2013,12/01/2024,11.13 MB,This is the home of O'Reilly's Clojure Cookbook - http://clojure-cookbook.com,Clojure,https://github.com/clojure-cookbook/clojure-cookbook
-37,aleph,2591,242,50,07/07/2010,24/08/2026,3.54 MB,"Asynchronous streaming communication for Clojure - web server, web client, and raw TCP/UDP",Clojure,https://github.com/clj-commons/aleph
+37,aleph,2590,243,50,07/07/2010,01/12/2026,3.55 MB,"Asynchronous streaming communication for Clojure - web server, web client, and raw TCP/UDP",Clojure,https://github.com/clj-commons/aleph
 38,schema,2464,253,27,22/07/2013,09/08/2026,3.18 MB,Clojure(Script) library for declarative data description and validation,Clojure,https://github.com/plumatic/schema
-39,shadow-cljs,2410,193,43,09/10/2015,12/11/2026,8.84 MB,ClojureScript compilation made easy,Clojure,https://github.com/thheller/shadow-cljs
-40,incanter,2248,283,78,12/03/2009,10/11/2023,41.57 MB,"Clojure-based, R-like statistical computing and graphics environment for the JVM",Clojure,https://github.com/incanter/incanter
+39,shadow-cljs,2410,192,43,09/10/2015,12/11/2026,8.84 MB,ClojureScript compilation made easy,Clojure,https://github.com/thheller/shadow-cljs
+40,incanter,2246,282,78,12/03/2009,10/11/2023,41.57 MB,"Clojure-based, R-like statistical computing and graphics environment for the JVM",Clojure,https://github.com/incanter/incanter
 41,component,2168,95,3,22/10/2013,25/10/2025,162.00 KB,Managed lifecycle of stateful objects in Clojure,Clojure,https://github.com/stuartsierra/component
-42,electric,2149,55,10,30/09/2020,24/11/2026,12.52 MB,Electric Clojure: full-stack differential dataflow for UI,Clojure,https://github.com/hyperfiddle/electric
-43,clerk,2091,86,80,08/03/2021,16/11/2026,4.17 MB,⚡️ Moldable Live Programming for Clojure,Clojure,https://github.com/nextjournal/clerk
-44,core.async,2054,215,2,15/05/2013,12/06/2026,2.65 MB,Facilities for async programming and communication in Clojure,Clojure,https://github.com/clojure/core.async
+42,electric,2151,55,10,30/09/2020,24/11/2026,12.52 MB,Electric Clojure: full-stack differential dataflow for UI,Clojure,https://github.com/hyperfiddle/electric
+43,clerk,2091,87,80,08/03/2021,30/11/2026,4.17 MB,⚡️ Moldable Live Programming for Clojure,Clojure,https://github.com/nextjournal/clerk
+44,core.async,2056,215,2,15/05/2013,12/06/2026,2.65 MB,Facilities for async programming and communication in Clojure,Clojure,https://github.com/clojure/core.async
 45,onyx,2049,199,84,02/12/2013,12/09/2026,16.62 MB,"Distributed, masterless, high performance, fault tolerant data processing",Clojure,https://github.com/onyx-platform/onyx
-46,honeysql,1933,180,2,13/07/2012,23/11/2026,1.80 MB,Turn Clojure data structures into SQL,Clojure,https://github.com/seancorfield/honeysql
-47,transit-format,1925,37,11,26/06/2014,24/02/2026,1.18 MB,A data interchange format.,Clojure,https://github.com/cognitect/transit-format
-48,datahike,1889,121,120,05/01/2018,26/11/2026,13.56 MB,"Versioned, fast, distributed Datalog engine for everyone. ",Clojure,https://github.com/replikativ/datahike
-49,lumo,1871,82,111,28/09/2016,16/05/2022,19.91 MB,"Fast, cross-platform, standalone ClojureScript environment",Clojure,https://github.com/anmonteiro/lumo
-50,clj-kondo,1868,312,140,20/03/2019,26/11/2026,17.38 MB,Static analyzer and linter for Clojure code that sparks joy,Clojure,https://github.com/clj-kondo/clj-kondo
+46,honeysql,1936,181,2,13/07/2012,03/12/2026,1.82 MB,Turn Clojure data structures into SQL,Clojure,https://github.com/seancorfield/honeysql
+47,transit-format,1924,37,11,26/06/2014,24/02/2026,1.18 MB,A data interchange format.,Clojure,https://github.com/cognitect/transit-format
+48,datahike,1889,121,53,05/01/2018,04/12/2026,13.61 MB,"Versioned, fast, distributed Datalog engine for everyone. ",Clojure,https://github.com/replikativ/datahike
+49,clj-kondo,1873,312,126,20/03/2019,03/12/2026,16.90 MB,Static analyzer and linter for Clojure code that sparks joy,Clojure,https://github.com/clj-kondo/clj-kondo
+50,lumo,1871,82,111,28/09/2016,16/05/2022,19.91 MB,"Fast, cross-platform, standalone ClojureScript environment",Clojure,https://github.com/anmonteiro/lumo
 51,lacinia,1862,167,10,15/03/2017,23/11/2026,3.56 MB,GraphQL implementation in pure Clojure,Clojure,https://github.com/walmartlabs/lacinia
-52,clj-http,1826,409,68,07/09/2011,30/07/2026,1.94 MB,An idiomatic clojure http client wrapping the apache client. Officially supported version.,Clojure,https://github.com/dakrone/clj-http
-53,sente,1793,194,2,21/02/2014,23/11/2026,1.81 MB,Realtime web comms library for Clojure/Script,Clojure,https://github.com/taoensso/sente
-54,malli,1777,247,140,17/05/2019,22/11/2026,8.06 MB,High-performance data-driven data specification library for Clojure/Script.,Clojure,https://github.com/metosin/malli
-55,kibit,1753,128,54,04/03/2012,22/05/2024,471.00 KB,There's a function for that!,Clojure,https://github.com/clj-commons/kibit
-56,boot,1749,177,112,23/10/2014,22/04/2021,2.99 MB,Build tooling for Clojure.,Clojure,https://github.com/boot-clj/boot
+52,clj-http,1827,409,68,07/09/2011,30/07/2026,1.94 MB,An idiomatic clojure http client wrapping the apache client. Officially supported version.,Clojure,https://github.com/dakrone/clj-http
+53,sente,1792,194,2,21/02/2014,03/12/2026,1.82 MB,Realtime web comms library for Clojure/Script,Clojure,https://github.com/taoensso/sente
+54,malli,1780,248,140,17/05/2019,01/12/2026,7.99 MB,High-performance data-driven data specification library for Clojure/Script.,Clojure,https://github.com/metosin/malli
+55,kibit,1754,128,54,04/03/2012,22/05/2024,471.00 KB,There's a function for that!,Clojure,https://github.com/clj-commons/kibit
+56,boot,1747,176,112,23/10/2014,22/04/2021,2.99 MB,Build tooling for Clojure.,Clojure,https://github.com/boot-clj/boot
 57,HumbleUI,1703,59,33,29/10/2021,17/06/2026,4.16 MB,Clojure Desktop UI framework,Clojure,https://github.com/HumbleUI/HumbleUI
-58,Midje,1697,128,43,23/05/2010,04/01/2024,71.31 MB,"Midje provides a migration path from clojure.test to a more flexible, readable, abstract, and gracious style of testing",Clojure,https://github.com/marick/Midje
+58,Midje,1696,128,43,23/05/2010,04/01/2024,71.31 MB,"Midje provides a migration path from clojure.test to a more flexible, readable, abstract, and gracious style of testing",Clojure,https://github.com/marick/Midje
 59,Arcadia,1688,105,55,17/04/2014,15/02/2023,56.55 MB,Clojure in Unity,Clojure,https://github.com/arcadia-unity/Arcadia
-60,ClojureDart,1655,119,128,25/01/2021,09/11/2026,8.09 MB,Clojure dialect for Flutter and Dart,Clojure,https://github.com/Tensegritics/ClojureDart
-61,dactyl-manuform,1633,173,15,09/04/2018,30/09/2022,73.50 MB,,Clojure,https://github.com/abstracthat/dactyl-manuform
+60,ClojureDart,1658,120,128,25/01/2021,09/11/2026,8.09 MB,Clojure dialect for Flutter and Dart,Clojure,https://github.com/Tensegritics/ClojureDart
+61,dactyl-manuform,1634,172,15,09/04/2018,30/09/2022,73.50 MB,,Clojure,https://github.com/abstracthat/dactyl-manuform
 62,closh,1627,67,64,31/10/2017,05/12/2022,2.22 MB,Bash-like shell based on Clojure,Clojure,https://github.com/dundalek/closh
-63,enlive,1617,147,31,18/01/2009,17/01/2022,361.00 KB,a selector-based (à la CSS) templating and transformation system for Clojure,Clojure,https://github.com/cgrand/enlive
-64,fulcro,1614,148,1,12/07/2017,31/10/2026,18.17 MB,A library for development of single-page full-stack web applications in clj/cljs,Clojure,https://github.com/fulcrologic/fulcro
-65,reitit,1593,268,81,07/08/2017,20/11/2026,19.62 MB,A fast data-driven routing library for Clojure/Script,Clojure,https://github.com/metosin/reitit
-66,cheshire,1563,156,54,23/03/2011,24/11/2026,1.23 MB,Clojure JSON and JSON SMILE (binary json format) encoding/decoding,Clojure,https://github.com/dakrone/cheshire
-67,devcards,1534,105,30,09/05/2014,17/09/2023,6.88 MB,Devcards aims to provide a visual REPL experience for ClojureScript,Clojure,https://github.com/bhauman/devcards
-68,core.logic,1506,122,1,27/04/2011,30/12/2025,3.07 MB,A logic programming library for Clojure & ClojureScript,Clojure,https://github.com/clojure/core.logic
+63,enlive,1616,147,31,18/01/2009,17/01/2022,361.00 KB,a selector-based (à la CSS) templating and transformation system for Clojure,Clojure,https://github.com/cgrand/enlive
+64,fulcro,1615,148,1,12/07/2017,01/12/2026,18.28 MB,A library for development of single-page full-stack web applications in clj/cljs,Clojure,https://github.com/fulcrologic/fulcro
+65,reitit,1594,269,78,07/08/2017,03/12/2026,19.65 MB,A fast data-driven routing library for Clojure/Script,Clojure,https://github.com/metosin/reitit
+66,cheshire,1564,156,54,23/03/2011,24/11/2026,1.23 MB,Clojure JSON and JSON SMILE (binary json format) encoding/decoding,Clojure,https://github.com/dakrone/cheshire
+67,devcards,1533,105,30,09/05/2014,17/09/2023,6.88 MB,Devcards aims to provide a visual REPL experience for ClojureScript,Clojure,https://github.com/bhauman/devcards
+68,core.logic,1507,122,1,27/04/2011,30/12/2025,3.07 MB,A logic programming library for Clojure & ClojureScript,Clojure,https://github.com/clojure/core.logic
 69,plumbing,1503,101,12,25/01/2013,01/07/2025,606.00 KB,Prismatic's Clojure(Script) utility belt,Clojure,https://github.com/plumatic/plumbing
-70,datalevin,1499,91,28,08/06/2020,21/11/2026,97.81 MB,"A simple, fast and versatile Datalog database",Clojure,https://github.com/datalevin/datalevin
+70,datalevin,1501,91,26,08/06/2020,03/12/2026,102.43 MB,"A simple, fast and versatile Datalog database",Clojure,https://github.com/datalevin/datalevin
 71,yesql,1497,109,57,24/09/2013,29/10/2026,304.00 KB,A Clojure library for using SQL.,Clojure,https://github.com/krisajenkins/yesql
 72,timbre,1487,173,4,28/05/2012,06/11/2025,1.45 MB,Pure Clojure/Script logging library,Clojure,https://github.com/taoensso/timbre
 73,seesaw,1485,143,72,21/03/2011,28/07/2023,2.32 MB,"Seesaw turns the Horror of Swing into a friendly, well-documented, Clojure library",Clojure,https://github.com/clj-commons/seesaw
 74,drake,1481,106,83,24/01/2013,12/04/2022,827.00 KB,"Data workflow tool, like a ""Make for data""",Clojure,https://github.com/Factual/drake
 75,Korma,1465,214,79,05/10/2011,15/10/2020,820.00 KB,Tasty SQL for Clojure.,Clojure,https://github.com/korma/Korma
 76,konstellate,1455,82,14,09/05/2019,25/07/2019,1010.00 KB,Free and Open Source GUI to Visualize Kubernetes Applications.,Clojure,https://github.com/jeremykross/konstellate
-77,GokuRakuJoudo,1421,125,74,01/09/2018,15/08/2025,883.00 KB,config karabiner with ease,Clojure,https://github.com/yqrashawn/GokuRakuJoudo
+77,GokuRakuJoudo,1422,125,74,01/09/2018,15/08/2025,883.00 KB,config karabiner with ease,Clojure,https://github.com/yqrashawn/GokuRakuJoudo
 78,Nightcode,1401,125,32,06/06/2013,24/04/2021,17.98 MB,An IDE for Clojure,Clojure,https://github.com/oakes/Nightcode
-79,sci,1394,109,42,11/08/2019,24/11/2026,3.80 MB,Configurable Clojure/Script interpreter suitable for scripting and Clojure DSLs,Clojure,https://github.com/babashka/sci
-80,cascalog,1374,173,41,31/03/2010,18/05/2023,2.36 MB,Data processing on Hadoop without the hassle.,Clojure,https://github.com/nathanmarz/cascalog
-81,integrant,1370,63,15,05/12/2016,07/01/2026,297.00 KB,Micro-framework for data-driven architecture,Clojure,https://github.com/weavejester/integrant
+79,sci,1397,109,41,11/08/2019,03/12/2026,3.56 MB,Configurable Clojure/Script interpreter suitable for scripting and Clojure DSLs,Clojure,https://github.com/babashka/sci
+80,cascalog,1373,173,41,31/03/2010,18/05/2023,2.36 MB,Data processing on Hadoop without the hassle.,Clojure,https://github.com/nathanmarz/cascalog
+81,integrant,1371,63,15,05/12/2016,07/01/2026,297.00 KB,Micro-framework for data-driven architecture,Clojure,https://github.com/weavejester/integrant
 82,garden,1370,94,45,09/04/2013,16/01/2024,633.00 KB,Generate CSS with Clojure,Clojure,https://github.com/noprompt/garden
 83,auto-parcel,1358,83,9,13/03/2014,12/02/2017,379.00 KB,Android Parcelable models made easy,Clojure,https://github.com/frankiesardo/auto-parcel
-84,clojure-lsp,1324,189,240,28/03/2018,26/11/2026,48.94 MB,Clojure & ClojureScript Language Server (LSP) implementation,Clojure,https://github.com/clojure-lsp/clojure-lsp
+84,clojure-lsp,1324,191,249,28/03/2018,04/12/2026,48.67 MB,Clojure & ClojureScript Language Server (LSP) implementation,Clojure,https://github.com/clojure-lsp/clojure-lsp
 85,duckling_old,1318,207,70,15/05/2014,30/05/2019,1.60 MB,Deprecated in favor of https://github.com/facebook/duckling,Clojure,https://github.com/facebookarchive/duckling_old
 86,core.typed,1315,70,0,02/02/2013,06/01/2026,13.47 MB,An optional type system for Clojure,Clojure,https://github.com/clojure/core.typed
 87,chestnut,1299,94,11,24/08/2014,23/06/2022,619.00 KB,Application template for Clojure + ClojureScript web apps,Clojure,https://github.com/plexus/chestnut
 88,cortex,1267,107,29,27/09/2016,10/09/2018,5.13 MB,Machine learning in Clojure,Clojure,https://github.com/rosejn/cortex
-89,liberator,1259,126,64,02/09/2012,28/09/2021,1.37 MB,Liberator is a Clojure library for building RESTful applications.,Clojure,https://github.com/clojure-liberator/liberator
+89,liberator,1260,126,64,02/09/2012,28/09/2021,1.37 MB,Liberator is a Clojure library for building RESTful applications.,Clojure,https://github.com/clojure-liberator/liberator
 90,mount,1255,88,30,19/10/2015,11/06/2026,1.62 MB,managing Clojure and ClojureScript app state since (reset),Clojure,https://github.com/tolitius/mount
-91,clara-rules,1237,113,89,27/07/2013,27/04/2026,2.40 MB,Forward-chaining rules in Clojure(Script),Clojure,https://github.com/oracle-samples/clara-rules
+91,clara-rules,1236,113,89,27/07/2013,27/04/2026,2.40 MB,Forward-chaining rules in Clojure(Script),Clojure,https://github.com/oracle-samples/clara-rules
 92,ultra,1232,34,8,04/01/2015,16/02/2023,5.72 MB,A Leiningen plugin for a superior development environment,Clojure,https://github.com/venantius/ultra
 93,cljfmt,1231,139,45,17/11/2014,22/10/2026,703.00 KB,A tool for formatting Clojure code,Clojure,https://github.com/weavejester/cljfmt
 94,criterium,1222,52,22,16/12/2009,26/10/2026,4.49 MB,Benchmarking library for clojure,Clojure,https://github.com/hugoduncan/criterium
 95,hitchhiker-tree,1221,63,18,19/02/2016,22/07/2018,393.00 KB,"Functional, persistent, off-heap, high performance data structure",Clojure,https://github.com/datacrypt-project/hitchhiker-tree
 96,core.match,1219,62,1,02/09/2011,30/12/2025,1.21 MB,An optimized pattern matching library for Clojure,Clojure,https://github.com/clojure/core.match
 97,libpython-clj,1211,74,37,16/05/2019,10/08/2026,2.37 MB,Python bindings for Clojure,Clojure,https://github.com/clj-python/libpython-clj
-98,carmine,1179,130,1,12/05/2012,21/11/2026,2.85 MB,Redis client + message queue for Clojure,Clojure,https://github.com/taoensso/carmine
+98,carmine,1180,130,1,12/05/2012,03/12/2026,3.12 MB,Redis client + message queue for Clojure,Clojure,https://github.com/taoensso/carmine
 99,test.check,1159,114,0,03/12/2013,30/12/2025,1.28 MB,QuickCheck for Clojure,Clojure,https://github.com/clojure/test.check
 100,duct,1155,52,12,09/09/2014,09/10/2025,590.00 KB,Server-side application framework for Clojure,Clojure,https://github.com/duct-framework/duct
 101,friend,1149,120,30,30/03/2012,08/03/2021,276.00 KB,An extensible authentication and authorization library for Clojure Ring web applications and services. ,Clojure,https://github.com/cemerick/friend
-102,frak,1130,38,1,29/07/2013,10/04/2019,63.00 KB,Transform collections of strings into regular expressions.,Clojure,https://github.com/noprompt/frak
-103,neanderthal,1130,61,8,14/08/2014,19/08/2026,4.32 MB,Fast Clojure Matrix Library,Clojure,https://github.com/uncomplicate/neanderthal
+102,neanderthal,1131,61,8,14/08/2014,19/08/2026,4.32 MB,Fast Clojure Matrix Library,Clojure,https://github.com/uncomplicate/neanderthal
+103,frak,1130,38,1,29/07/2013,10/04/2019,63.00 KB,Transform collections of strings into regular expressions.,Clojure,https://github.com/noprompt/frak
 104,cljs-devtools,1129,52,20,27/01/2015,08/04/2023,923.00 KB,A collection of Chrome DevTools enhancements for ClojureScript developers,Clojure,https://github.com/binaryage/cljs-devtools
-105,biff,1125,57,3,27/03/2020,12/11/2026,3.13 MB,A Clojure web framework for solo developers.,Clojure,https://github.com/jacobobryant/biff
+105,biff,1125,57,3,27/03/2020,02/12/2026,3.14 MB,A Clojure web framework for solo developers.,Clojure,https://github.com/jacobobryant/biff
 106,compojure-api,1123,143,54,07/01/2014,04/11/2024,3.28 MB,Sweet web apis with Compojure & Swagger,Clojure,https://github.com/metosin/compojure-api
-107,nippy,1116,62,2,01/07/2012,20/11/2026,2.37 MB,Fast serialization library for Clojure,Clojure,https://github.com/taoensso/nippy
-108,cljfx,1107,52,23,22/12/2018,26/11/2026,1.40 MB,"Declarative, functional and extensible wrapper of JavaFX inspired by react and re-frame",Clojure,https://github.com/cljfx/cljfx
-109,lein-cljsbuild,1092,148,49,29/12/2011,19/03/2021,840.00 KB,Leiningen plugin to make ClojureScript development easy.,Clojure,https://github.com/emezeske/lein-cljsbuild
+107,nippy,1117,62,1,01/07/2012,03/12/2026,2.50 MB,Fast serialization library for Clojure,Clojure,https://github.com/taoensso/nippy
+108,cljfx,1106,52,23,22/12/2018,26/11/2026,1.40 MB,"Declarative, functional and extensible wrapper of JavaFX inspired by react and re-frame",Clojure,https://github.com/cljfx/cljfx
+109,lein-cljsbuild,1093,148,49,29/12/2011,19/03/2021,840.00 KB,Leiningen plugin to make ClojureScript development easy.,Clojure,https://github.com/emezeske/lein-cljsbuild
 110,eastwood,1082,63,37,06/01/2012,10/07/2024,3.51 MB,Clojure lint tool,Clojure,https://github.com/jonase/eastwood
 111,4clojure,1068,220,63,12/04/2011,08/08/2021,3.38 MB,An interactive problem website for learning Clojure,Clojure,https://github.com/4clojure/4clojure
 112,clojuredocs,1066,82,35,29/06/2010,09/11/2023,11.38 MB,clojuredocs.org web app,Clojure,https://github.com/zk/clojuredocs
-113,eca,1061,94,82,16/06/2025,26/11/2026,60.91 MB,Editor Code Assistant (ECA) - AI pair programming capabilities agnostic of editor,Clojure,https://github.com/editor-code-assistant/eca
-114,manifold,1058,107,33,04/03/2014,16/03/2026,1.56 MB,A compatibility layer for event-driven abstractions,Clojure,https://github.com/clj-commons/manifold
-115,Selmer,1049,118,22,22/07/2013,03/10/2026,1.39 MB,"A fast, Django inspired template system in Clojure.",Clojure,https://github.com/yogthos/Selmer
-116,functional-programming-learning-path,1046,83,1,18/08/2018,22/10/2024,53.34 MB,✨ A Learning Path for Functional Programming,Clojure,https://github.com/imteekay/functional-programming-learning-path
-117,citysdk,1042,181,6,02/02/2015,10/06/2026,2.36 GB,"Convenient JavaScript utilities for working with Census APIs: Statistics, Cartographic GeoJSON, lat/lng -> FIPS, and other niceties (written in ClojureScript)",Clojure,https://github.com/uscensusbureau/citysdk
+113,eca,1063,97,83,16/06/2025,02/12/2026,61.93 MB,Editor Code Assistant (ECA) - AI pair programming capabilities agnostic of editor,Clojure,https://github.com/editor-code-assistant/eca
+114,manifold,1057,107,33,04/03/2014,16/03/2026,1.56 MB,A compatibility layer for event-driven abstractions,Clojure,https://github.com/clj-commons/manifold
+115,Selmer,1048,119,22,22/07/2013,03/10/2026,1.39 MB,"A fast, Django inspired template system in Clojure.",Clojure,https://github.com/yogthos/Selmer
+116,functional-programming-learning-path,1045,83,1,18/08/2018,22/10/2024,53.34 MB,✨ A Learning Path for Functional Programming,Clojure,https://github.com/imteekay/functional-programming-learning-path
+117,citysdk,1043,181,6,02/02/2015,10/06/2026,2.36 GB,"Convenient JavaScript utilities for working with Census APIs: Statistics, Cartographic GeoJSON, lat/lng -> FIPS, and other niceties (written in ClojureScript)",Clojure,https://github.com/uscensusbureau/citysdk
 118,portal,1039,93,14,03/06/2020,15/11/2026,7.27 MB,A clojure tool to navigate through your data.,Clojure,https://github.com/djblue/portal
 119,hoplon,1028,65,38,15/05/2013,11/10/2024,1.99 MB,Simple and powerful tool for building web apps out of highly composable elements in ClojureScript.,Clojure,https://github.com/hoplon/hoplon
 120,amazonica,1000,199,46,10/03/2013,22/07/2025,1.34 MB,A comprehensive Clojure client for the entire Amazon AWS api.,Clojure,https://github.com/mcohen01/amazonica
 121,geom,999,78,33,19/02/2014,22/03/2025,8.76 MB,2D/3D geometry toolkit for Clojure/Clojurescript,Clojure,https://github.com/thi-ng/geom
 122,bidi,998,87,60,20/12/2013,15/03/2023,730.00 KB,Bidirectional URI routing,Clojure,https://github.com/juxt/bidi
-123,netrunner,990,427,238,23/04/2014,18/11/2026,110.93 MB,,Clojure,https://github.com/mtgred/netrunner
-124,meander,986,57,21,27/10/2017,08/09/2023,3.12 MB,Tools for transparent data transformation,Clojure,https://github.com/noprompt/meander
-125,etaoin,976,95,16,13/01/2017,13/08/2026,5.39 MB,Pure Clojure Webdriver protocol implementation,Clojure,https://github.com/clj-commons/etaoin
+123,netrunner,991,428,233,23/04/2014,03/12/2026,111.74 MB,,Clojure,https://github.com/mtgred/netrunner
+124,meander,987,57,21,27/10/2017,08/09/2023,3.12 MB,Tools for transparent data transformation,Clojure,https://github.com/noprompt/meander
+125,etaoin,976,95,16,13/01/2017,03/12/2026,5.34 MB,Pure Clojure Webdriver protocol implementation,Clojure,https://github.com/clj-commons/etaoin
 126,nbb,972,56,14,27/07/2021,12/11/2026,2.18 MB,Scripting in Clojure on Node.js using SCI,Clojure,https://github.com/babashka/nbb
-127,cats,970,68,33,13/06/2014,20/03/2025,1.60 MB,Category Theory and Algebraic abstractions for Clojure and ClojureScript.,Clojure,https://github.com/funcool/cats
-128,liquid,970,43,10,04/11/2016,11/03/2022,1.36 MB,"Clojure Text Editor, for editing clojure code and markdown. Written entirely in Clojure with inspiration from Emacs and Vim.",Clojure,https://github.com/mogenslund/liquid
+127,liquid,970,43,10,04/11/2016,11/03/2022,1.36 MB,"Clojure Text Editor, for editing clojure code and markdown. Written entirely in Clojure with inspiration from Emacs and Vim.",Clojure,https://github.com/mogenslund/liquid
+128,cats,970,68,33,13/06/2014,20/03/2025,1.60 MB,Category Theory and Algebraic abstractions for Clojure and ClojureScript.,Clojure,https://github.com/funcool/cats
 129,programming-language-research,956,64,1,16/04/2019,22/10/2024,36.70 MB,"✨ Programming Language Research, Applied PLT & Compilers",Clojure,https://github.com/imteekay/programming-language-research
 130,logic-tutorial,940,80,14,29/04/2011,30/10/2018,339.00 KB,A Very Gentle Introduction to Relational Programming,Clojure,https://github.com/swannodette/logic-tutorial
 131,play-clj,939,72,9,29/12/2013,11/03/2019,56.50 MB,A Clojure game library,Clojure,https://github.com/oakes/play-clj
-132,squint,938,64,18,13/08/2022,26/11/2026,5.04 MB,Light-weight ClojureScript dialect,Clojure,https://github.com/squint-cljs/squint
+132,squint,939,64,18,13/08/2022,03/12/2026,4.39 MB,Light-weight ClojureScript dialect,Clojure,https://github.com/squint-cljs/squint
 133,braid,937,53,39,08/01/2016,22/01/2026,6.11 MB, Braid is a team-chat app with a novel UI that leads to better conversations.,Clojure,https://github.com/braidchat/braid
 134,expound,935,20,10,25/06/2017,29/10/2026,1.99 MB,Human-optimized error messages for clojure.spec,Clojure,https://github.com/bhb/expound
 135,environ,935,72,20,04/04/2012,15/04/2024,67.00 KB,Library for managing environment variables in Clojure,Clojure,https://github.com/weavejester/environ
-136,pronoun.is,924,99,23,03/03/2015,18/11/2026,194.00 KB,Show people how to use pronouns!,Clojure,https://github.com/witch-house/pronoun.is
+136,pronoun.is,924,98,23,03/03/2015,18/11/2026,194.00 KB,Show people how to use pronouns!,Clojure,https://github.com/witch-house/pronoun.is
 137,clojurec,921,57,5,06/06/2012,25/04/2018,1.17 MB,A Clojure implementation on top of C,Clojure,https://github.com/schani/clojurec
-138,titanoboa,920,50,13,09/05/2018,16/09/2022,9.13 MB,"Titanoboa makes complex workflows easy. It is a low-code workflow orchestration platform for JVM - distributed, highly scalable and fault tolerant.",Clojure,https://github.com/commsor/titanoboa
-139,pulsar,919,50,11,10/04/2013,05/02/2020,3.93 MB,"Fibers, Channels and Actors for Clojure",Clojure,https://github.com/puniverse/pulsar
+138,pulsar,919,50,11,10/04/2013,05/02/2020,3.93 MB,"Fibers, Channels and Actors for Clojure",Clojure,https://github.com/puniverse/pulsar
+139,titanoboa,919,50,13,09/05/2018,16/09/2022,9.13 MB,"Titanoboa makes complex workflows easy. It is a low-code workflow orchestration platform for JVM - distributed, highly scalable and fault tolerant.",Clojure,https://github.com/commsor/titanoboa
 140,medley,918,72,8,26/08/2013,18/08/2026,334.00 KB,A lightweight library of useful Clojure functions,Clojure,https://github.com/weavejester/medley
 141,markright,915,55,14,12/10/2015,09/12/2025,11.96 MB,➡ Tauri powered markdown editor with live preview,Clojure,https://github.com/dvcrn/markright
-142,nrepl,910,112,49,21/09/2010,19/11/2026,2.95 MB,"A Clojure network REPL that provides a server and client, along with some common APIs of use to IDEs and other tools that may need to evaluate Clojure code in remote environments.",Clojure,https://github.com/nrepl/nrepl
+142,nrepl,911,112,49,21/09/2010,19/11/2026,2.95 MB,"A Clojure network REPL that provides a server and client, along with some common APIs of use to IDEs and other tools that may need to evaluate Clojure code in remote environments.",Clojure,https://github.com/nrepl/nrepl
 143,tesser,893,39,3,11/11/2014,17/07/2026,646.00 KB,"Clojure reducers, but for parallel execution: locally and on distributed systems.",Clojure,https://github.com/aphyr/tesser
-144,loom,893,108,16,20/03/2013,21/11/2026,1.26 MB,Graph library for Clojure,Clojure,https://github.com/clj-commons/loom
+144,loom,893,109,17,20/03/2013,21/11/2026,1.26 MB,Graph library for Clojure,Clojure,https://github.com/clj-commons/loom
 145,wonderland-clojure-katas,877,501,1,13/12/2014,28/10/2023,378.00 KB,Clojure Katas inspired by Alice in Wonderland,Clojure,https://github.com/gigasquid/wonderland-clojure-katas
-146,next-jdbc,870,96,0,10/01/2019,19/11/2026,1.66 MB,A modern low-level Clojure wrapper for JDBC-based access to databases.,Clojure,https://github.com/seancorfield/next-jdbc
-147,clojupyter,869,96,13,09/05/2014,18/03/2025,38.34 MB,a Jupyter kernel for Clojure,Clojure,https://github.com/clojupyter/clojupyter
+146,next-jdbc,871,96,0,10/01/2019,27/11/2026,1.67 MB,A modern low-level Clojure wrapper for JDBC-based access to databases.,Clojure,https://github.com/seancorfield/next-jdbc
+147,clojupyter,869,95,13,09/05/2014,18/03/2025,38.34 MB,a Jupyter kernel for Clojure,Clojure,https://github.com/clojupyter/clojupyter
 148,flow-storm-debugger,867,39,23,08/09/2020,21/08/2026,50.68 MB,A debugger for Clojure and ClojureScript with some unique features.,Clojure,https://github.com/flow-storm/flow-storm-debugger
-149,kaocha,867,83,48,17/04/2018,09/10/2025,1.68 MB,Full featured next gen Clojure test runner,Clojure,https://github.com/lambdaisland/kaocha
-150,lt-cljs-tutorial,860,120,10,15/01/2014,08/10/2015,656.00 KB,A ClojureScript Programming Language Tutorial for Light Table Users,Clojure,https://github.com/swannodette/lt-cljs-tutorial
+149,kaocha,866,83,48,17/04/2018,09/10/2025,1.68 MB,Full featured next gen Clojure test runner,Clojure,https://github.com/lambdaisland/kaocha
+150,lt-cljs-tutorial,859,120,10,15/01/2014,08/10/2015,656.00 KB,A ClojureScript Programming Language Tutorial for Light Table Users,Clojure,https://github.com/swannodette/lt-cljs-tutorial
 151,buddy,842,36,5,15/01/2014,28/05/2021,552.00 KB,Security library for Clojure,Clojure,https://github.com/funcool/buddy
-152,marginalia,841,79,44,26/10/2010,30/07/2026,10.81 MB,Ultra-lightweight literate programming for clojure inspired by docco,Clojure,https://github.com/clj-commons/marginalia
+152,marginalia,842,79,44,26/10/2010,30/07/2026,10.81 MB,Ultra-lightweight literate programming for clojure inspired by docco,Clojure,https://github.com/clj-commons/marginalia
 153,reagent-cookbook,841,84,2,29/10/2014,25/03/2022,1.02 MB,Examples of how to accomplish specific tasks in a Reagent webapp.,Clojure,https://github.com/reagent-project/reagent-cookbook
 154,oz,833,76,66,12/02/2018,02/04/2024,27.14 MB,Data visualizations in Clojure and ClojureScript using Vega and Vega-lite,Clojure,https://github.com/metasoarous/oz
-155,javelin,826,42,7,14/02/2013,31/10/2023,470.00 KB,Spreadsheet-like dataflow programming in ClojureScript.,Clojure,https://github.com/hoplon/javelin
-156,aero,825,59,21,15/05/2015,01/05/2026,294.00 KB,"A small library for explicit, intentful configuration.",Clojure,https://github.com/juxt/aero
-157,re-com,825,143,58,14/07/2014,23/11/2026,7.74 MB,A ClojureScript library of reusable components for Reagent,Clojure,https://github.com/day8/re-com
+155,re-com,826,143,58,14/07/2014,23/11/2026,7.74 MB,A ClojureScript library of reusable components for Reagent,Clojure,https://github.com/day8/re-com
+156,javelin,826,42,7,14/02/2013,31/10/2023,470.00 KB,Spreadsheet-like dataflow programming in ClojureScript.,Clojure,https://github.com/hoplon/javelin
+157,aero,825,59,21,15/05/2015,01/05/2026,294.00 KB,"A small library for explicit, intentful configuration.",Clojure,https://github.com/juxt/aero
 158,sicmutils,822,70,14,08/09/2014,18/06/2025,5.71 MB,"Computer Algebra, Physics and Differential Geometry in Clojure.",Clojure,https://github.com/sicmutils/sicmutils
 159,pallet,808,114,125,17/02/2010,25/05/2018,13.24 MB,Automates controlling and provisioning cloud server instances. DevOps for the JVM.,Clojure,https://github.com/pallet/pallet
-160,missionary,801,33,50,02/06/2018,05/11/2026,571.00 KB,A functional effect and streaming system for Clojure/Script,Clojure,https://github.com/leonoel/missionary
-161,clojure-mcp,790,83,10,29/03/2025,03/10/2026,2.14 MB,Clojure MCP,Clojure,https://github.com/bhauman/clojure-mcp
-162,aws-api,787,99,43,27/07/2018,16/11/2026,1.46 MB,"AWS, data driven",Clojure,https://github.com/cognitect-labs/aws-api
+160,missionary,803,33,50,02/06/2018,05/11/2026,571.00 KB,A functional effect and streaming system for Clojure/Script,Clojure,https://github.com/leonoel/missionary
+161,clojure-mcp,789,83,2,29/03/2025,03/12/2026,2.07 MB,Clojure MCP,Clojure,https://github.com/bhauman/clojure-mcp
+162,aws-api,787,100,44,27/07/2018,16/11/2026,1.46 MB,"AWS, data driven",Clojure,https://github.com/cognitect-labs/aws-api
 163,Nightlight,784,34,13,28/09/2016,26/12/2019,3.16 MB,An embedded editor for Clojure,Clojure,https://github.com/oakes/Nightlight
 164,dirac,776,28,20,15/12/2015,26/08/2022,242.58 MB,A Chrome DevTools fork for ClojureScript developers,Clojure,https://github.com/binaryage/dirac
 165,vr-logorrhoe,775,0,0,02/05/2019,02/05/2019,524.00 KB,,Clojure,https://github.com/voicerepublic/vr-logorrhoe
 166,secretary,774,62,21,11/03/2012,13/12/2020,175.00 KB,A client-side router for ClojureScript.,Clojure,https://github.com/clj-commons/secretary
 167,tools.cli,769,52,1,20/04/2011,21/11/2026,426.00 KB,Command-line processing,Clojure,https://github.com/clojure/tools.cli
 168,tech.ml.dataset,763,34,31,14/02/2019,02/10/2026,9.11 MB,A Clojure high performance data processing system,Clojure,https://github.com/techascent/tech.ml.dataset
-169,clojure-opennlp,757,80,4,17/02/2010,27/11/2018,32.82 MB,Natural Language Processing in Clojure (opennlp),Clojure,https://github.com/dakrone/clojure-opennlp
-170,dommy,756,71,12,13/01/2013,07/01/2018,345.00 KB,A tiny ClojureScript DOM manipulation and event library,Clojure,https://github.com/plumatic/dommy
-171,cider-nrepl,750,181,25,21/12/2013,26/11/2026,4.07 MB,"A collection of nREPL middleware to enhance Clojure editors with common functionality like definition lookup, code completion, etc. ",Clojure,https://github.com/clojure-emacs/cider-nrepl
+169,dommy,756,71,12,13/01/2013,07/01/2018,345.00 KB,A tiny ClojureScript DOM manipulation and event library,Clojure,https://github.com/plumatic/dommy
+170,clojure-opennlp,756,80,4,17/02/2010,27/11/2018,32.82 MB,Natural Language Processing in Clojure (opennlp),Clojure,https://github.com/dakrone/clojure-opennlp
+171,cider-nrepl,750,182,24,21/12/2013,01/12/2026,4.12 MB,"A collection of nREPL middleware to enhance Clojure editors with common functionality like definition lookup, code completion, etc. ",Clojure,https://github.com/clojure-emacs/cider-nrepl
 172,rebel-readline,747,40,67,12/01/2018,20/06/2026,510.00 KB,Terminal readline library for Clojure dialects,Clojure,https://github.com/bhauman/rebel-readline
-173,beat-link-trigger,741,56,5,13/05/2016,02/11/2026,62.71 MB,Trigger events and automate shows in response to events on Pioneer CDJs,Clojure,https://github.com/Deep-Symmetry/beat-link-trigger
+173,beat-link-trigger,743,57,5,13/05/2016,02/11/2026,62.71 MB,Trigger events and automate shows in response to events on Pioneer CDJs,Clojure,https://github.com/Deep-Symmetry/beat-link-trigger
 174,noir,740,79,23,11/05/2011,13/12/2012,780.00 KB,A framework for writing web applications in clojure.,Clojure,https://github.com/noir-clojure/noir
 175,jet,739,42,10,18/07/2019,11/09/2026,360.00 KB,"CLI to transform between JSON, EDN, YAML and Transit using Clojure",Clojure,https://github.com/borkdude/jet
-176,java.jdbc,731,134,1,17/04/2011,02/01/2026,2.13 MB,JDBC from Clojure (formerly clojure.contrib.sql),Clojure,https://github.com/clojure/java.jdbc
-177,vscode-theme-alabaster,729,35,10,27/04/2017,05/11/2025,760.00 KB,A light theme for Visual Studio Code,Clojure,https://github.com/tonsky/vscode-theme-alabaster
-178,elle,718,41,7,23/02/2020,16/10/2026,12.79 MB,Black-box transactional safety checker based on cycle detection,Clojure,https://github.com/jepsen-io/elle
-179,ethlance,715,122,9,20/11/2016,26/10/2026,24.33 MB,Ethlance is the first job market platform built entirely on the Ethereum blockchain. Free to use forever!,Clojure,https://github.com/district0x/ethlance
+176,java.jdbc,731,133,1,17/04/2011,02/01/2026,2.13 MB,JDBC from Clojure (formerly clojure.contrib.sql),Clojure,https://github.com/clojure/java.jdbc
+177,vscode-theme-alabaster,730,35,10,27/04/2017,05/11/2025,760.00 KB,A light theme for Visual Studio Code,Clojure,https://github.com/tonsky/vscode-theme-alabaster
+178,elle,718,41,7,23/02/2020,03/12/2026,12.86 MB,Black-box transactional safety checker based on cycle detection,Clojure,https://github.com/jepsen-io/elle
+179,ethlance,715,122,9,20/11/2016,03/12/2026,24.43 MB,Ethlance is the first job market platform built entirely on the Ethereum blockchain. Free to use forever!,Clojure,https://github.com/district0x/ethlance
 180,core.matrix,713,109,73,03/01/2013,07/12/2022,5.03 MB,core.matrix : Multi-dimensional array programming API for Clojure,Clojure,https://github.com/mikera/core.matrix
 181,lamina,713,56,0,03/11/2010,15/09/2015,4.48 MB,not under active development - event-driven workflows for clojure,Clojure,https://github.com/ztellman/lamina
 182,hugsql,710,53,6,07/10/2015,02/12/2024,1.29 MB,A Clojure library for embracing SQL,Clojure,https://github.com/layerware/hugsql
 183,clj-pdf,700,97,43,11/04/2012,30/09/2026,16.58 MB,PDF generation library for Clojure,Clojure,https://github.com/clj-pdf/clj-pdf
 184,krell,694,35,14,23/03/2020,13/06/2024,574.00 KB,Simple ClojureScript React Native Tooling,Clojure,https://github.com/vouch-opensource/krell
-185,migratus,691,100,23,02/12/2011,27/09/2026,684.00 KB,MIGRATE ALL THE THINGS!,Clojure,https://github.com/yogthos/migratus
-186,sablono,688,66,16,21/12/2013,04/08/2020,675.00 KB,Lisp/Hiccup style templating for Facebook's React in ClojureScript.,Clojure,https://github.com/r0man/sablono
-187,codox,687,97,48,30/10/2011,14/08/2024,585.00 KB,Clojure documentation tool,Clojure,https://github.com/weavejester/codox
+185,migratus,691,101,23,02/12/2011,30/11/2026,703.00 KB,MIGRATE ALL THE THINGS!,Clojure,https://github.com/yogthos/migratus
+186,codox,688,97,48,30/10/2011,14/08/2024,585.00 KB,Clojure documentation tool,Clojure,https://github.com/weavejester/codox
+187,sablono,687,64,16,21/12/2013,04/08/2020,675.00 KB,Lisp/Hiccup style templating for Facebook's React in ClojureScript.,Clojure,https://github.com/r0man/sablono
 188,spacewar,681,68,6,03/09/2018,02/09/2026,1001.00 KB,Space War starting in Episode 55 of cleancoders.com,Clojure,https://github.com/unclebob/spacewar
 189,hickory,681,56,13,17/05/2012,09/11/2026,297.00 KB,HTML as data,Clojure,https://github.com/clj-commons/hickory
-190,cljs-ajax,677,132,25,09/04/2013,20/10/2026,533.00 KB,simple asynchronous Ajax client for ClojureScript and Clojure,Clojure,https://github.com/JulianBirch/cljs-ajax
-191,helix,676,51,15,22/11/2019,11/11/2026,3.45 MB,"A simple, easy to use library for React development in ClojureScript.",Clojure,https://github.com/lilactown/helix
+190,helix,677,51,15,22/11/2019,11/11/2026,3.45 MB,"A simple, easy to use library for React development in ClojureScript.",Clojure,https://github.com/lilactown/helix
+191,cljs-ajax,677,132,25,09/04/2013,20/10/2026,533.00 KB,simple asynchronous Ajax client for ClojureScript and Clojure,Clojure,https://github.com/JulianBirch/cljs-ajax
 192,lambdacd,671,57,25,14/09/2014,27/01/2023,21.04 MB,a library to define a continuous delivery pipeline in code,Clojure,https://github.com/flosell/lambdacd
-193,rewrite-clj,669,59,38,19/07/2013,20/11/2026,11.36 MB,Rewrite Clojure code and edn,Clojure,https://github.com/clj-commons/rewrite-clj
-194,cherry,667,26,14,20/07/2022,03/09/2026,1.09 MB,Experimental ClojureScript to ES6 module compiler,Clojure,https://github.com/squint-cljs/cherry
+193,rewrite-clj,669,59,39,19/07/2013,02/12/2026,11.11 MB,Rewrite Clojure code and edn,Clojure,https://github.com/clj-commons/rewrite-clj
+194,cherry,668,26,14,20/07/2022,30/11/2026,1.15 MB,Experimental ClojureScript to ES6 module compiler,Clojure,https://github.com/squint-cljs/cherry
 195,tools.nrepl,664,78,5,12/10/2010,30/12/2025,857.00 KB,"A Clojure network REPL that provides a server and client, along with some common APIs of use to IDEs and other tools that may need to evaluate Clojure code in remote environments.",Clojure,https://github.com/clojure/tools.nrepl
-196,precept,663,33,38,07/03/2017,06/12/2022,1.29 MB,A declarative programming framework,Clojure,https://github.com/CoNarrative/precept
-197,asami,663,30,67,09/04/2018,30/03/2022,33.89 MB,A graph store for Clojure and ClojureScript,Clojure,https://github.com/threatgrid/asami
+196,asami,663,30,67,09/04/2018,30/03/2022,33.89 MB,A graph store for Clojure and ClojureScript,Clojure,https://github.com/threatgrid/asami
+197,precept,662,33,38,07/03/2017,06/12/2022,1.29 MB,A declarative programming framework,Clojure,https://github.com/CoNarrative/precept
 198,claypoole,658,28,8,11/02/2014,15/09/2024,315.00 KB,Claypoole: Threadpool tools for Clojure,Clojure,https://github.com/clj-commons/claypoole
 199,slingshot,655,29,12,13/06/2011,21/10/2019,403.00 KB,Enhanced try and throw for Clojure leveraging Clojure's capabilities,Clojure,https://github.com/scgilardi/slingshot
 200,figwheel-main,655,88,110,27/06/2018,21/06/2026,2.45 MB,Figwheel Main provides tooling for developing ClojureScript applications,Clojure,https://github.com/bhauman/figwheel-main
-201,yamlscript,652,62,19,03/07/2022,04/11/2026,94.75 MB,Programming in YAML,Clojure,https://github.com/yaml/yamlscript
+201,yamlscript,655,62,20,03/07/2022,27/11/2026,103.97 MB,Programming in YAML,Clojure,https://github.com/yaml/yamlscript
 202,re-frame-10x,650,69,25,04/11/2016,05/05/2026,17.57 MB,A debugging dashboard for re-frame.  X-ray vision as tooling.,Clojure,https://github.com/day8/re-frame-10x
-203,docjure,649,128,37,30/03/2010,02/11/2025,655.00 KB,Read and write Office Excel documents from Clojure,Clojure,https://github.com/mjul/docjure
+203,docjure,649,128,37,30/03/2010,01/12/2026,666.00 KB,Read and write Office Excel documents from Clojure,Clojure,https://github.com/mjul/docjure
 204,luminus-template,649,143,34,24/12/2012,27/02/2026,2.89 MB,a template project for the Luminus framework,Clojure,https://github.com/luminus-framework/luminus-template
 205,tick,646,61,6,26/10/2016,25/10/2026,3.19 MB,Time as a value.,Clojure,https://github.com/juxt/tick
 206,membrane,646,20,43,11/03/2020,12/08/2026,33.17 MB,A Simple UI Library That Runs Anywhere,Clojure,https://github.com/phronmophobic/membrane
-207,ragtime,643,83,18,19/11/2011,23/09/2025,447.00 KB,Database-independent migration library,Clojure,https://github.com/weavejester/ragtime
-208,SQLiDetector,643,113,2,27/07/2022,08/11/2026,31.27 MB,"Simple python script supported with BurpBouty profile that helps you to detect SQL injection ""Error based"" by sending multiple requests with 14 payloads and checking for 152 regex patterns for different databases.",Clojure,https://github.com/eslam3kl/SQLiDetector
+207,SQLiDetector,646,113,2,27/07/2022,29/11/2026,32.06 MB,"Simple python script supported with BurpBouty profile that helps you to detect SQL injection ""Error based"" by sending multiple requests with 14 payloads and checking for 152 regex patterns for different databases.",Clojure,https://github.com/eslam3kl/SQLiDetector
+208,ragtime,643,83,18,19/11/2011,23/09/2025,447.00 KB,Database-independent migration library,Clojure,https://github.com/weavejester/ragtime
 209,lein-droid,639,57,27,28/04/2012,13/02/2019,728.00 KB,A Leiningen plugin for building Clojure/Android projects,Clojure,https://github.com/clojure-android/lein-droid
-210,typedclojure,636,11,24,20/02/2020,15/11/2026,19.01 MB,An optional type system for Clojure,Clojure,https://github.com/typedclojure/typedclojure
+210,typedclojure,637,11,24,20/02/2020,15/11/2026,19.01 MB,An optional type system for Clojure,Clojure,https://github.com/typedclojure/typedclojure
 211,pathom,634,62,13,28/07/2017,09/01/2024,21.23 MB,Pathom is a Clojure(script) engine for processing EQL requests.,Clojure,https://github.com/wilkerlucio/pathom
 212,tools.namespace,632,61,1,22/04/2011,02/01/2026,588.00 KB,Tools for managing namespaces in Clojure,Clojure,https://github.com/clojure/tools.namespace
 213,reveal,632,24,14,17/02/2020,03/03/2026,9.06 MB,Read Eval Visualize Loop for Clojure,Clojure,https://github.com/vlaaad/reveal
@@ -216,26 +216,26 @@ Ranking,Project Name,Stars,Forks,Open Issues,Created At,Last Commit,Size,Descrip
 215,pretty,627,29,1,18/10/2013,22/11/2026,4.07 MB,"Library for helping print things prettily, in Clojure - ANSI fonts, formatted exceptions",Clojure,https://github.com/clj-commons/pretty
 216,zprint,625,54,48,22/09/2016,14/05/2025,3.25 MB,"Executables, uberjar, and library to beautifully format Clojure and Clojurescript source code and s-expressions.",Clojure,https://github.com/kkinnear/zprint
 217,orchestra,625,24,9,29/03/2017,01/01/2021,194.00 KB,Complete instrumentation for clojure.spec,Clojure,https://github.com/jeaye/orchestra
-218,klangmeister,620,22,9,26/12/2015,08/01/2020,2.35 MB,A musical scratchpad.,Clojure,https://github.com/ctford/klangmeister
-219,polylith,618,57,8,09/06/2019,01/11/2026,51.20 MB,A tool used to develop Polylith based architectures in Clojure.,Clojure,https://github.com/polyfy/polylith
-220,enlive-tutorial,615,78,19,26/01/2010,02/01/2019,365.00 KB,An Easy Introduction to Enlive,Clojure,https://github.com/swannodette/enlive-tutorial
+218,polylith,622,57,8,09/06/2019,01/11/2026,51.20 MB,A tool used to develop Polylith based architectures in Clojure.,Clojure,https://github.com/polyfy/polylith
+219,klangmeister,620,22,9,26/12/2015,08/01/2020,2.35 MB,A musical scratchpad.,Clojure,https://github.com/ctford/klangmeister
+220,enlive-tutorial,614,78,19,26/01/2010,02/01/2019,365.00 KB,An Easy Introduction to Enlive,Clojure,https://github.com/swannodette/enlive-tutorial
 221,atea,613,24,23,16/02/2012,03/03/2012,1.31 MB,A minimalistic menu bar time tracker for MacOS,Clojure,https://github.com/pkamenarsky/atea
 222,quiescent,610,46,4,07/02/2014,11/12/2017,234.00 KB,A lightweight ClojureScript abstraction over ReactJS,Clojure,https://github.com/levand/quiescent
 223,ghostwheel,608,15,15,26/06/2018,17/02/2024,462.00 KB,Hassle-free inline clojure.spec with semi-automatic generative testing and side effect detection,Clojure,https://github.com/gnl/ghostwheel
 224,system,608,78,12,25/07/2014,16/10/2026,1.95 MB,Reloaded components à la carte,Clojure,https://github.com/danielsz/system
 225,precursor,607,42,8,27/09/2014,17/05/2024,50.19 MB,Create mockups with real-time collaboration,Clojure,https://github.com/PrecursorApp/precursor
-226,spec-tools,605,90,72,22/06/2016,25/03/2026,1.27 MB,Clojure(Script) tools for clojure.spec,Clojure,https://github.com/metosin/spec-tools
+226,spec-tools,606,90,72,22/06/2016,25/03/2026,1.27 MB,Clojure(Script) tools for clojure.spec,Clojure,https://github.com/metosin/spec-tools
 227,ubergraph,603,35,10,08/04/2014,15/05/2024,428.00 KB,An all-purpose Clojure graph data structure that implements Loom protocols and more.,Clojure,https://github.com/Engelberg/ubergraph
 228,scope-capture,603,14,15,02/10/2017,17/07/2024,95.00 KB,Project your Clojure(Script) REPL into the same context as your code when it ran,Clojure,https://github.com/vvvvalvalval/scope-capture
 229,spectrum,603,18,14,04/07/2016,17/04/2021,1.35 MB,,Clojure,https://github.com/arohner/spectrum
 230,programming-clojure,602,133,5,08/12/2008,13/01/2021,27.23 MB,Sample code for the book,Clojure,https://github.com/stuarthalloway/programming-clojure
 231,re-frame-template,601,87,1,02/03/2015,30/04/2026,1.28 MB,A Leiningen template for creating a re-frame application (client only) with a shadow-cljs build.,Clojure,https://github.com/day8/re-frame-template
-232,flambo,600,80,14,07/01/2014,31/07/2018,729.00 KB,A Clojure DSL for Apache Spark,Clojure,https://github.com/sorenmacbeth/flambo
-233,joyride,599,21,3,23/04/2022,26/11/2026,8.85 MB,Making VS Code Hackable like Emacs since 2022,Clojure,https://github.com/BetterThanTomorrow/joyride
+232,flambo,599,80,14,07/01/2014,31/07/2018,729.00 KB,A Clojure DSL for Apache Spark,Clojure,https://github.com/sorenmacbeth/flambo
+233,joyride,599,21,3,23/04/2022,29/11/2026,9.17 MB,Making VS Code Hackable like Emacs since 2022,Clojure,https://github.com/BetterThanTomorrow/joyride
 234,postal,599,86,42,20/04/2009,28/09/2025,254.00 KB,Clojure email support,Clojure,https://github.com/drewr/postal
 235,martian,597,47,22,18/04/2016,19/11/2026,22.72 MB,"The HTTP abstraction library for Clojure/script, supporting OpenAPI, Swagger, Schema, re-frame and more",Clojure,https://github.com/oliyh/martian
 236,potemkin,596,56,15,04/09/2010,07/02/2026,201.00 KB,some ideas which are almost good,Clojure,https://github.com/clj-commons/potemkin
-237,cljs-electron,595,50,0,02/01/2015,07/04/2020,113.00 KB,ClojureScript + Electron + Figwheel + Reagent  = ❤❤❤,Clojure,https://github.com/Gonzih/cljs-electron
+237,cljs-electron,595,51,0,02/01/2015,07/04/2020,113.00 KB,ClojureScript + Electron + Figwheel + Reagent  = ❤❤❤,Clojure,https://github.com/Gonzih/cljs-electron
 238,xforms,593,32,13,03/09/2015,22/01/2024,1.26 MB,Extra transducers and reducing fns for Clojure(script),Clojure,https://github.com/cgrand/xforms
 239,clojurecademy,592,44,7,17/10/2017,04/06/2020,547.00 KB,Clojurecademy Web Application,Clojure,https://github.com/clojurecademy/clojurecademy
 240,cljs-http,591,92,32,04/02/2012,14/08/2025,226.00 KB,A ClojureScript HTTP library.,Clojure,https://github.com/r0man/cljs-http
@@ -244,76 +244,76 @@ Ranking,Project Name,Stars,Forks,Open Issues,Created At,Last Commit,Size,Descrip
 243,spyscope,586,35,10,20/10/2012,25/12/2019,39.00 KB,Trace-oriented debugging tools for Clojure,Clojure,https://github.com/dgrnbrg/spyscope
 244,trapperkeeper,585,70,9,28/10/2013,05/08/2025,1.13 MB,A services framework for Clojure / JVM applications.,Clojure,https://github.com/puppetlabs/trapperkeeper
 245,data.json,581,67,2,11/03/2011,02/01/2026,336.00 KB,JSON in Clojure,Clojure,https://github.com/clojure/data.json
-246,clojure2d,580,25,6,20/06/2016,24/11/2026,165.51 MB,Java2D wrapper + creative coding supporting functions (based on Processing and openFrameworks),Clojure,https://github.com/Clojure2D/clojure2d
+246,clojure2d,580,25,6,20/06/2016,28/11/2026,165.52 MB,Java2D wrapper + creative coding supporting functions (based on Processing and openFrameworks),Clojure,https://github.com/Clojure2D/clojure2d
 247,swiss-arrows,579,23,8,07/03/2012,14/06/2019,66.00 KB,a collection of arrow macros,Clojure,https://github.com/rplevy/swiss-arrows
-248,markdown-clj,578,121,21,10/10/2011,25/11/2026,1.52 MB,Markdown parser in Clojure,Clojure,https://github.com/yogthos/markdown-clj
+248,markdown-clj,577,121,21,10/10/2011,25/11/2026,1.52 MB,Markdown parser in Clojure,Clojure,https://github.com/yogthos/markdown-clj
 249,odoyle-rules,577,21,23,18/07/2020,05/10/2023,14.21 MB,A rules engine for Clojure(Script),Clojure,https://github.com/oakes/odoyle-rules
-250,toucan,575,48,23,27/01/2017,04/10/2023,687.00 KB,A classy high-level Clojure library for defining application models and retrieving them from a DB,Clojure,https://github.com/metabase/toucan
+250,toucan,576,48,23,27/01/2017,04/10/2023,687.00 KB,A classy high-level Clojure library for defining application models and retrieving them from a DB,Clojure,https://github.com/metabase/toucan
 251,play-cljc,571,17,11,24/02/2019,05/10/2023,115.82 MB,A Clojure and ClojureScript game library,Clojure,https://github.com/oakes/play-cljc
-252,clojure-scheme,566,19,5,12/03/2012,12/01/2020,3.73 MB,Clojure to Scheme to C to the bare metal.,Clojure,https://github.com/takeoutweight/clojure-scheme
-253,PigPen,566,52,19,12/12/2013,10/04/2023,1.78 MB,Map-Reduce for Clojure,Clojure,https://github.com/Netflix/PigPen
-254,chime,566,38,7,23/04/2013,03/05/2024,119.00 KB,A really lightweight Clojure scheduler,Clojure,https://github.com/jarohen/chime
-255,npm-force-resolutions,566,26,50,06/05/2018,22/12/2022,377.00 KB,Force npm to install a specific transitive dependency version,Clojure,https://github.com/rogeriochaves/npm-force-resolutions
+252,npm-force-resolutions,567,26,50,06/05/2018,22/12/2022,377.00 KB,Force npm to install a specific transitive dependency version,Clojure,https://github.com/rogeriochaves/npm-force-resolutions
+253,clojure-scheme,566,19,5,12/03/2012,12/01/2020,3.73 MB,Clojure to Scheme to C to the bare metal.,Clojure,https://github.com/takeoutweight/clojure-scheme
+254,PigPen,566,52,19,12/12/2013,10/04/2023,1.78 MB,Map-Reduce for Clojure,Clojure,https://github.com/Netflix/PigPen
+255,chime,566,38,7,23/04/2013,03/05/2024,119.00 KB,A really lightweight Clojure scheduler,Clojure,https://github.com/jarohen/chime
 256,coast,565,28,19,26/12/2017,01/02/2023,1.19 MB,The fullest full stack clojure web framework,Clojure,https://github.com/coast-framework/coast
-257,cljdoc,564,79,73,05/01/2018,20/11/2026,31.64 MB,📚 A central documentation hub for the Clojure community,Clojure,https://github.com/cljdoc/cljdoc
+257,cljdoc,564,79,73,05/01/2018,01/12/2026,31.65 MB,📚 A central documentation hub for the Clojure community,Clojure,https://github.com/cljdoc/cljdoc
 258,eva,562,24,104,29/05/2019,11/06/2023,861.00 KB,"A distributed database-system implementing an entity-attribute-value data-model that is time-aware, accumulative, and atomically consistent",Clojure,https://github.com/Workiva/eva
 259,tufte,560,23,1,07/07/2016,30/07/2026,803.00 KB,Simple performance monitoring library for Clojure/Script,Clojure,https://github.com/taoensso/tufte
 260,proton,560,51,47,06/10/2015,30/11/2018,4.75 MB,space-atom. spacemacs and sublimious style editing in atom,Clojure,https://github.com/dvcrn/proton
 261,kit,559,54,24,18/06/2021,06/11/2026,1.31 MB,"Lightweight, modular framework for scalable web development in Clojure",Clojure,https://github.com/kit-clj/kit
-262,codeq,556,52,11,28/09/2012,18/06/2026,72.00 KB,Creates Datomic dbs from git repos,Clojure,https://github.com/Datomic/codeq
+262,codeq,556,51,11,28/09/2012,18/06/2026,72.00 KB,Creates Datomic dbs from git repos,Clojure,https://github.com/Datomic/codeq
 263,lein-ancient,554,32,19,10/06/2013,26/10/2021,521.00 KB,Check your Projects for outdated Dependencies | Moved to Codeberg,Clojure,https://github.com/xsc/lein-ancient
 264,matcher-combinators,549,32,18,19/12/2017,25/09/2026,790.00 KB,Library for creating matcher combinator to compare nested data structures,Clojure,https://github.com/nubank/matcher-combinators
 265,conduit,549,95,1,16/11/2017,27/10/2023,6.57 MB,Real world application built with ClojureScript + re-frame,Clojure,https://github.com/jacekschae/conduit
-266,promesa,547,66,14,25/03/2015,31/07/2026,1.33 MB,A promise library & concurrency toolkit for Clojure and ClojureScript.,Clojure,https://github.com/funcool/promesa
+266,promesa,547,67,15,25/03/2015,31/07/2026,1.33 MB,A promise library & concurrency toolkit for Clojure and ClojureScript.,Clojure,https://github.com/funcool/promesa
 267,fipp,543,45,3,11/01/2013,26/07/2025,220.00 KB,Fast Idiomatic Pretty Printer for Clojure,Clojure,https://github.com/brandonbloom/fipp
-268,mulog,540,49,12,02/11/2019,27/06/2026,4.08 MB,"μ/log is a micro-logging library that logs events and data, not words!",Clojure,https://github.com/BrunoBonacci/mulog
+268,mulog,540,49,13,02/11/2019,27/06/2026,4.08 MB,"μ/log is a micro-logging library that logs events and data, not words!",Clojure,https://github.com/BrunoBonacci/mulog
 269,conch,540,48,10,21/01/2012,30/10/2023,165.00 KB,A flexible library for shelling out in Clojure,Clojure,https://github.com/Raynes/conch
 270,editscript,539,25,15,05/03/2018,17/08/2026,893.00 KB,A library to diff and patch Clojure/ClojureScript data structures,Clojure,https://github.com/juji-io/editscript
-271,desktop,534,24,6,08/05/2023,05/11/2026,6.17 MB,"A secure password manager for macOS,Linux and Windows platforms",Clojure,https://github.com/OneKeePass/desktop
-272,cloverage,532,103,36,26/11/2012,21/10/2026,853.00 KB,Clojure test coverage tool,Clojure,https://github.com/cloverage/cloverage
+271,desktop,535,24,7,08/05/2023,01/12/2026,6.24 MB,"A secure password manager for macOS,Linux and Windows platforms",Clojure,https://github.com/OneKeePass/desktop
+272,cloverage,533,103,36,26/11/2012,21/10/2026,853.00 KB,Clojure test coverage tool,Clojure,https://github.com/cloverage/cloverage
 273,thread-first-thread-last-backwards-question-mark-as-arrow-cond-arrow-bang,530,4,1,25/11/2018,02/04/2020,5.00 KB,The exciting new ->->><?as->cond->! macro,Clojure,https://github.com/randomcorp/thread-first-thread-last-backwards-question-mark-as-arrow-cond-arrow-bang
-274,graalvm-clojure,524,51,8,11/05/2019,27/09/2026,187.00 KB,"This project contains a set of ""hello world"" projects to verify which Clojure libraries do actually compile and produce native images under GraalVM.",Clojure,https://github.com/clj-easy/graalvm-clojure
+274,graalvm-clojure,525,51,8,11/05/2019,27/09/2026,187.00 KB,"This project contains a set of ""hello world"" projects to verify which Clojure libraries do actually compile and produce native images under GraalVM.",Clojure,https://github.com/clj-easy/graalvm-clojure
 275,tupelo,521,15,7,30/06/2014,11/02/2026,4.75 MB,Tupelo:  Clojure With A Spoonful of Honey,Clojure,https://github.com/cloojure/tupelo
 276,day-of-datomic,520,96,7,05/09/2012,15/07/2024,173.00 KB,Sample Code for Day of Datomic presentation,Clojure,https://github.com/Datomic/day-of-datomic
 277,workspaces,519,29,12,03/07/2018,17/09/2025,2.30 MB,Live development environment for Clojurescript,Clojure,https://github.com/nubank/workspaces
-278,spec-provider,515,22,11,08/06/2016,24/05/2020,174.00 KB,Infer Clojure specs from sample data. Inspired by F#'s type providers.,Clojure,https://github.com/stathissideris/spec-provider
-279,pomegranate,513,60,0,03/10/2011,06/07/2026,486.00 KB,A sane Clojure API for Maven Artifact Resolver + dynamic runtime modification of the classpath,Clojure,https://github.com/clj-commons/pomegranate
+278,spec-provider,516,22,11,08/06/2016,24/05/2020,174.00 KB,Infer Clojure specs from sample data. Inspired by F#'s type providers.,Clojure,https://github.com/stathissideris/spec-provider
+279,pomegranate,513,60,1,03/10/2011,03/12/2026,506.00 KB,A sane Clojure API for Maven Artifact Resolver + dynamic runtime modification of the classpath,Clojure,https://github.com/clj-commons/pomegranate
 280,storm-deploy,513,143,36,02/09/2011,21/07/2015,559.00 KB,One click deploy for Storm clusters on AWS,Clojure,https://github.com/nathanmarz/storm-deploy
 281,sequence,512,32,13,02/09/2020,21/07/2026,49.00 KB,"Immutable, scalable, and easy to use ledger service.",Clojure,https://github.com/hoophq/sequence
 282,prone,511,23,4,19/08/2014,13/09/2024,523.00 KB,Better exception reporting middleware for Ring.,Clojure,https://github.com/magnars/prone
 283,slamhound,511,37,18,25/04/2011,01/10/2020,472.00 KB,Slamhound rips your namespace form apart and reconstructs it.,Clojure,https://github.com/technomancy/slamhound
 284,deuce,511,14,0,14/04/2012,01/08/2016,15.65 MB,Deuce is (not yet) Emacs under Clojure,Clojure,https://github.com/hraberg/deuce
 285,metabase-clickhouse-driver,511,96,30,11/03/2019,13/06/2025,616.00 KB,ClickHouse database driver for the Metabase business intelligence front-end,Clojure,https://github.com/ClickHouse/metabase-clickhouse-driver
-286,clojure-contrib,509,79,3,12/06/2009,22/01/2024,3.54 MB,NOTE - the contrib libraries have moved to individual repos under Clojure:,Clojure,https://github.com/richhickey/clojure-contrib
-287,austin,507,28,19,02/08/2013,24/01/2022,453.00 KB,"The ClojureScript browser-REPL rebuilt stronger, faster, easier.",Clojure,https://github.com/cemerick/austin
-288,uml-viewer,506,82,9,13/09/2026,10/11/2026,678.00 KB,Live Quil UML class-diagram viewer driven by EDN,Clojure,https://github.com/unclebob/uml-viewer
+286,uml-viewer,510,84,10,13/09/2026,10/11/2026,678.00 KB,Live Quil UML class-diagram viewer driven by EDN,Clojure,https://github.com/unclebob/uml-viewer
+287,clojure-contrib,509,79,3,12/06/2009,22/01/2024,3.54 MB,NOTE - the contrib libraries have moved to individual repos under Clojure:,Clojure,https://github.com/richhickey/clojure-contrib
+288,austin,507,28,19,02/08/2013,24/01/2022,453.00 KB,"The ClojureScript browser-REPL rebuilt stronger, faster, easier.",Clojure,https://github.com/cemerick/austin
 289,edge,506,60,38,10/12/2015,13/09/2021,2.70 MB,A Clojure application foundation from JUXT,Clojure,https://github.com/juxt/edge
-290,labrepl,504,78,3,14/01/2010,03/12/2014,2.17 MB,,Clojure,https://github.com/relevance/labrepl
-291,defun,501,21,3,14/09/2014,20/10/2023,48.00 KB,A macro to define clojure functions with parameter pattern matching just like erlang or elixir.,Clojure,https://github.com/killme2008/defun
-292,emmy,500,32,108,09/11/2022,10/07/2025,10.94 MB,The Emmy Computer Algebra System.,Clojure,https://github.com/mentat-collective/emmy
-293,lein-ring,499,99,47,07/12/2010,31/05/2023,254.00 KB,Ring plugin for Leiningen,Clojure,https://github.com/weavejester/lein-ring
+290,labrepl,503,78,3,14/01/2010,03/12/2014,2.17 MB,,Clojure,https://github.com/relevance/labrepl
+291,emmy,502,32,108,09/11/2022,10/07/2025,10.94 MB,The Emmy Computer Algebra System.,Clojure,https://github.com/mentat-collective/emmy
+292,defun,501,21,3,14/09/2014,20/10/2023,48.00 KB,A macro to define clojure functions with parameter pattern matching just like erlang or elixir.,Clojure,https://github.com/killme2008/defun
+293,lein-ring,500,99,47,07/12/2010,31/05/2023,254.00 KB,Ring plugin for Leiningen,Clojure,https://github.com/weavejester/lein-ring
 294,zk-web,496,150,19,26/10/2012,22/01/2021,236.00 KB,A web UI for zookeeper,Clojure,https://github.com/qiuxiafei/zk-web
 295,Nightweb,496,70,9,03/10/2012,11/07/2016,8.47 MB,An anonymous P2P social network in Clojure,Clojure,https://github.com/oakes/Nightweb
 296,hashp,494,23,1,14/12/2019,28/10/2025,40.00 KB,"A better ""prn"" for debugging",Clojure,https://github.com/weavejester/hashp
 297,muuntaja,494,49,23,13/08/2016,21/11/2026,1.27 MB,"Clojure library for fast http api format negotiation, encoding and decoding.",Clojure,https://github.com/metosin/muuntaja
-298,maria,491,35,61,11/11/2016,09/02/2024,12.96 MB,A ClojureScript coding environment for beginners.,Clojure,https://github.com/mhuebert/maria
-299,immersa,489,27,2,19/11/2023,25/12/2025,101.01 MB,Open Source Web-based 3D Presentation Tool,Clojure,https://github.com/ertugrulcetin/immersa
-300,clojure.java-time,489,47,23,06/12/2015,01/07/2025,907.00 KB,Java 8 Date-Time API for Clojure,Clojure,https://github.com/dm3/clojure.java-time
+298,maria,492,35,61,11/11/2016,09/02/2024,12.96 MB,A ClojureScript coding environment for beginners.,Clojure,https://github.com/mhuebert/maria
+299,clojure.java-time,489,47,23,06/12/2015,01/07/2025,907.00 KB,Java 8 Date-Time API for Clojure,Clojure,https://github.com/dm3/clojure.java-time
+300,immersa,488,27,2,19/11/2023,25/12/2025,101.01 MB,Open Source Web-based 3D Presentation Tool,Clojure,https://github.com/ertugrulcetin/immersa
 301,gloss,487,53,8,12/08/2010,28/07/2023,361.00 KB,"speaks in bytes, so you don't have to",Clojure,https://github.com/clj-commons/gloss
 302,speclj,487,60,29,09/11/2010,13/11/2026,1.24 MB,"pronounced ""speckle"": a TDD/BDD framework for Clojure.",Clojure,https://github.com/slagyr/speclj
 303,piggieback,485,47,4,09/08/2012,10/10/2026,362.00 KB,nREPL support for ClojureScript REPLs,Clojure,https://github.com/nrepl/piggieback
 304,monger,485,113,23,11/09/2011,03/07/2026,1.94 MB,"Monger is an idiomatic Clojure MongoDB driver with sane defaults, batteries included, well documented, low overhead",Clojure,https://github.com/michaelklishin/monger
-305,clojars-web,484,112,25,15/11/2009,26/11/2026,3.99 MB,A community repository for open-source Clojure libraries,Clojure,https://github.com/clojars/clojars-web
+305,clojars-web,484,111,21,15/11/2009,03/12/2026,4.09 MB,A community repository for open-source Clojure libraries,Clojure,https://github.com/clojars/clojars-web
 306,dire,482,20,11,28/12/2012,24/01/2016,166.00 KB,Erlang-style supervisor error handling for Clojure,Clojure,https://github.com/MichaelDrogalis/dire
 307,camel-snake-kebab,481,50,16,14/10/2012,17/06/2025,178.00 KB,A Clojure[Script] library for word case conversions,Clojure,https://github.com/clj-commons/camel-snake-kebab
 308,debux,478,19,3,27/02/2016,16/03/2024,2.89 MB,A trace-based debugging library for Clojure and ClojureScript.,Clojure,https://github.com/philoskim/debux
-309,jsonista,477,33,24,23/05/2017,18/11/2026,1.96 MB,Clojure library for fast JSON encoding and decoding.,Clojure,https://github.com/metosin/jsonista
+309,jsonista,477,33,23,23/05/2017,03/12/2026,1.96 MB,Clojure library for fast JSON encoding and decoding.,Clojure,https://github.com/metosin/jsonista
 310,fluokitten,476,35,2,19/05/2013,01/07/2026,727.00 KB,"Category theory concepts in Clojure - Functors, Applicatives, Monads, Monoids and more.",Clojure,https://github.com/uncomplicate/fluokitten
 311,clj-async-profiler,474,20,2,11/12/2017,18/10/2026,7.70 MB,Embedded high-precision Clojure profiler,Clojure,https://github.com/clojure-goes-fast/clj-async-profiler
 312,lib-noir,474,44,7,23/06/2012,15/09/2018,288.00 KB,"A set of libraries for ring apps, including stateful sessions.",Clojure,https://github.com/noir-clojure/lib-noir
 313,neil,473,28,15,27/09/2021,27/10/2026,458.00 KB,A CLI to add common aliases and features to deps.edn-based projects,Clojure,https://github.com/babashka/neil
 314,core.cache,471,63,0,22/11/2011,17/09/2026,353.00 KB,A caching library for Clojure implementing various cache strategies,Clojure,https://github.com/clojure/core.cache
-315,afterglow,471,25,16,10/04/2015,21/12/2025,268.46 MB,"A live-coding lighting controller, building on the Open Lighting Architecture with Clojure and bits of Overtone.",Clojure,https://github.com/Deep-Symmetry/afterglow
+315,afterglow,471,26,16,10/04/2015,21/12/2025,268.46 MB,"A live-coding lighting controller, building on the Open Lighting Architecture with Clojure and bits of Overtone.",Clojure,https://github.com/Deep-Symmetry/afterglow
 316,clojure-polylith-realworld-example-app,470,83,4,28/02/2018,18/11/2025,25.90 MB,"Clojure, Polylith and Ring codebase containing real world examples (CRUD, auth, advanced patterns, etc) that adheres to the RealWorld spec and API.",Clojure,https://github.com/furkan3ayraktar/clojure-polylith-realworld-example-app
 317,algo.monads,469,48,3,20/04/2011,30/12/2025,159.00 KB,"Macros for defining monads, and definition of the most common monads",Clojure,https://github.com/clojure/algo.monads
 318,leipzig,467,26,4,30/10/2012,15/12/2025,765.00 KB,A music composition library for Clojure and Clojurescript.,Clojure,https://github.com/ctford/leipzig
@@ -323,9 +323,9 @@ Ranking,Project Name,Stars,Forks,Open Issues,Created At,Last Commit,Size,Descrip
 322,re-graph,466,36,14,17/10/2017,24/06/2026,230.00 KB,A graphql client for clojurescript and clojure,Clojure,https://github.com/oliyh/re-graph
 323,t3tr0s,465,27,18,01/05/2014,10/06/2017,19.80 MB,30th anniversary tetris in ClojureScript,Clojure,https://github.com/imalooney/t3tr0s
 324,meiro,460,15,1,22/04/2017,30/04/2026,315.00 KB,"Maze generation code, inspired by Mazes for Programmers.",Clojure,https://github.com/defndaines/meiro
-325,antq,460,39,29,03/05/2020,25/11/2026,1.38 MB,Point out your outdated dependencies.,Clojure,https://github.com/clj-commons/antq
+325,antq,460,40,26,03/05/2020,02/12/2026,1.35 MB,Point out your outdated dependencies.,Clojure,https://github.com/clj-commons/antq
 326,session,458,36,16,19/04/2012,07/08/2015,48.83 MB,repl into the clojurescript community,Clojure,https://github.com/kovasb/session
-327,deps-new,456,21,1,05/08/2021,19/11/2026,437.00 KB,Create new projects for the Clojure CLI / deps.edn,Clojure,https://github.com/seancorfield/deps-new
+327,deps-new,457,21,1,05/08/2021,03/12/2026,454.00 KB,Create new projects for the Clojure CLI / deps.edn,Clojure,https://github.com/seancorfield/deps-new
 328,posh,454,49,22,19/11/2015,14/11/2020,1.81 MB,A luxuriously simple and powerful way to make front-ends with DataScript and Reagent in Clojure.,Clojure,https://github.com/mpdairy/posh
 329,rhizome,453,41,9,03/05/2013,28/09/2017,260.00 KB,simple graph and tree visualization,Clojure,https://github.com/ztellman/rhizome
 330,fs,453,117,30,10/12/2011,16/01/2024,363.00 KB,File system utilities for Clojure.,Clojure,https://github.com/Raynes/fs
@@ -345,12 +345,12 @@ Ranking,Project Name,Stars,Forks,Open Issues,Created At,Last Commit,Size,Descrip
 344,domina,429,46,19,06/11/2011,04/08/2022,18.61 MB,A DOM manipulation library for ClojureScript,Clojure,https://github.com/levand/domina
 345,chocolatier,429,27,3,20/01/2014,04/04/2020,6.86 MB,WIP ClojureScript game/engine using Pixi.js for rendering.,Clojure,https://github.com/alexkehayias/chocolatier
 346,failjure,429,20,13,28/01/2016,22/09/2026,101.00 KB,Monadic error utilities for general use in Clojure(script) projects,Clojure,https://github.com/clj-commons/failjure
-347,slingcode,428,27,31,15/03/2020,27/08/2020,1.29 MB,personal computing platform,Clojure,https://github.com/chr15m/slingcode
-348,knossos,428,33,6,22/12/2013,24/11/2026,5.99 MB,Verifies the linearizability of experimentally accessible histories.,Clojure,https://github.com/jepsen-io/knossos
+347,knossos,429,33,6,22/12/2013,24/11/2026,5.99 MB,Verifies the linearizability of experimentally accessible histories.,Clojure,https://github.com/jepsen-io/knossos
+348,slingcode,428,27,31,15/03/2020,27/08/2020,1.29 MB,personal computing platform,Clojure,https://github.com/chr15m/slingcode
 349,moon,426,13,0,30/07/2024,24/11/2026,52.65 MB,Action RPG Game,Clojure,https://github.com/damn/moon
 350,themecreator,425,34,7,10/11/2015,20/06/2024,12.38 MB,"https://mswift42.github.io/themecreator/ create themes for intellij, textmate, textadept, atom, emacs, vim and gnome terminal.",Clojure,https://github.com/mswift42/themecreator
 351,avout,425,28,8,25/10/2011,29/08/2019,6.47 MB,Avout: Distributed State in Clojure,Clojure,https://github.com/liebke/avout
-352,pathom3,424,36,18,23/06/2020,07/01/2026,2.20 MB,Interface with complex data via graph mapping.,Clojure,https://github.com/wilkerlucio/pathom3
+352,pathom3,425,36,18,23/06/2020,07/01/2026,2.20 MB,Interface with complex data via graph mapping.,Clojure,https://github.com/wilkerlucio/pathom3
 353,shadertone,424,38,9,14/04/2013,17/03/2024,2.05 MB,A mix of www.shadertoy.com and Overtone,Clojure,https://github.com/overtone/shadertone
 354,clojure-turtle,423,32,15,13/06/2015,12/04/2026,1.68 MB,A Clojure library that implements the Logo programming language in a Clojure context,Clojure,https://github.com/google/clojure-turtle
 355,hato,422,28,22,09/06/2019,16/07/2025,177.00 KB,"An HTTP client for Clojure, wrapping JDK 11's HttpClient",Clojure,https://github.com/gnarroway/hato
@@ -365,11 +365,11 @@ Ranking,Project Name,Stars,Forks,Open Issues,Created At,Last Commit,Size,Descrip
 364,tools.logging,410,49,1,11/03/2011,17/11/2026,301.00 KB,Clojure logging API,Clojure,https://github.com/clojure/tools.logging
 365,hanami,408,14,8,14/09/2017,02/07/2025,2.92 MB,Interactive arts and charts plotting with Clojure(Script) and Vega-lite / Vega. Flower viewing 花見 (hanami),Clojure,https://github.com/jsa-aerial/hanami
 366,ziggurat,408,70,2,27/12/2018,12/10/2026,1.59 MB,A stream processing framework to build stateless applications on Kafka,Clojure,https://github.com/gojek/ziggurat
-367,durable-queue,408,30,6,25/09/2013,25/11/2026,409.00 KB,a disk-backed queue for clojure,Clojure,https://github.com/clj-commons/durable-queue
+367,durable-queue,408,30,2,25/09/2013,03/12/2026,459.00 KB,a disk-backed queue for clojure,Clojure,https://github.com/clj-commons/durable-queue
 368,farolero,406,5,3,03/04/2021,14/10/2026,319.00 KB,Thread-safe Common Lisp style conditions and restarts for Clojure(Script) and Babashka.,Clojure,https://github.com/IGJoshua/farolero
 369,om-cookbook,406,32,2,30/11/2014,28/08/2015,1.49 MB,Home of Om recipes,Clojure,https://github.com/omcljs/om-cookbook
 370,pepa,405,64,2,06/01/2015,18/09/2017,1.82 MB,A document management system,Clojure,https://github.com/bevuta/pepa
-371,Common-Metadata-Repository,403,112,23,29/11/2016,25/11/2026,62.51 MB,"The Common Metadata Repository (CMR) is a high-performance, high-quality, continuously evolving metadata system that catalogs Earth Science data and associated service metadata records. These metadata records are registered, modified, discovered, and accessed through programmatic interfaces leveraging standard protocols and APIs.",Clojure,https://github.com/nasa/Common-Metadata-Repository
+371,Common-Metadata-Repository,403,113,25,29/11/2016,03/12/2026,62.75 MB,"The Common Metadata Repository (CMR) is a high-performance, high-quality, continuously evolving metadata system that catalogs Earth Science data and associated service metadata records. These metadata records are registered, modified, discovered, and accessed through programmatic interfaces leveraging standard protocols and APIs.",Clojure,https://github.com/nasa/Common-Metadata-Repository
 372,zelkova,402,9,2,17/10/2014,11/05/2016,557.00 KB,Elm-style FRP for Clojure and ClojureScript,Clojure,https://github.com/jamesmacaulay/zelkova
 373,coffi,402,13,7,14/09/2021,16/10/2025,586.00 KB,A Foreign Function Interface in Clojure for JDK 22+.,Clojure,https://github.com/IGJoshua/coffi
 374,book-source,402,62,7,17/04/2011,16/08/2021,5.21 MB,"The source code for ""The Joy of Clojure""",Clojure,https://github.com/joyofclojure/book-source
@@ -377,27 +377,27 @@ Ranking,Project Name,Stars,Forks,Open Issues,Created At,Last Commit,Size,Descrip
 376,ClojureProgramming,400,88,8,04/01/2012,13/10/2020,574.00 KB,Example projects and sample code featured in Clojure Programming (1st ed.) from O'Reilly,Clojure,https://github.com/clojurebook/ClojureProgramming
 377,kioo,400,35,11,12/01/2014,01/05/2018,564.00 KB,Enlive/Enfocus  style templating for Facebook's React and Om in ClojureScript.,Clojure,https://github.com/ckirkendall/kioo
 378,tenzing,399,35,14,30/11/2014,14/05/2018,702.00 KB,⚡️ Clojurescript application template using Boot,Clojure,https://github.com/martinklepsch/tenzing
-379,Clojure-Sublimed,399,26,16,23/12/2018,11/10/2026,7.25 MB,Clojure support for Sublime Text 4,Clojure,https://github.com/tonsky/Clojure-Sublimed
-380,expectations,398,25,0,16/08/2010,11/04/2023,4.51 MB,"A minimalist's unit testing framework (""classic"" version)",Clojure,https://github.com/clojure-expectations/expectations
+379,expectations,398,25,0,16/08/2010,11/04/2023,4.51 MB,"A minimalist's unit testing framework (""classic"" version)",Clojure,https://github.com/clojure-expectations/expectations
+380,Clojure-Sublimed,398,26,16,23/12/2018,11/10/2026,7.25 MB,Clojure support for Sublime Text 4,Clojure,https://github.com/tonsky/Clojure-Sublimed
 381,cljx,397,34,10,19/03/2012,15/06/2016,187.00 KB,Write a portable codebase targeting Clojure/ClojureScript,Clojure,https://github.com/lynaghk/cljx
 382,labs-ai-tools-for-devs,397,91,18,10/07/2024,03/08/2026,27.68 MB,Your trusted home for discovering MCP tools – seamlessly integrated into Docker,Clojure,https://github.com/docker/labs-ai-tools-for-devs
 383,test-refresh,395,28,8,01/11/2013,15/12/2024,434.00 KB,Refreshes and reruns clojure.tests in your project.,Clojure,https://github.com/jakemcc/test-refresh
-384,reagent-template,394,55,6,17/10/2014,21/11/2026,521.00 KB,A Leiningen template for projects using Reagent.,Clojure,https://github.com/reagent-project/reagent-template
+384,reagent-template,394,55,3,17/10/2014,28/11/2026,529.00 KB,A Leiningen template for projects using Reagent.,Clojure,https://github.com/reagent-project/reagent-template
 385,lein_template_descjop,392,16,5,17/04/2015,06/10/2017,168.00 KB,A Leiningen template(Clojure/ClojureScript Project) for Web based desktop application with Electron (atom-shell).,Clojure,https://github.com/karad/lein_template_descjop
 386,eql,392,18,0,01/11/2018,22/10/2025,561.00 KB,"EQL is a declarative way to make hierarchical (and possibly nested) selections of information about data requirements. This repository contains the base specs and definitions for EQL parsing, AST, etc.",Clojure,https://github.com/edn-query-language/eql
-387,state-flow,391,15,10,18/06/2018,23/04/2026,541.00 KB,Integration testing framework using a state monad in the backend for building and composing flows,Clojure,https://github.com/nubank/state-flow
+387,state-flow,391,15,10,18/06/2018,01/12/2026,552.00 KB,Integration testing framework using a state monad in the backend for building and composing flows,Clojure,https://github.com/nubank/state-flow
 388,elastisch,390,134,12,07/12/2011,18/11/2024,2.28 MB,"A minimalistic Clojure client for ElasticSearch, supports both HTTP and native transports",Clojure,https://github.com/clojurewerkz/elastisch
 389,fn-fx,389,32,32,23/01/2015,10/08/2019,418.00 KB,A Functional API around JavaFX / OpenJFX.,Clojure,https://github.com/fn-fx/fn-fx
-390,naga,386,20,24,28/07/2016,14/03/2022,557.00 KB,Datalog based rules engine,Clojure,https://github.com/threatgrid/naga
-391,dtype-next,386,25,16,21/08/2020,02/10/2026,6.77 MB,A Clojure library designed to aid in the implementation of high performance algorithms and systems.,Clojure,https://github.com/cnuernber/dtype-next
-392,macchiato-core,385,33,16,28/11/2016,31/12/2025,164.00 KB,Ring style HTTP server abstraction for Node.js,Clojure,https://github.com/macchiato-framework/macchiato-core
+390,naga,387,20,24,28/07/2016,14/03/2022,557.00 KB,Datalog based rules engine,Clojure,https://github.com/threatgrid/naga
+391,macchiato-core,386,33,16,28/11/2016,31/12/2025,164.00 KB,Ring style HTTP server abstraction for Node.js,Clojure,https://github.com/macchiato-framework/macchiato-core
+392,dtype-next,386,25,16,21/08/2020,02/10/2026,6.77 MB,A Clojure library designed to aid in the implementation of high performance algorithms and systems.,Clojure,https://github.com/cnuernber/dtype-next
 393,freactive,385,23,20,10/07/2014,12/11/2015,2.71 MB,"High-performance, pure Clojurescript, declarative DOM library",Clojure,https://github.com/aaronc/freactive
 394,rn-rf-shadow,384,54,8,11/03/2019,23/04/2026,1.57 MB,An example project to get you started with React Native using shadow-cljs in 3 minutes,Clojure,https://github.com/PEZ/rn-rf-shadow
 395,transit-clj,383,24,11,20/03/2014,13/11/2026,339.00 KB,transit-format implementation for Clojure,Clojure,https://github.com/cognitect/transit-clj
 396,cli-matic,380,29,36,31/03/2018,11/08/2023,403.00 KB,"Compact, hands-free [sub]command line parsing library for Clojure.",Clojure,https://github.com/l3nz/cli-matic
 397,vase,380,40,25,30/01/2015,26/08/2024,1.92 MB,Data driven microservices,Clojure,https://github.com/cognitect-labs/vase
 398,jackdaw,379,75,75,29/11/2018,20/11/2026,2.06 MB,A Clojure library for the Apache Kafka distributed streaming platform.,Clojure,https://github.com/FundingCircle/jackdaw
-399,bosquet,379,28,4,01/01/2023,30/09/2026,6.65 MB,"Tooling to build LLM applications: prompt templating and composition, agents, LLM memory, and other instruments for builders of AI applications.",Clojure,https://github.com/zmedelis/bosquet
+399,bosquet,378,28,4,01/01/2023,30/09/2026,6.65 MB,"Tooling to build LLM applications: prompt templating and composition, agents, LLM memory, and other instruments for builders of AI applications.",Clojure,https://github.com/zmedelis/bosquet
 400,ring-swagger,377,83,13,31/01/2014,20/03/2026,1.45 MB,Swagger Spec for Clojure Web Apps,Clojure,https://github.com/metosin/ring-swagger
 401,org-parser,376,17,16,31/10/2019,27/03/2026,567.00 KB,org-parser is a parser for the Org mode markup language for Emacs.,Clojure,https://github.com/200ok-ch/org-parser
 402,optimus,376,22,17,07/11/2013,27/05/2026,442.00 KB,A Ring middleware for frontend performance optimization.,Clojure,https://github.com/magnars/optimus
@@ -406,19 +406,19 @@ Ranking,Project Name,Stars,Forks,Open Issues,Created At,Last Commit,Size,Descrip
 405,usermanager-example,374,40,0,25/04/2019,22/10/2026,17.42 MB,"A little demo web app in Clojure, using Component, Ring, Compojure, Selmer (and a database)",Clojure,https://github.com/seancorfield/usermanager-example
 406,bayadera,373,25,4,02/07/2013,10/09/2020,1.02 MB,High-performance Bayesian Data Analysis on the GPU in Clojure,Clojure,https://github.com/uncomplicate/bayadera
 407,useful,372,58,9,22/05/2010,13/12/2020,758.00 KB,"Some Clojure functions we use all the time, and so can you.",Clojure,https://github.com/clj-commons/useful
-408,tablecloth,372,29,49,15/06/2020,25/11/2026,29.64 MB,Dataset manipulation library built on the top of tech.ml.dataset,Clojure,https://github.com/scicloj/tablecloth
-409,kixi.stats,371,20,0,09/12/2015,19/06/2026,313.00 KB,A library of statistical distribution sampling and transducing functions,Clojure,https://github.com/MastodonC/kixi.stats
+408,kixi.stats,371,20,0,09/12/2015,19/06/2026,313.00 KB,A library of statistical distribution sampling and transducing functions,Clojure,https://github.com/MastodonC/kixi.stats
+409,tablecloth,371,29,50,15/06/2020,28/11/2026,29.71 MB,Dataset manipulation library built on the top of tech.ml.dataset,Clojure,https://github.com/scicloj/tablecloth
 410,qu,371,81,15,07/03/2013,22/10/2020,7.02 MB,":warning: This project was archived on September 25th, 2020 and is no longer maintained",Clojure,https://github.com/cfpb/qu
 411,Cook,370,61,129,11/09/2015,24/04/2023,88.50 MB,Fair job scheduler on Kubernetes and Mesos for batch workloads and Spark,Clojure,https://github.com/twosigma/Cook
-412,cprop,369,23,16,25/03/2015,04/10/2025,248.00 KB,"likes properties, environments, configs, profiles.. ",Clojure,https://github.com/tolitius/cprop
-413,enfocus,368,37,12,02/12/2011,19/06/2017,1.30 MB,DOM manipulation and templating library for ClojureScript inspired by Enlive.,Clojure,https://github.com/ckirkendall/enfocus
-414,magic,368,17,37,30/07/2015,13/07/2023,7.19 MB,Morgan And Grand Iron Clojure,Clojure,https://github.com/nasser/magic
-415,mies,367,49,2,28/10/2013,05/07/2018,73.00 KB,Minimal ClojureScript project template,Clojure,https://github.com/swannodette/mies
-416,tools.trace,366,34,0,13/09/2011,23/09/2026,167.00 KB,1.3 update of clojure.contrib.trace,Clojure,https://github.com/clojure/tools.trace
-417,RxClojure,365,18,6,19/08/2014,22/02/2020,9.29 MB,RxJava bindings for Clojure,Clojure,https://github.com/ReactiveX/RxClojure
-418,diehard,365,30,6,25/06/2016,06/06/2026,468.00 KB,"Clojure resilience library for flexible retry, circuit breaker and rate limiter",Clojure,https://github.com/sunng87/diehard
-419,slacker,365,28,4,23/11/2011,29/04/2022,804.00 KB,"Transparent, non-incursive RPC by clojure and for clojure",Clojure,https://github.com/sunng87/slacker
-420,og,364,73,20,25/12/2025,23/11/2026,123.84 MB,Logseq og (file version),Clojure,https://github.com/logseq/og
+412,og,370,76,20,25/12/2025,23/11/2026,123.84 MB,Logseq og (file version),Clojure,https://github.com/logseq/og
+413,cprop,369,23,16,25/03/2015,04/10/2025,248.00 KB,"likes properties, environments, configs, profiles.. ",Clojure,https://github.com/tolitius/cprop
+414,enfocus,368,37,12,02/12/2011,19/06/2017,1.30 MB,DOM manipulation and templating library for ClojureScript inspired by Enlive.,Clojure,https://github.com/ckirkendall/enfocus
+415,magic,368,17,37,30/07/2015,13/07/2023,7.19 MB,Morgan And Grand Iron Clojure,Clojure,https://github.com/nasser/magic
+416,mies,367,49,2,28/10/2013,05/07/2018,73.00 KB,Minimal ClojureScript project template,Clojure,https://github.com/swannodette/mies
+417,tools.trace,366,34,0,13/09/2011,23/09/2026,167.00 KB,1.3 update of clojure.contrib.trace,Clojure,https://github.com/clojure/tools.trace
+418,RxClojure,365,18,6,19/08/2014,22/02/2020,9.29 MB,RxJava bindings for Clojure,Clojure,https://github.com/ReactiveX/RxClojure
+419,diehard,365,30,6,25/06/2016,06/06/2026,468.00 KB,"Clojure resilience library for flexible retry, circuit breaker and rate limiter",Clojure,https://github.com/sunng87/diehard
+420,slacker,365,28,4,23/11/2011,29/04/2022,804.00 KB,"Transparent, non-incursive RPC by clojure and for clojure",Clojure,https://github.com/sunng87/slacker
 421,schism,363,6,3,09/01/2018,23/07/2021,123.00 KB,CRDTs in Clojure(Script) with EDN Serialization,Clojure,https://github.com/aredington/schism
 422,yetibot,362,62,305,14/12/2011,15/11/2026,18.42 MB,"🤖 Extreme chatops bot for Slack, Discord, Mattermost, IRC 🔧 New contributors welcome 🏗",Clojure,https://github.com/yetibot/yetibot
 423,specmonstah,362,18,10,09/12/2016,14/09/2023,4.63 MB,Specmonstah will eat the face off your test fixtures,Clojure,https://github.com/reifyhealth/specmonstah
@@ -428,9 +428,9 @@ Ranking,Project Name,Stars,Forks,Open Issues,Created At,Last Commit,Size,Descrip
 427,stasis,361,27,4,09/01/2014,21/11/2026,278.00 KB,Some Clojure functions for creating static websites.,Clojure,https://github.com/magnars/stasis
 428,congomongo,360,75,5,24/10/2009,03/05/2023,5.59 MB,Clojure wrapper for the mongo-db java api,Clojure,https://github.com/congomongo/congomongo
 429,robert-hooke,360,23,9,11/06/2010,27/07/2020,46.00 KB,Hooke your Clojure functions!,Clojure,https://github.com/technomancy/robert-hooke
-430,penumbra,359,42,1,23/06/2009,02/07/2016,979.00 KB,not under active development - idiomatic opengl bindings for clojure,Clojure,https://github.com/ztellman/penumbra
-431,math.combinatorics,359,32,0,29/07/2011,02/01/2026,205.00 KB,"Efficient, functional algorithms for generating lazy sequences for common combinatorial functions",Clojure,https://github.com/clojure/math.combinatorics
-432,langohr,357,44,10,24/07/2011,04/11/2026,1.64 MB,"A small, feature complete Clojure client for RabbitMQ that embraces the AMQP 0.9.1 model",Clojure,https://github.com/michaelklishin/langohr
+430,math.combinatorics,359,32,0,29/07/2011,02/01/2026,205.00 KB,"Efficient, functional algorithms for generating lazy sequences for common combinatorial functions",Clojure,https://github.com/clojure/math.combinatorics
+431,penumbra,358,42,1,23/06/2009,02/07/2016,979.00 KB,not under active development - idiomatic opengl bindings for clojure,Clojure,https://github.com/ztellman/penumbra
+432,langohr,357,45,10,24/07/2011,04/11/2026,1.64 MB,"A small, feature complete Clojure client for RabbitMQ that embraces the AMQP 0.9.1 model",Clojure,https://github.com/michaelklishin/langohr
 433,kee-frame,357,27,7,15/02/2018,20/09/2023,481.00 KB,re-frame with batteries included,Clojure,https://github.com/ingesolvoll/kee-frame
 434,virgil,357,23,6,19/11/2015,08/01/2026,561.00 KB,Recompile Java code without restarting the REPL,Clojure,https://github.com/clj-commons/virgil
 435,stream2es,356,59,26,30/01/2013,29/10/2018,312.00 KB,"Stream data into ES (Wikipedia, Twitter, stdin, or other ESes)",Clojure,https://github.com/elastic/stream2es
@@ -447,14 +447,14 @@ Ranking,Project Name,Stars,Forks,Open Issues,Created At,Last Commit,Size,Descrip
 446,reply,342,42,18,13/11/2011,16/06/2026,503.00 KB,"REPL-y: A fitter, happier, more productive REPL for Clojure.",Clojure,https://github.com/trptcolin/reply
 447,Clojush,342,92,53,18/04/2010,06/05/2023,21.17 MB,The Push programming language and the PushGP genetic programming system implemented in Clojure.,Clojure,https://github.com/lspector/Clojush
 448,loco,341,16,6,03/01/2014,01/03/2023,154.00 KB,A Constraint Programming library for Clojure,Clojure,https://github.com/aengelberg/loco
-449,orchard,341,53,23,04/01/2018,21/11/2026,2.15 MB,A fertile ground for Clojure tooling,Clojure,https://github.com/clojure-emacs/orchard
+449,orchard,341,54,25,04/01/2018,03/12/2026,2.17 MB,A fertile ground for Clojure tooling,Clojure,https://github.com/clojure-emacs/orchard
 450,simulant,341,31,6,27/10/2012,15/07/2024,138.00 KB,,Clojure,https://github.com/Datomic/simulant
 451,clj-3df,339,12,16,06/06/2018,08/11/2019,234.00 KB,Clojure(Script) client for Declarative Dataflow.,Clojure,https://github.com/sixthnormal/clj-3df
 452,scad-clj,338,55,6,10/12/2012,15/10/2026,11.54 MB,OpenSCAD DSL in Clojure,Clojure,https://github.com/farrellm/scad-clj
 453,appengine-magic,338,49,17,03/06/2010,18/10/2023,597.00 KB,A library designed to make it easy to use Google App Engine from Clojure,Clojure,https://github.com/gcv/appengine-magic
 454,cljs-time,338,58,34,28/08/2013,02/02/2021,2.41 MB,A clj-time inspired date library for clojurescript.,Clojure,https://github.com/andrewmcveigh/cljs-time
-455,datsync,331,15,6,03/02/2016,22/12/2021,3.49 MB,Datomic <-> DataScript syncing/replication utilities,Clojure,https://github.com/metasoarous/datsync
-456,truss,331,15,0,05/11/2015,29/07/2026,762.00 KB,Micro toolkit for Clojure/Script errors,Clojure,https://github.com/taoensso/truss
+455,truss,332,15,0,05/11/2015,29/07/2026,762.00 KB,Micro toolkit for Clojure/Script errors,Clojure,https://github.com/taoensso/truss
+456,datsync,331,15,6,03/02/2016,22/12/2021,3.49 MB,Datomic <-> DataScript syncing/replication utilities,Clojure,https://github.com/metasoarous/datsync
 457,transit-cljs,327,22,13,22/05/2014,15/07/2024,258.00 KB,Transit for ClojureScript,Clojure,https://github.com/cognitect/transit-cljs
 458,clostache,326,60,22,16/10/2010,10/03/2022,196.00 KB,{{ mustache }} for Clojure,Clojure,https://github.com/fhd/clostache
 459,deep-diff2,326,18,9,30/10/2018,20/04/2026,744.00 KB,Deep diff Clojure data structures and pretty print the result,Clojure,https://github.com/lambdaisland/deep-diff2
@@ -464,16 +464,16 @@ Ranking,Project Name,Stars,Forks,Open Issues,Created At,Last Commit,Size,Descrip
 463,clj-memory-meter,324,12,0,05/03/2018,14/07/2026,178.00 KB,Measure object memory consumption in Clojure,Clojure,https://github.com/clojure-goes-fast/clj-memory-meter
 464,weasel,323,31,11,26/01/2014,15/09/2026,171.00 KB,ClojureScript browser REPL using WebSockets,Clojure,https://github.com/nrepl/weasel
 465,muse,323,14,3,08/06/2015,13/08/2018,147.00 KB,Clojure library that makes remote data access code elegant and efficient at the same time,Clojure,https://github.com/kachayev/muse
-466,ejc-sql,322,37,26,14/12/2012,23/11/2026,1019.00 KB,Emacs SQL client uses Clojure JDBC.,Clojure,https://github.com/kostafey/ejc-sql
-467,hiphip,322,17,1,10/07/2013,27/04/2023,200.00 KB,"hiphip (array)! simple, performant array manipulation in Clojure",Clojure,https://github.com/plumatic/hiphip
-468,Excel-REPL,322,15,2,31/01/2015,23/07/2019,6.71 MB,Clojure Development Environment for Excel,Clojure,https://github.com/whamtet/Excel-REPL
-469,ripley,322,10,5,21/05/2020,15/10/2026,490.00 KB,Server rendered UIs over WebSockets,Clojure,https://github.com/tatut/ripley
+466,ripley,323,10,5,21/05/2020,15/10/2026,490.00 KB,Server rendered UIs over WebSockets,Clojure,https://github.com/tatut/ripley
+467,ejc-sql,322,37,26,14/12/2012,23/11/2026,1019.00 KB,Emacs SQL client uses Clojure JDBC.,Clojure,https://github.com/kostafey/ejc-sql
+468,hiphip,322,17,1,10/07/2013,27/04/2023,200.00 KB,"hiphip (array)! simple, performant array manipulation in Clojure",Clojure,https://github.com/plumatic/hiphip
+469,Excel-REPL,322,15,2,31/01/2015,23/07/2019,6.71 MB,Clojure Development Environment for Excel,Clojure,https://github.com/whamtet/Excel-REPL
 470,stylefy,321,11,13,17/05/2017,21/07/2025,35.64 MB,Clojure(Script) library for styling user interface components.,Clojure,https://github.com/Jarzka/stylefy
 471,sitefox,321,8,13,28/09/2021,17/04/2025,376.00 KB,Node + cljs backend web framework,Clojure,https://github.com/chr15m/sitefox
-472,cuerdas,321,30,6,08/12/2014,11/12/2025,1.08 MB,String manipulation library for Clojure(Script),Clojure,https://github.com/funcool/cuerdas
-473,geo,320,16,8,21/10/2014,09/04/2024,468.00 KB,"Clojure library for working with geohashes, polygons, and other world geometry",Clojure,https://github.com/Factual/geo
-474,expresso,320,19,8,11/03/2013,03/01/2024,682.00 KB,Clojure library for symbolic computation,Clojure,https://github.com/clojure-numerics/expresso
-475,konserve,320,28,21,30/08/2015,23/10/2026,2.49 MB,A clojuresque key-value/document store protocol with core.async. ,Clojure,https://github.com/replikativ/konserve
+472,expresso,321,19,8,11/03/2013,03/01/2024,682.00 KB,Clojure library for symbolic computation,Clojure,https://github.com/clojure-numerics/expresso
+473,cuerdas,321,30,6,08/12/2014,11/12/2025,1.08 MB,String manipulation library for Clojure(Script),Clojure,https://github.com/funcool/cuerdas
+474,konserve,320,28,20,30/08/2015,03/12/2026,2.45 MB,A clojuresque key-value/document store protocol with core.async. ,Clojure,https://github.com/replikativ/konserve
+475,geo,319,16,8,21/10/2014,09/04/2024,468.00 KB,"Clojure library for working with geohashes, polygons, and other world geometry",Clojure,https://github.com/Factual/geo
 476,ring-json,319,48,12,16/07/2012,09/06/2021,65.00 KB,Ring middleware for handling JSON,Clojure,https://github.com/ring-clojure/ring-json
 477,misaki,319,32,10,20/03/2012,10/12/2014,3.90 MB,Jekyll inspired static site generator in Clojure,Clojure,https://github.com/liquidz/misaki
 478,charred,319,15,0,10/04/2022,14/11/2026,394.00 KB,zero dependency efficient read/write of json and csv data.,Clojure,https://github.com/cnuernber/charred
@@ -488,10 +488,10 @@ Ranking,Project Name,Stars,Forks,Open Issues,Created At,Last Commit,Size,Descrip
 487,floki,316,7,8,22/12/2018,24/06/2019,92.00 KB,A JSON/EDN browser for the terminal,Clojure,https://github.com/denisidoro/floki
 488,goose,316,16,22,07/04/2022,16/10/2026,2.03 MB,A powerful background job processing library for Clojure,Clojure,https://github.com/nilenso/goose
 489,spec-alpha2,315,25,2,22/10/2018,30/12/2025,566.00 KB,Clojure library to describe the structure of data and functions,Clojure,https://github.com/clojure/spec-alpha2
-490,tongue,315,21,7,05/07/2016,04/09/2025,116.00 KB,Do-it-yourself i18n library for Clojure/Script,Clojure,https://github.com/tonsky/tongue
+490,tongue,315,21,6,05/07/2016,29/11/2026,123.00 KB,Do-it-yourself i18n library for Clojure/Script,Clojure,https://github.com/tonsky/tongue
 491,publish-spa,314,28,16,12/04/2023,29/04/2026,104.25 MB,A github action and CLI to publish logseq graphs as a SPA app,Clojure,https://github.com/logseq/publish-spa
 492,uberdeps,314,27,1,29/04/2019,21/11/2026,79.00 KB,Uberjar builder for deps.edn,Clojure,https://github.com/tonsky/uberdeps
-493,rvbbit,314,14,5,12/03/2024,04/01/2025,399.86 MB,Reactive Data Board & Visual Flow Platform,Clojure,https://github.com/ryrobes/rvbbit
+493,rvbbit,314,13,5,12/03/2024,04/01/2025,399.86 MB,Reactive Data Board & Visual Flow Platform,Clojure,https://github.com/ryrobes/rvbbit
 494,BODOL,314,13,2,19/04/2013,17/04/2017,327.00 KB,The common BODil Oriented Language,Clojure,https://github.com/bodil/BODOL
 495,lein-try,313,12,8,11/07/2013,16/04/2019,308.00 KB,A Leiningen plugin for trying out new libraries,Clojure,https://github.com/qtrfeast/lein-try
 496,spire,312,17,50,14/11/2019,06/08/2026,1.49 MB,pragmatic provisioning using clojure,Clojure,https://github.com/epiccastle/spire
@@ -506,16 +506,16 @@ Ranking,Project Name,Stars,Forks,Open Issues,Created At,Last Commit,Size,Descrip
 505,cljs-lambda,308,31,16,03/07/2015,09/05/2019,192.00 KB,Utilities around deploying Clojurescript functions to AWS Lambda,Clojure,https://github.com/nervous-systems/cljs-lambda
 506,skuld,306,13,19,29/07/2013,05/01/2015,1.26 MB,Distributed task tracking system.,Clojure,https://github.com/Factual/skuld
 507,expo-cljs-template,306,31,4,26/09/2016,07/11/2022,278.00 KB,Expo template for Clojurescript React Native,Clojure,https://github.com/seantempesta/expo-cljs-template
-508,puppetdb,306,223,28,11/08/2011,22/07/2025,28.42 MB,Centralized Puppet Storage,Clojure,https://github.com/puppetlabs/puppetdb
+508,puppetdb,306,224,28,11/08/2011,22/07/2025,28.42 MB,Centralized Puppet Storage,Clojure,https://github.com/puppetlabs/puppetdb
 509,dali,306,18,14,24/08/2012,04/05/2023,1.34 MB,"dali is a Clojure library for representing, exporting and manipulating the SVG graphics format.",Clojure,https://github.com/stathissideris/dali
 510,kerodon,305,22,13,21/02/2012,15/11/2023,163.00 KB,interaction and testing library for html based ring apps.,Clojure,https://github.com/xeqi/kerodon
 511,cli,305,24,4,02/06/2022,09/11/2026,634.00 KB,Turn Clojure functions into CLIs!,Clojure,https://github.com/babashka/cli
-512,buddy-auth,304,69,10,27/12/2014,26/01/2022,756.00 KB,Authentication and Authorization facilities for ring and ring based web applications.,Clojure,https://github.com/funcool/buddy-auth
-513,encore,303,57,1,23/02/2014,12/11/2026,3.80 MB,Core utils library for Clojure/Script,Clojure,https://github.com/taoensso/encore
-514,carve,303,17,5,30/12/2019,17/03/2025,497.00 KB,Remove unused Clojure vars,Clojure,https://github.com/borkdude/carve
-515,better-cond,302,11,6,28/06/2016,07/07/2022,69.00 KB,"A version of cond that supports :let clauses, and a number of other conveniences.",Clojure,https://github.com/Engelberg/better-cond
-516,overarch,302,10,1,07/05/2023,20/11/2026,151.58 MB,"Overarch provides a knowledge graph for IT architecture on various levels for human and AI consumtion, opening various use cases on the model data. Supports artifact generation (e.g. code, docs and diagrams).",Clojure,https://github.com/soulspace-org/overarch
-517,rcf,301,14,36,24/09/2020,26/06/2026,1.28 MB,"RCF – a REPL-first, async test macro for Clojure/Script",Clojure,https://github.com/hyperfiddle/rcf
+512,overarch,304,10,1,07/05/2023,02/12/2026,151.58 MB,"Overarch provides a knowledge graph for IT architecture on various levels for human and AI consumtion, opening various use cases on the model data. Supports artifact generation (e.g. code, docs and diagrams).",Clojure,https://github.com/soulspace-org/overarch
+513,buddy-auth,304,69,10,27/12/2014,26/01/2022,756.00 KB,Authentication and Authorization facilities for ring and ring based web applications.,Clojure,https://github.com/funcool/buddy-auth
+514,encore,303,57,2,23/02/2014,30/11/2026,3.97 MB,Core utils library for Clojure/Script,Clojure,https://github.com/taoensso/encore
+515,carve,303,17,5,30/12/2019,17/03/2025,497.00 KB,Remove unused Clojure vars,Clojure,https://github.com/borkdude/carve
+516,rcf,302,14,36,24/09/2020,26/06/2026,1.28 MB,"RCF – a REPL-first, async test macro for Clojure/Script",Clojure,https://github.com/hyperfiddle/rcf
+517,better-cond,302,11,6,28/06/2016,07/07/2022,69.00 KB,"A version of cond that supports :let clauses, and a number of other conveniences.",Clojure,https://github.com/Engelberg/better-cond
 518,create-cljs-app,301,17,45,15/10/2019,01/01/2023,456.00 KB,Set up a modern CLJS web app by running one command.,Clojure,https://github.com/filipesilva/create-cljs-app
 519,geni,299,27,5,18/04/2020,10/10/2026,2.69 MB,A Clojure dataframe library that runs on Spark,Clojure,https://github.com/zero-one-group/geni
 520,ring-jetty9-adapter,299,51,6,20/04/2013,23/11/2026,686.00 KB,"An enhanced version of jetty adapter for ring, with additional features like websockets, http/2 and http/3",Clojure,https://github.com/sunng87/ring-jetty9-adapter
@@ -523,8 +523,8 @@ Ranking,Project Name,Stars,Forks,Open Issues,Created At,Last Commit,Size,Descrip
 522,riemann-jvm-profiler,297,18,1,28/05/2014,05/04/2026,131.00 KB,Sends stacktrace-level performance data from a JVM process to Riemann.,Clojure,https://github.com/riemann/riemann-jvm-profiler
 523,conformity,296,50,8,27/10/2012,18/05/2023,87.00 KB,"A Clojure/Datomic library for idempotently transacting norms into your database – be they schema, data, or otherwise",Clojure,https://github.com/qtrfeast/conformity
 524,block-the-eu-cookie-shit-list,296,38,1,02/08/2012,02/02/2021,11.26 MB,Adblock / Adblock plus filter list for blocking cookie notifications,Clojure,https://github.com/r4vi/block-the-eu-cookie-shit-list
-525,lein-exec,295,16,3,15/07/2011,02/11/2017,42.00 KB,Leiningen plugin for executing Clojure scripts,Clojure,https://github.com/kumarshantanu/lein-exec
-526,telemere,294,11,6,28/08/2023,17/09/2026,2.64 MB,Structured logs and telemetry for Clojure/Script,Clojure,https://github.com/taoensso/telemere
+525,telemere,295,12,6,28/08/2023,17/09/2026,2.64 MB,Structured logs and telemetry for Clojure/Script,Clojure,https://github.com/taoensso/telemere
+526,lein-exec,295,16,3,15/07/2011,02/11/2017,42.00 KB,Leiningen plugin for executing Clojure scripts,Clojure,https://github.com/kumarshantanu/lein-exec
 527,lein-npm,294,43,10,23/12/2012,29/10/2020,74.00 KB,Manage Node dependencies for CLJS projects,Clojure,https://github.com/RyanMcG/lein-npm
 528,at-at,294,38,2,10/08/2011,19/10/2024,70.00 KB,Ahead-of-time function scheduler,Clojure,https://github.com/overtone/at-at
 529,meuse,294,11,9,20/04/2019,04/06/2023,8.31 MB,"A private Cargo crate registry, for Rust",Clojure,https://github.com/mcorbin/meuse
@@ -533,16 +533,16 @@ Ranking,Project Name,Stars,Forks,Open Issues,Created At,Last Commit,Size,Descrip
 532,data.csv,292,52,0,23/08/2011,30/12/2025,89.00 KB,CSV reader/writer to/from Clojure data structures,Clojure,https://github.com/clojure/data.csv
 533,dactyl-manuform-mini-keyboard,292,288,3,20/04/2018,30/12/2023,74.22 MB,,Clojure,https://github.com/l4u/dactyl-manuform-mini-keyboard
 534,throttler,290,26,10,30/03/2014,20/01/2022,98.00 KB,Control the throughput of function calls and core.async channels,Clojure,https://github.com/brunoV/throttler
-535,fastmath,290,18,32,07/03/2018,17/11/2026,149.16 MB,Fast primitive based math library,Clojure,https://github.com/generateme/fastmath
-536,flare,288,18,1,27/08/2017,28/06/2019,328.00 KB,"Dynamic Tensor Graph library in Clojure (think PyTorch, DynNet, etc.)",Clojure,https://github.com/aria42/flare
-537,shadow-grove,288,9,2,09/07/2022,26/11/2026,2.46 MB,A ClojureScript system to build browser based frontends,Clojure,https://github.com/thheller/shadow-grove
-538,deps.clj,288,23,4,25/12/2019,19/11/2026,649.00 KB,A faithful port of the clojure CLI bash script to Clojure,Clojure,https://github.com/borkdude/deps.clj
-539,nvd-clojure,287,42,7,28/07/2016,19/11/2026,469.05 MB,National Vulnerability Database dependency checker for Clojure projects,Clojure,https://github.com/rm-hull/nvd-clojure
-540,play-cljs,287,15,5,26/07/2016,21/02/2020,5.52 MB,A ClojureScript game library,Clojure,https://github.com/oakes/play-cljs
-541,clojurem,287,9,1,25/07/2012,14/02/2014,1.32 MB,Clojure to Objective-C compiler,Clojure,https://github.com/joshaber/clojurem
-542,graphql-clj,287,22,11,26/07/2016,19/12/2020,914.00 KB,A Clojure library that provides GraphQL implementation.,Clojure,https://github.com/tendant/graphql-clj
-543,phrase,287,8,10,14/09/2017,29/04/2020,51.00 KB,Clojure(Script) library for phrasing spec problems.,Clojure,https://github.com/alexanderkiel/phrase
-544,tawny-owl,286,56,14,29/12/2012,08/05/2026,4.53 MB,Build OWL Ontologies in a Programmatic Environment,Clojure,https://github.com/phillord/tawny-owl
+535,fastmath,290,18,32,07/03/2018,02/12/2026,199.54 MB,Fast primitive based math library,Clojure,https://github.com/generateme/fastmath
+536,tawny-owl,288,56,14,29/12/2012,08/05/2026,4.53 MB,Build OWL Ontologies in a Programmatic Environment,Clojure,https://github.com/phillord/tawny-owl
+537,flare,288,18,1,27/08/2017,28/06/2019,328.00 KB,"Dynamic Tensor Graph library in Clojure (think PyTorch, DynNet, etc.)",Clojure,https://github.com/aria42/flare
+538,shadow-grove,288,9,2,09/07/2022,02/12/2026,2.48 MB,A ClojureScript system to build browser based frontends,Clojure,https://github.com/thheller/shadow-grove
+539,deps.clj,288,22,4,25/12/2019,19/11/2026,649.00 KB,A faithful port of the clojure CLI bash script to Clojure,Clojure,https://github.com/borkdude/deps.clj
+540,nvd-clojure,287,42,7,28/07/2016,03/12/2026,469.05 MB,National Vulnerability Database dependency checker for Clojure projects,Clojure,https://github.com/rm-hull/nvd-clojure
+541,play-cljs,287,15,5,26/07/2016,21/02/2020,5.52 MB,A ClojureScript game library,Clojure,https://github.com/oakes/play-cljs
+542,clojurem,287,9,1,25/07/2012,14/02/2014,1.32 MB,Clojure to Objective-C compiler,Clojure,https://github.com/joshaber/clojurem
+543,graphql-clj,287,22,11,26/07/2016,19/12/2020,914.00 KB,A Clojure library that provides GraphQL implementation.,Clojure,https://github.com/tendant/graphql-clj
+544,phrase,287,8,10,14/09/2017,29/04/2020,51.00 KB,Clojure(Script) library for phrasing spec problems.,Clojure,https://github.com/alexanderkiel/phrase
 545,juxt-accounting,286,20,1,19/06/2013,23/04/2015,579.00 KB,Double-entry accounting software written in Clojure with Datomic.,Clojure,https://github.com/juxt/juxt-accounting
 546,hodur-engine,286,12,10,27/07/2018,08/01/2022,324.00 KB,"Hodur is a domain modeling approach and collection of libraries to Clojure.  By using Hodur you can define your domain model as data, parse and validate it, and then either consume your model via an API or use one of the many plugins to help you achieve mechanical results faster and in a purely functional manner.",Clojure,https://github.com/hodur-org/hodur-engine
 547,simple-check,286,18,0,09/05/2013,28/02/2014,1.30 MB,QuickCheck for Clojure,Clojure,https://github.com/reiddraper/simple-check
@@ -577,26 +577,26 @@ Ranking,Project Name,Stars,Forks,Open Issues,Created At,Last Commit,Size,Descrip
 576,clj-debugger,271,10,2,01/11/2014,07/06/2018,70.00 KB,The missing tool,Clojure,https://github.com/razum2um/clj-debugger
 577,t3tr0s-slides,271,16,0,01/09/2014,15/09/2016,3.11 MB,interactive guide to tetris in cljs,Clojure,https://github.com/shaunlebron/t3tr0s-slides
 578,dysentery,270,31,15,24/04/2016,27/10/2026,26.09 MB,Exploring ways to participate in a Pioneer Pro DJ Link network,Clojure,https://github.com/Deep-Symmetry/dysentery
-579,reduce-fsm,269,15,5,24/09/2011,02/10/2024,146.00 KB,A clojure finite state machine library,Clojure,https://github.com/cdorrat/reduce-fsm
-580,clj-uuid,269,27,4,03/10/2013,11/02/2026,1.56 MB,"RFC9562 Unique Identifiers (v1,v3,v4,v5,v6,v7,v8,squuid) for Clojure",Clojure,https://github.com/danlentz/clj-uuid
-581,clolog,269,7,0,18/07/2023,04/04/2024,208.00 KB,"Full-featured logic programming (AKA ""Prolog"") embedded in/callable from and supporting calls to Clojure.  In the spirit of LogLisp, Lisp Machine Prolog, and Franz Inc.'s Allegro Prolog, with some extra goodies.",Clojure,https://github.com/bobschrag/clolog
+579,clolog,270,8,0,18/07/2023,04/04/2024,208.00 KB,"Full-featured logic programming (AKA ""Prolog"") embedded in/callable from and supporting calls to Clojure.  In the spirit of LogLisp, Lisp Machine Prolog, and Franz Inc.'s Allegro Prolog, with some extra goodies.",Clojure,https://github.com/bobschrag/clolog
+580,reduce-fsm,269,15,5,24/09/2011,02/10/2024,146.00 KB,A clojure finite state machine library,Clojure,https://github.com/cdorrat/reduce-fsm
+581,clj-uuid,269,27,4,03/10/2013,11/02/2026,1.56 MB,"RFC9562 Unique Identifiers (v1,v3,v4,v5,v6,v7,v8,squuid) for Clojure",Clojure,https://github.com/danlentz/clj-uuid
 582,mjolnir,268,14,11,05/03/2013,16/05/2013,433.00 KB,,Clojure,https://github.com/halgari/mjolnir
 583,depot,268,12,4,21/03/2018,11/07/2025,212.00 KB,Find newer versions of your dependencies in your deps.edn file,Clojure,https://github.com/Olical/depot
 584,memory-hole,267,25,5,14/08/2016,30/05/2020,1.99 MB,Memory Hole is a support issue organizer application,Clojure,https://github.com/yogthos/memory-hole
 585,lobos,267,56,35,21/12/2010,18/11/2016,2.18 MB,A library to create and manipulate SQL database schemas with migrations support,Clojure,https://github.com/budu/lobos
-586,pegasus,266,18,8,30/09/2015,25/08/2018,392.00 KB,":racehorse:✈️  Pegasus is a scalable, modular, polite web-crawler for Clojure",Clojure,https://github.com/shriphani/pegasus
-587,om-bootstrap,266,35,13,18/07/2014,01/06/2016,420.00 KB,Bootstrap 3 Components built with Om.,Clojure,https://github.com/racehub/om-bootstrap
+586,om-bootstrap,267,35,13,18/07/2014,01/06/2016,420.00 KB,Bootstrap 3 Components built with Om.,Clojure,https://github.com/racehub/om-bootstrap
+587,pegasus,266,18,8,30/09/2015,25/08/2018,392.00 KB,":racehorse:✈️  Pegasus is a scalable, modular, polite web-crawler for Clojure",Clojure,https://github.com/shriphani/pegasus
 588,http.async.client,266,40,7,07/07/2010,31/10/2022,1.36 MB,Async Http Client - Clojure,Clojure,https://github.com/cch1/http.async.client
 589,tempura,265,18,6,24/01/2016,05/06/2024,144.00 KB,Simple text localization library for Clojure/Script,Clojure,https://github.com/taoensso/tempura
 590,wasm.cljc,265,2,1,23/02/2021,15/04/2021,400.00 KB,"Spec compliant WebAssembly compiler, decompiler, and generator",Clojure,https://github.com/helins/wasm.cljc
 591,spandex,264,31,1,15/12/2016,02/12/2025,268.00 KB,Elasticsearch client for Clojure (built on new ES 9.x java client),Clojure,https://github.com/mpenet/spandex
-592,open-registry,263,5,31,11/04/2019,26/05/2022,11.14 MB,Community Owned JavaScript Registry,Clojure,https://github.com/open-services/open-registry
-593,re-frame-http-fx,262,23,8,15/07/2016,10/01/2022,257.00 KB,"A re-frame ""effects handler"" for performing Ajax tasks (via cljs-ajax)",Clojure,https://github.com/day8/re-frame-http-fx
-594,engulf,262,14,4,10/05/2011,03/07/2018,1.35 MB,"Distributed HTTP load tester, written in Clojure and Javascript.  ",Clojure,https://github.com/andrewvc/engulf
-595,transcriptor,262,8,1,26/09/2017,15/07/2024,5.00 KB,Convert REPL interactions into example-based tests.,Clojure,https://github.com/cognitect-labs/transcriptor
-596,antizer,262,46,17,30/06/2017,09/08/2020,2.97 MB,ClojureScript library for Ant Design React UI components,Clojure,https://github.com/priornix/antizer
-597,hyperlith,261,18,1,18/01/2025,19/11/2026,10.19 MB,Hyperlith: the hypermedia based monolith,Clojure,https://github.com/andersmurphy/hyperlith
-598,refactor-nrepl,261,68,6,06/07/2014,14/11/2026,1.38 MB,nREPL middleware to support refactorings in an editor agnostic way,Clojure,https://github.com/clojure-emacs/refactor-nrepl
+592,open-registry,262,5,31,11/04/2019,26/05/2022,11.14 MB,Community Owned JavaScript Registry,Clojure,https://github.com/open-services/open-registry
+593,refactor-nrepl,262,68,6,06/07/2014,14/11/2026,1.38 MB,nREPL middleware to support refactorings in an editor agnostic way,Clojure,https://github.com/clojure-emacs/refactor-nrepl
+594,re-frame-http-fx,262,23,8,15/07/2016,10/01/2022,257.00 KB,"A re-frame ""effects handler"" for performing Ajax tasks (via cljs-ajax)",Clojure,https://github.com/day8/re-frame-http-fx
+595,engulf,262,14,4,10/05/2011,03/07/2018,1.35 MB,"Distributed HTTP load tester, written in Clojure and Javascript.  ",Clojure,https://github.com/andrewvc/engulf
+596,transcriptor,262,8,1,26/09/2017,15/07/2024,5.00 KB,Convert REPL interactions into example-based tests.,Clojure,https://github.com/cognitect-labs/transcriptor
+597,antizer,262,46,17,30/06/2017,09/08/2020,2.97 MB,ClojureScript library for Ant Design React UI components,Clojure,https://github.com/priornix/antizer
+598,hyperlith,261,18,1,18/01/2025,03/12/2026,10.21 MB,Hyperlith: the hypermedia based monolith,Clojure,https://github.com/andersmurphy/hyperlith
 599,moustache,260,9,5,11/05/2009,01/03/2013,159.00 KB,a micro web framework/internal DSL to wire Ring handlers and middlewares,Clojure,https://github.com/cgrand/moustache
 600,puget,259,27,4,11/11/2013,07/01/2023,405.00 KB,Canonical Colorizing Clojure Printer,Clojure,https://github.com/greglook/puget
 601,guardrails,259,27,0,28/10/2019,05/11/2026,481.00 KB,"Efficient, hassle-free function call validation with a concise inline syntax for clojure.spec and Malli",Clojure,https://github.com/fulcrologic/guardrails
@@ -610,25 +610,25 @@ Ranking,Project Name,Stars,Forks,Open Issues,Created At,Last Commit,Size,Descrip
 609,herbert,257,6,0,30/04/2013,28/05/2026,572.00 KB,Clojure library defining a schema for edn values,Clojure,https://github.com/miner/herbert
 610,parkour,256,19,2,04/11/2013,23/03/2016,903.00 KB,Hadoop MapReduce in idiomatic Clojure.,Clojure,https://github.com/damballa/parkour
 611,alembic,254,12,7,28/04/2013,08/04/2017,582.00 KB,A library for distilling (resolving and adding to the classpath) dependencies,Clojure,https://github.com/pallet/alembic
-612,process,253,36,8,07/08/2020,25/04/2026,804.00 KB,Clojure library for shelling out / spawning sub-processes,Clojure,https://github.com/babashka/process
+612,process,253,37,8,07/08/2020,30/11/2026,838.00 KB,Clojure library for shelling out / spawning sub-processes,Clojure,https://github.com/babashka/process
 613,clj-fast,253,2,11,22/10/2019,14/04/2022,4.50 MB,Unpredictably faster Clojure,Clojure,https://github.com/bsless/clj-fast
-614,tapestry,252,7,1,15/08/2020,16/06/2026,130.00 KB,Weave loom fibers into your Clojure,Clojure,https://github.com/teknql/tapestry
-615,grasp,251,8,5,28/10/2020,14/07/2026,132.00 KB,Grep Clojure code using clojure.spec regexes,Clojure,https://github.com/borkdude/grasp
-616,url,251,35,19,08/04/2012,27/02/2020,305.00 KB,Makes working with URLs in Clojure and ClojureScript easy,Clojure,https://github.com/cemerick/url
-617,dorothy,251,25,7,11/08/2011,17/12/2020,81.00 KB,Hiccup-style generation of Graphviz graphs in Clojure,Clojure,https://github.com/daveray/dorothy
-618,flow,251,4,2,05/07/2018,29/06/2026,286.00 KB,Functional (and opinionated) errors handling in Clojure,Clojure,https://github.com/fmnoise/flow
-619,mobile,251,11,5,08/05/2023,20/11/2026,4.58 MB,A secure password manager for iOS and Android platforms ,Clojure,https://github.com/OneKeePass/mobile
+614,grasp,252,8,5,28/10/2020,14/07/2026,132.00 KB,Grep Clojure code using clojure.spec regexes,Clojure,https://github.com/borkdude/grasp
+615,mobile,252,11,5,08/05/2023,20/11/2026,4.58 MB,A secure password manager for iOS and Android platforms ,Clojure,https://github.com/OneKeePass/mobile
+616,tapestry,252,7,1,15/08/2020,16/06/2026,130.00 KB,Weave loom fibers into your Clojure,Clojure,https://github.com/teknql/tapestry
+617,url,251,35,19,08/04/2012,27/02/2020,305.00 KB,Makes working with URLs in Clojure and ClojureScript easy,Clojure,https://github.com/cemerick/url
+618,dorothy,251,25,7,11/08/2011,17/12/2020,81.00 KB,Hiccup-style generation of Graphviz graphs in Clojure,Clojure,https://github.com/daveray/dorothy
+619,flow,251,4,2,05/07/2018,29/06/2026,286.00 KB,Functional (and opinionated) errors handling in Clojure,Clojure,https://github.com/fmnoise/flow
 620,clj-statecharts,250,17,10,25/08/2020,17/06/2023,1.82 MB,State Machine and StateCharts for Clojure(Script),Clojure,https://github.com/lucywang000/clj-statecharts
 621,kalai,249,20,2,11/11/2019,25/07/2023,961.00 KB,"A source-to-source transpiler to convert Clojure to multiple target languages (Rust, C++, Java, ...)",Clojure,https://github.com/kalai-transpiler/kalai
 622,accountant,249,35,5,13/09/2015,28/08/2023,66.00 KB,"ClojureScript navigation for single-page applications, made simple.",Clojure,https://github.com/venantius/accountant
 623,lein-native-image,249,5,0,20/05/2018,09/05/2022,38.00 KB,A Leiningen plugin to build GraalVM native images,Clojure,https://github.com/taylorwood/lein-native-image
 624,obb,248,5,7,02/01/2022,23/10/2022,67.00 KB,Ad-hoc ClojureScript scripting of Mac applications via Apple's Open Scripting Architecture.,Clojure,https://github.com/babashka/obb
 625,reanimated,248,12,5,18/10/2015,16/03/2018,1.44 MB,An animation library for Reagent (ClojureScript),Clojure,https://github.com/timothypratley/reanimated
-626,nix-env-selector,248,32,13,26/09/2019,02/09/2026,5.82 MB,Allows switch environment for Visual Studio Code using Nix Package Manager.,Clojure,https://github.com/arrterian/nix-env-selector
+626,nix-env-selector,248,31,14,26/09/2019,02/09/2026,5.82 MB,Allows switch environment for Visual Studio Code using Nix Package Manager.,Clojure,https://github.com/arrterian/nix-env-selector
 627,tea-time,246,5,1,03/04/2018,20/12/2018,18.00 KB,Lightweight Clojure task scheduler,Clojure,https://github.com/aphyr/tea-time
-628,seqexp,245,7,6,19/06/2014,12/11/2020,64.00 KB,Regexp for sequences!,Clojure,https://github.com/cgrand/seqexp
-629,structural-typing,245,7,1,17/05/2015,05/09/2016,1.20 MB,"Structural typing for Clojure, somewhat inspired by Elm. Tailored to ""flow-style"" programming, where complex structures flow through a series of functions, each of which makes a smallish change. Can also be used in testing tools and the like that need to describe how a nested structure differs from a description.",Clojure,https://github.com/marick/structural-typing
-630,openai-clojure,245,32,5,30/01/2023,31/07/2025,493.00 KB,Clojure functions to drive the OpenAI API,Clojure,https://github.com/wkok/openai-clojure
+628,openai-clojure,246,32,5,30/01/2023,31/07/2025,493.00 KB,Clojure functions to drive the OpenAI API,Clojure,https://github.com/wkok/openai-clojure
+629,seqexp,245,7,6,19/06/2014,12/11/2020,64.00 KB,Regexp for sequences!,Clojure,https://github.com/cgrand/seqexp
+630,structural-typing,245,7,1,17/05/2015,05/09/2016,1.20 MB,"Structural typing for Clojure, somewhat inspired by Elm. Tailored to ""flow-style"" programming, where complex structures flow through a series of functions, each of which makes a smallish change. Can also be used in testing tools and the like that need to describe how a nested structure differs from a description.",Clojure,https://github.com/marick/structural-typing
 631,trombi,245,20,0,15/01/2014,26/10/2026,841.00 KB,Load testing library for testing stateful apps with Clojure,Clojure,https://github.com/mhjort/trombi
 632,data.xml,245,68,3,11/03/2011,09/04/2026,620.00 KB,,Clojure,https://github.com/clojure/data.xml
 633,alia,245,44,6,12/02/2013,16/12/2025,1.55 MB,High performance Cassandra client for clojure,Clojure,https://github.com/mpenet/alia
@@ -639,24 +639,24 @@ Ranking,Project Name,Stars,Forks,Open Issues,Created At,Last Commit,Size,Descrip
 638,faraday,242,81,4,21/05/2013,25/04/2025,952.00 KB,Amazon DynamoDB client for Clojure,Clojure,https://github.com/taoensso/faraday
 639,spec.alpha,242,49,0,26/04/2017,19/10/2026,360.00 KB,Clojure library to describe the structure of data and functions,Clojure,https://github.com/clojure/spec.alpha
 640,mach,242,20,24,21/12/2016,10/01/2018,17.80 MB,A remake of make (in ClojureScript),Clojure,https://github.com/juxt/mach
-641,cloroutine,241,13,11,24/07/2018,20/12/2025,49.00 KB,Coroutine support for clojure,Clojure,https://github.com/leonoel/cloroutine
-642,hermes,241,31,0,06/09/2020,01/09/2026,1.99 MB,"A library and microservice implementing the health and care terminology SNOMED CT with support for cross-maps, inference, fast full-text search, autocompletion, compositional grammar and the expression constraint language.",Clojure,https://github.com/wardle/hermes
+641,hermes,242,31,0,06/09/2020,01/09/2026,1.99 MB,"A library and microservice implementing the health and care terminology SNOMED CT with support for cross-maps, inference, fast full-text search, autocompletion, compositional grammar and the expression constraint language.",Clojure,https://github.com/wardle/hermes
+642,cloroutine,241,13,11,24/07/2018,20/12/2025,49.00 KB,Coroutine support for clojure,Clojure,https://github.com/leonoel/cloroutine
 643,enliven,241,8,3,17/01/2014,24/06/2015,560.00 KB,"Enlive next: faster, better, broader",Clojure,https://github.com/cgrand/enliven
 644,cljr,240,11,9,19/06/2010,22/07/2010,1.02 MB,cljr is a Clojure REPL and package management system.,Clojure,https://github.com/liebke/cljr
 645,rich4clojure,240,49,10,20/07/2021,16/06/2025,353.00 KB,Practice Clojure using Interactive Programming in your editor,Clojure,https://github.com/PEZ/rich4clojure
-646,meteor-load-test,240,23,5,13/04/2013,17/02/2017,276.00 KB,Load testing tool for Meteor applications,Clojure,https://github.com/alanning/meteor-load-test
+646,easel,240,10,2,11/11/2024,27/11/2026,756.00 KB,Easel - A Pure Clojure IDE in the Spirit of Emacs,Clojure,https://github.com/phronmophobic/easel
 647,clip,239,14,9,12/10/2019,28/10/2023,142.00 KB,Light structure and support for dependency injection,Clojure,https://github.com/juxt/clip
 648,pcp,239,6,10,21/03/2020,12/03/2022,4.84 MB,PCP: Clojure Processor -- A Clojure replacement for PHP,Clojure,https://github.com/alekcz/pcp
 649,BotHack,239,21,4,08/03/2014,07/09/2016,26.90 MB,BotHack – A Nethack Bot Framework,Clojure,https://github.com/krajj7/BotHack
 650,pyramid,239,11,3,29/10/2020,20/05/2025,689.00 KB,A library for storing and querying graph data in Clojure,Clojure,https://github.com/lilactown/pyramid
 651,causatum,239,8,4,01/08/2013,16/10/2017,33.00 KB,A Clojure library for generating streams of events based on stochastic state machines.,Clojure,https://github.com/candera/causatum
-652,genartlib,238,19,2,05/03/2016,29/04/2026,202.00 KB,Utilities for creating generative artwork with Clojure,Clojure,https://github.com/thobbs/genartlib
+652,meteor-load-test,239,23,5,13/04/2013,17/02/2017,276.00 KB,Load testing tool for Meteor applications,Clojure,https://github.com/alanning/meteor-load-test
 653,webfui,238,19,4,14/11/2012,30/01/2013,3.31 MB,Client-Side Web Framework for ClojureScript,Clojure,https://github.com/drcode/webfui
 654,cljs-tui-template,238,9,3,08/01/2019,08/03/2019,983.00 KB,A leiningen template to generate ClojureScript Terminal-User-Interface applications built on web technologies you already know.,Clojure,https://github.com/jaidetree/cljs-tui-template
-655,scicloj.ml,237,16,2,18/03/2021,02/11/2025,5.21 MB,A Clojure machine learning library,Clojure,https://github.com/scicloj/scicloj.ml
-656,clj-drone,237,21,3,03/01/2013,11/04/2017,7.26 MB,Clojure Copter - Control for the AR Parrot Drone,Clojure,https://github.com/gigasquid/clj-drone
-657,clojure-plus,236,8,4,27/01/2025,11/10/2026,582.00 KB,A project to improve experience of using Clojure stdlib,Clojure,https://github.com/tonsky/clojure-plus
-658,easel,236,10,2,11/11/2024,21/11/2026,748.00 KB,Easel - A Pure Clojure IDE in the Spirit of Emacs,Clojure,https://github.com/phronmophobic/easel
+655,genartlib,237,19,2,05/03/2016,29/04/2026,202.00 KB,Utilities for creating generative artwork with Clojure,Clojure,https://github.com/thobbs/genartlib
+656,scicloj.ml,237,16,2,18/03/2021,02/11/2025,5.21 MB,A Clojure machine learning library,Clojure,https://github.com/scicloj/scicloj.ml
+657,clojure-plus,237,8,3,27/01/2025,29/11/2026,595.00 KB,A project to improve experience of using Clojure stdlib,Clojure,https://github.com/tonsky/clojure-plus
+658,clj-drone,237,21,3,03/01/2013,11/04/2017,7.26 MB,Clojure Copter - Control for the AR Parrot Drone,Clojure,https://github.com/gigasquid/clj-drone
 659,doxa,236,8,9,07/02/2021,21/07/2023,2.24 MB,,Clojure,https://github.com/ribelo/doxa
 660,discljord,236,29,21,18/11/2017,22/07/2024,1.08 MB,"A Clojure wrapper library for the Discord API, with full API coverage (except voice, for now), and high scalability",Clojure,https://github.com/discljord/discljord
 661,epitaph,236,30,9,11/09/2016,09/04/2021,743.00 KB,https://mkremins.itch.io/epitaph,Clojure,https://github.com/mkremins/epitaph
@@ -664,9 +664,9 @@ Ranking,Project Name,Stars,Forks,Open Issues,Created At,Last Commit,Size,Descrip
 663,duratom,234,14,1,11/06/2016,09/12/2023,204.00 KB,A durable atom type for Clojure,Clojure,https://github.com/jimpil/duratom
 664,clout,234,30,2,24/10/2009,13/04/2018,80.00 KB,HTTP route-matching library for Clojure,Clojure,https://github.com/weavejester/clout
 665,clj-otel,234,17,0,22/02/2022,01/11/2026,3.26 MB,An idiomatic Clojure API for adding telemetry to your libraries and applications using OpenTelemetry.,Clojure,https://github.com/steffan-westcott/clj-otel
-666,reagi,234,13,4,12/05/2013,04/03/2016,1.32 MB,An FRP library for Clojure and ClojureScript,Clojure,https://github.com/weavejester/reagi
-667,proletarian,233,11,1,01/12/2020,08/03/2026,163.00 KB,A durable job queuing and worker system for Clojure backed by PostgreSQL or MySQL.,Clojure,https://github.com/msolli/proletarian
-668,blaze,233,27,246,29/03/2019,26/11/2026,48.11 MB,"A FHIR® Server with internal, fast CQL Evaluation Engine",Clojure,https://github.com/samply/blaze
+666,blaze,234,27,264,29/03/2019,03/12/2026,48.26 MB,"A FHIR® Server with internal, fast CQL Evaluation Engine",Clojure,https://github.com/samply/blaze
+667,reagi,234,13,4,12/05/2013,04/03/2016,1.32 MB,An FRP library for Clojure and ClojureScript,Clojure,https://github.com/weavejester/reagi
+668,proletarian,233,11,1,01/12/2020,08/03/2026,163.00 KB,A durable job queuing and worker system for Clojure backed by PostgreSQL or MySQL.,Clojure,https://github.com/msolli/proletarian
 669,logseq-query,232,11,7,02/02/2022,30/01/2023,114.00 KB,,Clojure,https://github.com/cldwalker/logseq-query
 670,datsys,232,25,21,17/03/2016,18/12/2017,4.93 MB,(+ clj cljs datomic datascript re-frame-esque-frp),Clojure,https://github.com/metasoarous/datsys
 671,parsatron,232,23,11,08/02/2011,18/02/2021,72.00 KB,Clojure parser combinators,Clojure,https://github.com/youngnh/parsatron
@@ -679,13 +679,13 @@ Ranking,Project Name,Stars,Forks,Open Issues,Created At,Last Commit,Size,Descrip
 678,tools.build,229,35,0,28/04/2021,28/05/2026,1.71 MB,Clojure builds as Clojure programs,Clojure,https://github.com/clojure/tools.build
 679,kekkonen,228,14,22,28/11/2012,01/11/2019,576.00 KB,A remote (CQRS) API library for Clojure.,Clojure,https://github.com/metosin/kekkonen
 680,nurokit,228,13,2,27/11/2012,08/09/2015,11.54 MB,Toolkit for machine learning in Clojure,Clojure,https://github.com/nuroko/nurokit
-681,clutch,228,37,30,23/05/2009,08/05/2018,457.00 KB,A Clojure library for Apache CouchDB.,Clojure,https://github.com/clojure-clutch/clutch
-682,dactyl-configurator,228,21,6,01/03/2023,26/06/2025,4.42 MB,Generate Dactyl keyboard designs from your browser.,Clojure,https://github.com/rianadon/dactyl-configurator
-683,huri,227,16,19,20/02/2016,05/02/2019,409.00 KB,Tools for the lazy data scientist,Clojure,https://github.com/sbelak/huri
-684,dependency,227,32,2,07/04/2013,28/08/2023,23.00 KB,A data structure for representing dependency graphs in Clojure,Clojure,https://github.com/stuartsierra/dependency
-685,honeyeql,227,8,1,15/01/2020,09/11/2026,1.14 MB,HoneyEQL is a Clojure library enables you to query database using the EDN Query Language.,Clojure,https://github.com/tamizhvendan/honeyeql
+681,dependency,228,32,2,07/04/2013,28/08/2023,23.00 KB,A data structure for representing dependency graphs in Clojure,Clojure,https://github.com/stuartsierra/dependency
+682,clutch,228,37,30,23/05/2009,08/05/2018,457.00 KB,A Clojure library for Apache CouchDB.,Clojure,https://github.com/clojure-clutch/clutch
+683,dactyl-configurator,228,21,6,01/03/2023,26/06/2025,4.42 MB,Generate Dactyl keyboard designs from your browser.,Clojure,https://github.com/rianadon/dactyl-configurator
+684,huri,227,16,19,20/02/2016,05/02/2019,409.00 KB,Tools for the lazy data scientist,Clojure,https://github.com/sbelak/huri
+685,honeyeql,227,8,1,15/01/2020,30/11/2026,1.14 MB,HoneyEQL is a Clojure library enables you to query database using the EDN Query Language.,Clojure,https://github.com/tamizhvendan/honeyeql
 686,test.chuck,226,31,13,12/04/2014,26/09/2026,463.00 KB,A utility library for test.check,Clojure,https://github.com/gfredericks/test.chuck
-687,silk,225,13,2,28/06/2014,27/11/2026,122.00 KB,Routing for Clojure & ClojureScript,Clojure,https://github.com/domkm/silk
+687,silk,225,13,2,28/06/2014,27/11/2026,144.00 KB,Routing for Clojure & ClojureScript,Clojure,https://github.com/domkm/silk
 688,fnhouse,224,26,3,25/02/2014,19/04/2016,154.00 KB,,Clojure,https://github.com/plumatic/fnhouse
 689,zest,224,14,6,13/01/2016,14/12/2019,1.29 MB,[UNMAINTAINED] Zest documentation browser,Clojure,https://github.com/zestdocs/zest
 690,quartzite,224,33,4,18/12/2011,28/07/2026,293.00 KB,Quarzite is a thin idiomatic Clojure layer on top the Quartz Scheduler,Clojure,https://github.com/michaelklishin/quartzite
@@ -705,11 +705,11 @@ Ranking,Project Name,Stars,Forks,Open Issues,Created At,Last Commit,Size,Descrip
 704,ClojureNews,220,25,5,15/05/2016,19/03/2018,3.72 MB,Clojure News Web Application - (Hacker News Clone),Clojure,https://github.com/ertugrulcetin/ClojureNews
 705,nomad,220,15,0,30/03/2013,26/04/2020,186.00 KB, A configuration library designed to allow Clojure applications to travel painlessly between different environments.,Clojure,https://github.com/jarohen/nomad
 706,metabase-athena-driver,220,31,2,07/05/2019,08/12/2022,146.00 KB,An Amazon Athena driver for Metabase 0.32 and later,Clojure,https://github.com/dacort/metabase-athena-driver
-707,Dynadoc,219,7,7,18/11/2017,14/10/2022,1.41 MB,Dynamic documentation for Clojure(Script),Clojure,https://github.com/oakes/Dynadoc
-708,avi,219,15,7,23/02/2014,26/01/2018,1.08 MB,a lively vi,Clojure,https://github.com/maitria/avi
-709,hiccups,219,22,3,07/08/2011,06/11/2020,42.00 KB,A ClojureScript port of Hiccup - a fast library for rendering HTML in ClojureScript,Clojure,https://github.com/teropa/hiccups
-710,clojure-protobuf,219,67,23,19/01/2010,01/09/2017,638.00 KB,Google protocol buffers wrapper for Clojure.,Clojure,https://github.com/ninjudd/clojure-protobuf
-711,quickblog,219,37,3,15/07/2022,08/11/2026,242.00 KB,Light-weight static blog engine for Clojure and babashka,Clojure,https://github.com/borkdude/quickblog
+707,quickblog,220,37,3,15/07/2022,08/11/2026,242.00 KB,Light-weight static blog engine for Clojure and babashka,Clojure,https://github.com/borkdude/quickblog
+708,Dynadoc,219,7,7,18/11/2017,14/10/2022,1.41 MB,Dynamic documentation for Clojure(Script),Clojure,https://github.com/oakes/Dynadoc
+709,avi,219,15,7,23/02/2014,26/01/2018,1.08 MB,a lively vi,Clojure,https://github.com/maitria/avi
+710,hiccups,219,22,3,07/08/2011,06/11/2020,42.00 KB,A ClojureScript port of Hiccup - a fast library for rendering HTML in ClojureScript,Clojure,https://github.com/teropa/hiccups
+711,clojure-protobuf,219,67,23,19/01/2010,01/09/2017,638.00 KB,Google protocol buffers wrapper for Clojure.,Clojure,https://github.com/ninjudd/clojure-protobuf
 712,gniazdo,218,38,3,17/10/2013,30/04/2023,68.00 KB,A WebSocket client for Clojure,Clojure,https://github.com/stalefruits/gniazdo
 713,sieppari,218,20,11,09/08/2018,31/12/2024,266.00 KB,"Small, fast, and complete interceptor library for Clojure/Script",Clojure,https://github.com/metosin/sieppari
 714,snitch,217,5,17,05/02/2022,28/11/2025,225.00 KB,"    Snitch injects inline defs in your functions and multimethods. This enables a repl-based, editor-agnostic, clojure and clojurescript debugging workflow. It is inline-defs on steroids.",Clojure,https://github.com/AbhinavOmprakash/snitch
@@ -728,10 +728,10 @@ Ranking,Project Name,Stars,Forks,Open Issues,Created At,Last Commit,Size,Descrip
 727,lein-localrepo,213,16,1,11/07/2011,20/06/2017,33.00 KB,Work with local Maven repository,Clojure,https://github.com/kumarshantanu/lein-localrepo
 728,clojail,213,25,9,22/03/2011,22/09/2019,424.00 KB,A control freak's best friend,Clojure,https://github.com/Raynes/clojail
 729,dom-top,213,8,9,19/01/2017,13/11/2026,80.00 KB,"Unorthodox control flow, for Clojurists with masochistic sensibilities.",Clojure,https://github.com/aphyr/dom-top
-730,fulcro-rad,212,54,0,09/11/2019,28/09/2026,2.39 MB,Fulcro Rapid Application Development,Clojure,https://github.com/fulcrologic/fulcro-rad
+730,fulcro-rad,212,55,1,09/11/2019,28/09/2026,2.39 MB,Fulcro Rapid Application Development,Clojure,https://github.com/fulcrologic/fulcro-rad
 731,crypto-password,212,15,0,26/11/2012,30/09/2025,178.00 KB,Library for securely hashing passwords,Clojure,https://github.com/weavejester/crypto-password
 732,formative,212,18,20,06/09/2012,30/09/2020,432.00 KB,"Web forms for Clojure and ClojureScript  - rendering, parsing, and validating",Clojure,https://github.com/jkk/formative
-733,xsofy,211,8,27,01/04/2026,21/11/2026,673.52 MB,Roguelike that names itself each run. WIP,Clojure,https://github.com/nooga/xsofy
+733,xsofy,211,8,27,01/04/2026,01/12/2026,673.40 MB,Roguelike that names itself each run. WIP,Clojure,https://github.com/nooga/xsofy
 734,vectorz-clj,210,21,13,01/12/2012,16/02/2025,830.00 KB,Fast matrix and vector maths library for Clojure - as a core.matrix implementation,Clojure,https://github.com/mikera/vectorz-clj
 735,datascope,210,9,1,28/05/2016,03/04/2020,185.00 KB,Visualization of Clojure data structures using Graphviz,Clojure,https://github.com/walmartlabs/datascope
 736,replumb,210,16,20,28/10/2015,17/08/2018,661.00 KB,ClojureScript plumbing for your self-hosted REPLs.,Clojure,https://github.com/arichiardi/replumb
@@ -742,7 +742,7 @@ Ranking,Project Name,Stars,Forks,Open Issues,Created At,Last Commit,Size,Descrip
 741,vertigo,209,7,0,18/05/2013,21/11/2016,499.00 KB,heterogeneous structs for clojure,Clojure,https://github.com/ztellman/vertigo
 742,reagent-material-ui,209,20,8,29/09/2019,08/03/2023,11.79 MB,Reagent wrapper for MUI (formerly Material UI) v5,Clojure,https://github.com/arttuka/reagent-material-ui
 743,superstring,209,10,0,05/04/2015,28/12/2024,233.00 KB,Clojure and Clojurescript string library,Clojure,https://github.com/expez/superstring
-744,neocons,208,32,3,19/11/2011,18/11/2024,708.00 KB,A feature rich idiomatic Clojure client for the Neo4J REST API,Clojure,https://github.com/michaelklishin/neocons
+744,neocons,208,31,3,19/11/2011,18/11/2024,708.00 KB,A feature rich idiomatic Clojure client for the Neo4J REST API,Clojure,https://github.com/michaelklishin/neocons
 745,clay,208,24,102,28/03/2022,30/10/2026,41.86 MB,A REPL-friendly Clojure tool for notebooks and datavis,Clojure,https://github.com/scicloj/clay
 746,oss.io,208,56,28,05/11/2014,22/07/2017,446.00 KB,Developers gathering up,Clojure,https://github.com/bcambel/oss.io
 747,girouette,207,17,4,27/12/2020,17/06/2024,386.00 KB,"Grammar-based, generative approach to CSS.",Clojure,https://github.com/green-coder/girouette
@@ -751,9 +751,9 @@ Ranking,Project Name,Stars,Forks,Open Issues,Created At,Last Commit,Size,Descrip
 750,synthread,206,11,0,23/01/2013,20/06/2015,488.00 KB,Syntax threading macros for Clojure,Clojure,https://github.com/Viasat/synthread
 751,fetch,206,30,6,04/02/2012,25/10/2020,23.00 KB,A ClojureScript library for Client/Server interaction ⛺,Clojure,https://github.com/LightTable/fetch
 752,spec-coerce,206,14,2,20/07/2017,09/01/2022,134.00 KB,Coerce by leveraging your specs,Clojure,https://github.com/wilkerlucio/spec-coerce
-753,parallel,205,5,1,07/01/2018,16/07/2019,937.00 KB,A library of parallel-enabled Clojure functions,Clojure,https://github.com/reborg/parallel
-754,core.rrb-vector,205,21,0,28/03/2013,30/12/2025,1.62 MB,RRB-Trees in Clojure,Clojure,https://github.com/clojure/core.rrb-vector
-755,docs,205,96,9,24/11/2020,21/10/2026,1.18 GB,Logseq documentation,Clojure,https://github.com/logseq/docs
+753,docs,206,96,7,24/11/2020,03/12/2026,1.19 GB,Logseq documentation,Clojure,https://github.com/logseq/docs
+754,parallel,205,5,1,07/01/2018,16/07/2019,937.00 KB,A library of parallel-enabled Clojure functions,Clojure,https://github.com/reborg/parallel
+755,core.rrb-vector,205,21,0,28/03/2013,30/12/2025,1.62 MB,RRB-Trees in Clojure,Clojure,https://github.com/clojure/core.rrb-vector
 756,typed-clojure,205,12,0,21/11/2011,08/02/2013,2.09 MB,DEPRECATED SEE BELOW Gradual typing for Clojure,Clojure,https://github.com/frenchy64/typed-clojure
 757,cljs-react-material-ui,204,28,14,20/04/2016,03/09/2018,72.00 KB,Clojurescript library for using material-ui.com,Clojure,https://github.com/madvas/cljs-react-material-ui
 758,supdate,204,4,3,28/12/2016,12/10/2022,32.00 KB,Clojure's update with superpowers.,Clojure,https://github.com/vvvvalvalval/supdate
@@ -776,13 +776,13 @@ Ranking,Project Name,Stars,Forks,Open Issues,Created At,Last Commit,Size,Descrip
 775,static,200,55,1,23/08/2010,12/12/2021,162.00 KB,Static Site Generator,Clojure,https://github.com/nakkaya/static
 776,atom-parinfer,199,8,22,27/10/2015,01/11/2022,1.80 MB,Parinfer for Atom,Clojure,https://github.com/oakmac/atom-parinfer
 777,agent-o-rama,199,22,27,09/04/2025,05/08/2026,6.30 MB,End-to-end platform for building and perfecting LLM agents on the JVM,Clojure,https://github.com/redplanetlabs/agent-o-rama
-778,shadow-arborist,198,5,0,20/05/2019,09/07/2022,25.00 KB,"Exploring a CLJS world without React, see shadow-grove repo instead.",Clojure,https://github.com/thheller/shadow-arborist
-779,nano-id,198,8,1,26/06/2018,26/01/2024,68.00 KB,A unique string ID generator for Clojure and ClojureScript (・_・)ノ,Clojure,https://github.com/zelark/nano-id
-780,venia,198,19,22,27/04/2017,07/04/2022,76.00 KB,Clojure(Script) graphql query generation,Clojure,https://github.com/Vincit/venia
-781,dativity,198,13,1,28/09/2018,14/11/2022,545.00 KB,"data driven, stateless, process engine",Clojure,https://github.com/agentbellnorm/dativity
-782,csv-metabase-driver,197,17,11,11/10/2019,11/08/2024,276.00 KB,A CSV metabase driver ,Clojure,https://github.com/Markenson/csv-metabase-driver
-783,clojure-mcp-light,197,25,14,04/11/2025,19/06/2026,306.00 KB,Simple Clojure tooling for AI coding assistants,Clojure,https://github.com/bhauman/clojure-mcp-light
-784,ogres,197,35,25,09/08/2021,23/10/2026,17.53 MB,"Free online virtual tabletop that runs in your browser. No sign ups, no ads, no nonsense.",Clojure,https://github.com/samcf/ogres
+778,clojure-mcp-light,199,25,7,04/11/2025,03/12/2026,362.00 KB,Simple Clojure tooling for AI coding assistants,Clojure,https://github.com/bhauman/clojure-mcp-light
+779,ogres,199,35,25,09/08/2021,23/10/2026,17.53 MB,"Free online virtual tabletop that runs in your browser. No sign ups, no ads, no nonsense.",Clojure,https://github.com/samcf/ogres
+780,shadow-arborist,198,5,0,20/05/2019,09/07/2022,25.00 KB,"Exploring a CLJS world without React, see shadow-grove repo instead.",Clojure,https://github.com/thheller/shadow-arborist
+781,nano-id,198,8,1,26/06/2018,26/01/2024,68.00 KB,A unique string ID generator for Clojure and ClojureScript (・_・)ノ,Clojure,https://github.com/zelark/nano-id
+782,csv-metabase-driver,198,17,11,11/10/2019,11/08/2024,276.00 KB,A CSV metabase driver ,Clojure,https://github.com/Markenson/csv-metabase-driver
+783,venia,198,19,22,27/04/2017,07/04/2022,76.00 KB,Clojure(Script) graphql query generation,Clojure,https://github.com/Vincit/venia
+784,dativity,198,13,1,28/09/2018,14/11/2022,545.00 KB,"data driven, stateless, process engine",Clojure,https://github.com/agentbellnorm/dativity
 785,mastodon-bot,197,22,9,11/03/2018,23/10/2021,614.00 KB,a bot for mirroring Twitter/Tumblr accounts and RSS feeds on Mastodon,Clojure,https://github.com/yogthos/mastodon-bot
 786,tesserae,196,11,3,31/03/2023,26/08/2024,514.00 KB,A Clojure spreadsheet and more!,Clojure,https://github.com/lumberdev/tesserae
 787,backup-scripts,196,7,0,31/01/2021,04/07/2026,44.00 KB,The various scripts I use to back up my home computers using ssh and rsync,Clojure,https://github.com/eamonnsullivan/backup-scripts
@@ -808,21 +808,21 @@ Ranking,Project Name,Stars,Forks,Open Issues,Created At,Last Commit,Size,Descrip
 807,codax,189,9,7,22/09/2017,08/06/2025,440.00 KB,An idiomatic transactional embedded database for clojure,Clojure,https://github.com/dscarpetti/codax
 808,hello-cljsc,189,15,3,15/01/2014,30/03/2015,315.00 KB,Hello ClojureScript Compiler,Clojure,https://github.com/swannodette/hello-cljsc
 809,brute,189,6,1,05/04/2014,24/01/2016,162.00 KB,A simple and lightweight Entity Component System library for writing games with Clojure and ClojureScript.,Clojure,https://github.com/markmandel/brute
-810,odin,189,9,9,01/07/2016,30/10/2018,72.00 KB,An embedded extensible logic DSL for Clojure.,Clojure,https://github.com/halgari/odin
-811,clj-nix,189,25,34,02/04/2022,23/11/2026,1.81 MB,Nix helpers for Clojure projects,Clojure,https://github.com/jlesquembre/clj-nix
-812,graphql-builder,188,15,3,08/02/2017,22/12/2023,78.00 KB,GraphQL client library for Clojure and ClojureScript,Clojure,https://github.com/retro/graphql-builder
-813,salt,188,7,0,30/07/2019,31/10/2019,365.00 KB,,Clojure,https://github.com/Viasat/salt
-814,bblgum,187,5,0,21/01/2023,25/07/2026,40.00 KB,An extremely tiny and simple wrapper around charmbracelet/gum,Clojure,https://github.com/lispyclouds/bblgum
-815,glue,187,7,0,10/11/2017,15/03/2021,30.00 KB,"Configure Vue.js components using ClojureScript, manage global state using Atoms.",Clojure,https://github.com/Gonzih/glue
+810,salt,189,8,0,30/07/2019,31/10/2019,365.00 KB,,Clojure,https://github.com/Viasat/salt
+811,odin,189,9,9,01/07/2016,30/10/2018,72.00 KB,An embedded extensible logic DSL for Clojure.,Clojure,https://github.com/halgari/odin
+812,clj-nix,189,25,34,02/04/2022,30/11/2026,1.81 MB,Nix helpers for Clojure projects,Clojure,https://github.com/jlesquembre/clj-nix
+813,graphql-builder,188,15,3,08/02/2017,22/12/2023,78.00 KB,GraphQL client library for Clojure and ClojureScript,Clojure,https://github.com/retro/graphql-builder
+814,glue,188,8,0,10/11/2017,15/03/2021,30.00 KB,"Configure Vue.js components using ClojureScript, manage global state using Atoms.",Clojure,https://github.com/Gonzih/glue
+815,bblgum,187,5,0,21/01/2023,25/07/2026,40.00 KB,An extremely tiny and simple wrapper around charmbracelet/gum,Clojure,https://github.com/lispyclouds/bblgum
 816,clograms,187,8,22,12/08/2019,02/07/2024,3.14 MB,Clojure[Script] source code diagrams,Clojure,https://github.com/jpmonettas/clograms
 817,pdfboxing,187,38,6,12/12/2013,16/12/2024,2.74 MB,Nice wrapper of PDFBox in Clojure,Clojure,https://github.com/dotemacs/pdfboxing
 818,shrubbery,187,5,4,21/04/2015,03/11/2017,115.00 KB,"Mocks, stubs, and spies for Clojure protocols.",Clojure,https://github.com/bguthrie/shrubbery
-819,cq,187,11,2,19/03/2021,09/01/2026,165.00 KB,"Clojure Query: A Command-line Data Processor for JSON, YAML, EDN, XML and more",Clojure,https://github.com/markus-wa/cq
-820,fast-edn,186,6,7,07/11/2024,07/07/2026,410.00 KB,Drop-in replacement for clojure.edn that is 6 times faster,Clojure,https://github.com/tonsky/fast-edn
+819,fast-edn,186,6,7,07/11/2024,07/07/2026,410.00 KB,Drop-in replacement for clojure.edn that is 6 times faster,Clojure,https://github.com/tonsky/fast-edn
+820,cq,186,11,2,19/03/2021,09/01/2026,165.00 KB,"Clojure Query: A Command-line Data Processor for JSON, YAML, EDN, XML and more",Clojure,https://github.com/markus-wa/cq
 821,tweet-secret,185,10,0,16/07/2013,21/09/2013,336.00 KB,"This is a text steganography application optimized for use on Twitter, written in Clojure.",Clojure,https://github.com/dpapathanasiou/tweet-secret
 822,re-frame-async-flow-fx,185,17,4,11/07/2016,24/05/2023,327.00 KB,A re-frame effects handler for coordinating the kind of async control flow which often happens on app startup.,Clojure,https://github.com/day8/re-frame-async-flow-fx
 823,pinot,185,9,7,30/07/2011,04/02/2012,141.00 KB,the ClojureScript client-side web framework,Clojure,https://github.com/ibdknox/pinot
-824,iapetos,185,37,12,17/07/2016,10/06/2026,253.00 KB,A Clojure Prometheus Client,Clojure,https://github.com/clj-commons/iapetos
+824,iapetos,185,36,12,17/07/2016,10/06/2026,253.00 KB,A Clojure Prometheus Client,Clojure,https://github.com/clj-commons/iapetos
 825,calvin,185,9,7,14/11/2016,15/12/2018,120.00 KB,A minimalistic build tool for clojurescript projects that does not require the jvm,Clojure,https://github.com/eginez/calvin
 826,caesium,185,27,13,04/08/2014,15/09/2023,496.00 KB,Modern cryptography (libsodium/NaCl) for Clojure,Clojure,https://github.com/lvh/caesium
 827,analemma,184,11,2,08/01/2011,11/08/2024,156.00 KB,Analemma is a Clojure library for generating charts and Scalable Vector Graphics (SVG),Clojure,https://github.com/liebke/analemma
@@ -830,17 +830,17 @@ Ranking,Project Name,Stars,Forks,Open Issues,Created At,Last Commit,Size,Descrip
 829,timelike,184,8,1,16/02/2013,31/03/2013,268.00 KB,"A library for simulating parallel systems, in Clojure",Clojure,https://github.com/aphyr/timelike
 830,math.numeric-tower,184,13,0,29/07/2011,30/12/2025,79.00 KB,Math functions that deal intelligently with the various types in Clojure's numeric tower,Clojure,https://github.com/clojure/math.numeric-tower
 831,superlifter,184,13,3,25/01/2019,15/05/2026,87.00 KB,A DataLoader for Clojure/script,Clojure,https://github.com/oliyh/superlifter
-832,clortex,183,17,11,16/01/2014,02/12/2015,82.31 MB,(pre-alpha) Implementation of Jeff Hawkins' Hierarchical Temporal Memory & Cortical Learning Algorithm,Clojure,https://github.com/htm-community/clortex
-833,ArcadiaGodot,182,14,10,17/11/2017,08/06/2024,10.14 MB,,Clojure,https://github.com/arcadia-unity/ArcadiaGodot
-834,clerk-demo,182,26,7,07/10/2021,20/10/2025,41.36 MB,🤹 A bucket of interesting Clerk demos.,Clojure,https://github.com/nextjournal/clerk-demo
+832,clerk-demo,183,26,7,07/10/2021,20/10/2025,41.36 MB,🤹 A bucket of interesting Clerk demos.,Clojure,https://github.com/nextjournal/clerk-demo
+833,clortex,183,17,11,16/01/2014,02/12/2015,82.31 MB,(pre-alpha) Implementation of Jeff Hawkins' Hierarchical Temporal Memory & Cortical Learning Algorithm,Clojure,https://github.com/htm-community/clortex
+834,ArcadiaGodot,182,14,10,17/11/2017,08/06/2024,10.14 MB,,Clojure,https://github.com/arcadia-unity/ArcadiaGodot
 835,reflex,182,7,1,23/05/2012,14/10/2013,179.00 KB,Automatic state propogation in ClojureScript,Clojure,https://github.com/lynaghk/reflex
-836,validateur,181,24,4,11/09/2011,09/05/2025,237.00 KB,Functional validations inspired by Ruby's ActiveModel,Clojure,https://github.com/michaelklishin/validateur
-837,spy,181,10,0,07/10/2017,17/06/2026,838.00 KB,"Clojure/ClojureScript library for stubs, spies and mocks.",Clojure,https://github.com/alexanderjamesking/spy
-838,grain,181,15,7,14/06/2025,26/11/2026,3.23 MB,Build Reasonable Applications with Clojure in the World of Natural Language Programming,Clojure,https://github.com/ObneyAI/grain
+836,grain,182,15,6,14/06/2025,03/12/2026,3.31 MB,Build Reasonable Applications with Clojure in the World of Natural Language Programming,Clojure,https://github.com/ObneyAI/grain
+837,validateur,181,24,4,11/09/2011,09/05/2025,237.00 KB,Functional validations inspired by Ruby's ActiveModel,Clojure,https://github.com/michaelklishin/validateur
+838,spy,181,10,0,07/10/2017,17/06/2026,838.00 KB,"Clojure/ClojureScript library for stubs, spies and mocks.",Clojure,https://github.com/alexanderjamesking/spy
 839,clj-tagsoup,180,24,13,30/03/2010,01/05/2020,28.00 KB,A HTML parser for Clojure.,Clojure,https://github.com/nathell/clj-tagsoup
-840,clojure,180,162,22,28/02/2014,26/11/2026,2.34 MB,Exercism exercises in Clojure.,Clojure,https://github.com/exercism/clojure
+840,clojure,180,162,22,28/02/2014,27/11/2026,2.34 MB,Exercism exercises in Clojure.,Clojure,https://github.com/exercism/clojure
 841,itsy,180,29,5,18/05/2012,10/06/2015,175.00 KB,A threaded web-spider written in Clojure,Clojure,https://github.com/dakrone/itsy
-842,superv.async,180,12,10,09/09/2016,19/10/2026,155.00 KB,This is a Clojure(Script) library that extends core.async with error handling and includes a number of convenience functions and macros.,Clojure,https://github.com/replikativ/superv.async
+842,superv.async,180,12,9,09/09/2016,03/12/2026,157.00 KB,This is a Clojure(Script) library that extends core.async with error handling and includes a number of convenience functions and macros.,Clojure,https://github.com/replikativ/superv.async
 843,fennel-fp-neovim,180,3,1,02/10/2025,19/05/2026,4.10 MB,A series of articles exploring Fennel and Functional Programming in Neovim,Clojure,https://github.com/humorless/fennel-fp-neovim
 844,clj-docker-client,180,13,1,08/11/2018,12/10/2022,1.26 MB,"An idiomatic, data-driven, REPL friendly Clojure Docker client",Clojure,https://github.com/into-docker/clj-docker-client
 845,one-time,179,18,0,21/07/2016,19/07/2026,219.00 KB,One Time Password (TOTP and HOTP) library for Clojure. TOTP/HOTP is widely used for Two Factor / Multi Factor Authentication.,Clojure,https://github.com/suvash/one-time
@@ -854,40 +854,40 @@ Ranking,Project Name,Stars,Forks,Open Issues,Created At,Last Commit,Size,Descrip
 853,llama.clj,178,10,2,19/07/2023,20/04/2026,464.00 KB,Run LLMs locally. A clojure wrapper for llama.cpp.,Clojure,https://github.com/phronmophobic/llama.clj
 854,google-search-console-bulk-url-removal,178,71,2,09/06/2013,24/12/2023,214.00 KB,A chrome extension that allows for bulk url removal.,Clojure,https://github.com/noitcudni/google-search-console-bulk-url-removal
 855,mock-mechanics,177,8,4,29/06/2022,05/02/2023,45.63 MB,Mechanical/visual programming language,Clojure,https://github.com/felipereigosa/mock-mechanics
-856,metabase_duckdb_driver,177,28,10,10/04/2024,24/11/2026,325.00 KB,Metabase DuckDB Driver shipped as 3rd party plugin,Clojure,https://github.com/motherduckdb/metabase_duckdb_driver
-857,proxy-plus,177,12,7,20/12/2019,13/05/2024,35.00 KB,A replacement for Clojure's proxy that's 10x faster and more usable,Clojure,https://github.com/redplanetlabs/proxy-plus
-858,cdk-clj,177,17,11,26/07/2019,31/07/2021,73.50 MB,[deprecated – Stedi no longer uses Clojure] A Clojure wrapper for the AWS Cloud Development Kit (AWS CDK),Clojure,https://github.com/Stedi-Public-Archive/cdk-clj
-859,qlkit,177,10,4,22/01/2018,26/12/2019,57.00 KB,Clojurescript UI Development with Graph Queries,Clojure,https://github.com/forward-blockchain/qlkit
-860,cream,177,5,2,22/02/2026,10/11/2026,140.00 KB,Fast starting Clojure runtime built with GraalVM native-image + Crema,Clojure,https://github.com/borkdude/cream
-861,marceline,177,13,6,21/10/2013,03/04/2017,148.00 KB,A Clojure DSL for Storm/Trident,Clojure,https://github.com/sorenmacbeth/marceline
+856,clojure-mode,177,19,13,29/07/2020,10/11/2026,19.78 MB,Clojure/Script mode for CodeMirror 6,Clojure,https://github.com/nextjournal/clojure-mode
+857,metabase_duckdb_driver,177,28,10,10/04/2024,24/11/2026,325.00 KB,Metabase DuckDB Driver shipped as 3rd party plugin,Clojure,https://github.com/motherduckdb/metabase_duckdb_driver
+858,proxy-plus,177,12,7,20/12/2019,13/05/2024,35.00 KB,A replacement for Clojure's proxy that's 10x faster and more usable,Clojure,https://github.com/redplanetlabs/proxy-plus
+859,cdk-clj,177,17,11,26/07/2019,31/07/2021,73.50 MB,[deprecated – Stedi no longer uses Clojure] A Clojure wrapper for the AWS Cloud Development Kit (AWS CDK),Clojure,https://github.com/Stedi-Public-Archive/cdk-clj
+860,qlkit,177,10,4,22/01/2018,26/12/2019,57.00 KB,Clojurescript UI Development with Graph Queries,Clojure,https://github.com/forward-blockchain/qlkit
+861,cream,177,5,2,22/02/2026,10/11/2026,140.00 KB,Fast starting Clojure runtime built with GraalVM native-image + Crema,Clojure,https://github.com/borkdude/cream
 862,infer,177,34,2,19/08/2010,29/12/2015,363.00 KB,inference and machine learning in clojure,Clojure,https://github.com/aria42/infer
 863,nbb-logseq,176,5,1,25/04/2022,29/04/2026,14.47 MB,nbb with features enabled for logseq,Clojure,https://github.com/logseq/nbb-logseq
 864,humanize,176,21,1,22/01/2014,04/05/2026,154.00 KB,Produce human readable strings in clojure,Clojure,https://github.com/clj-commons/humanize
-865,clojure-mode,176,19,13,29/07/2020,10/11/2026,19.78 MB,Clojure/Script mode for CodeMirror 6,Clojure,https://github.com/nextjournal/clojure-mode
-866,babashka-htmx-todoapp,176,11,0,06/08/2021,14/03/2024,68.00 KB,Quick example of a todo list SPA using Babashka and htmx,Clojure,https://github.com/prestancedesign/babashka-htmx-todoapp
-867,fleetdb,176,18,3,27/10/2009,04/05/2014,409.00 KB,A schema-free database implemented in Clojure,Clojure,https://github.com/mmcgrana/fleetdb
-868,boot-cljs,176,40,21,17/10/2014,25/10/2018,390.00 KB,Boot task to compile ClojureScript programs.,Clojure,https://github.com/boot-clj/boot-cljs
-869,lein-bikeshed,175,22,9,12/12/2012,22/03/2019,85.00 KB,"A Leiningen plugin designed to tell you your code is bad, and that you should feel bad",Clojure,https://github.com/dakrone/lein-bikeshed
-870,closp,175,8,0,19/01/2015,31/12/2020,1.97 MB,Clojure template for web development (with SPA support),Clojure,https://github.com/sveri/closp
-871,clj-ns-browser,175,11,32,27/03/2012,29/10/2025,9.53 MB,Smalltalk-like namespace/class/var/function browser for clojure docs and source-code based on seesaw,Clojure,https://github.com/franks42/clj-ns-browser
-872,oj,175,6,4,31/10/2014,23/01/2015,531.00 KB,:tropical_drink: A Clojure library for talking to your database.,Clojure,https://github.com/taylorlapeyre/oj
-873,JS-Workshop,175,15,0,29/06/2017,08/09/2022,51.00 KB,Reagent Workshop for React developers,Clojure,https://github.com/ClojureTO/JS-Workshop
-874,ring-cors,175,45,11,04/03/2011,19/12/2019,60.00 KB,Ring middleware for Cross-Origin Resource Sharing.,Clojure,https://github.com/r0man/ring-cors
-875,reloaded.repl,175,11,4,19/04/2014,25/12/2019,17.00 KB,REPL functions to support the reloaded workflow,Clojure,https://github.com/weavejester/reloaded.repl
-876,sulolive,175,20,7,03/12/2016,24/01/2023,24.65 MB,SULO Live online marketplace. See DEMO on  ,Clojure,https://github.com/eponai/sulolive
-877,repath-studio,175,4,22,07/06/2021,26/11/2026,13.56 MB,A web-based vector graphics editor that combines procedural tooling with traditional design workflows. ,Clojure,https://github.com/repath-studio/repath-studio
+865,babashka-htmx-todoapp,176,11,0,06/08/2021,14/03/2024,68.00 KB,Quick example of a todo list SPA using Babashka and htmx,Clojure,https://github.com/prestancedesign/babashka-htmx-todoapp
+866,fleetdb,176,18,3,27/10/2009,04/05/2014,409.00 KB,A schema-free database implemented in Clojure,Clojure,https://github.com/mmcgrana/fleetdb
+867,boot-cljs,176,40,21,17/10/2014,25/10/2018,390.00 KB,Boot task to compile ClojureScript programs.,Clojure,https://github.com/boot-clj/boot-cljs
+868,marceline,176,13,6,21/10/2013,03/04/2017,148.00 KB,A Clojure DSL for Storm/Trident,Clojure,https://github.com/sorenmacbeth/marceline
+869,repath-studio,176,4,21,07/06/2021,03/12/2026,12.77 MB,A web-based vector graphics editor that combines procedural tooling with traditional design workflows. ,Clojure,https://github.com/repath-studio/repath-studio
+870,lein-bikeshed,175,22,9,12/12/2012,22/03/2019,85.00 KB,"A Leiningen plugin designed to tell you your code is bad, and that you should feel bad",Clojure,https://github.com/dakrone/lein-bikeshed
+871,closp,175,8,0,19/01/2015,31/12/2020,1.97 MB,Clojure template for web development (with SPA support),Clojure,https://github.com/sveri/closp
+872,clj-ns-browser,175,11,32,27/03/2012,29/10/2025,9.53 MB,Smalltalk-like namespace/class/var/function browser for clojure docs and source-code based on seesaw,Clojure,https://github.com/franks42/clj-ns-browser
+873,oj,175,6,4,31/10/2014,23/01/2015,531.00 KB,:tropical_drink: A Clojure library for talking to your database.,Clojure,https://github.com/taylorlapeyre/oj
+874,JS-Workshop,175,15,0,29/06/2017,08/09/2022,51.00 KB,Reagent Workshop for React developers,Clojure,https://github.com/ClojureTO/JS-Workshop
+875,ring-cors,175,45,11,04/03/2011,19/12/2019,60.00 KB,Ring middleware for Cross-Origin Resource Sharing.,Clojure,https://github.com/r0man/ring-cors
+876,reloaded.repl,175,11,4,19/04/2014,25/12/2019,17.00 KB,REPL functions to support the reloaded workflow,Clojure,https://github.com/weavejester/reloaded.repl
+877,sulolive,175,20,7,03/12/2016,24/01/2023,24.65 MB,SULO Live online marketplace. See DEMO on  ,Clojure,https://github.com/eponai/sulolive
 878,instar,174,8,4,12/07/2014,05/08/2015,434.00 KB,Simpler and more powerful assoc/dissoc/update-in for both Clojure and ClojureScript,Clojure,https://github.com/boxed/instar
 879,zetawar,174,15,50,30/05/2016,14/01/2019,2.90 MB,Zetawar is a turn based tactical strategy game implemented in 100% ClojureScript.,Clojure,https://github.com/Zetawar/zetawar
 880,clucy,173,58,7,10/12/2009,11/03/2016,387.00 KB,Clojure interface to Lucene,Clojure,https://github.com/weavejester/clucy
 881,systems-toolbox,173,22,13,25/02/2015,27/12/2019,2.67 MB,Tools and building blocks for building Systems in Clojure and ClojureScript,Clojure,https://github.com/matthiasn/systems-toolbox
 882,clojure-tco,173,9,7,27/04/2012,11/12/2013,834.00 KB,Expanding support for constant-space tail calls in the Clojure language.,Clojure,https://github.com/cjfrisz/clojure-tco
 883,mesh,173,7,1,22/04/2014,20/01/2019,120.00 KB,A toolkit for Responsive Web Typography,Clojure,https://github.com/facjure/mesh
-884,cake,173,12,0,21/05/2010,23/08/2012,3.68 MB,A tasty build tool for Clojure.,Clojure,https://github.com/ninjudd/cake
-885,igoki,173,13,50,25/08/2015,20/07/2023,17.44 MB,Clojure Go Kifu recorder and OGS player,Clojure,https://github.com/CmdrDats/igoki
-886,castra,173,25,10,06/06/2013,24/12/2020,1.14 MB,HTTP remote procedure call handler for Clojure.,Clojure,https://github.com/hoplon/castra
-887,jme-clj,172,11,3,15/12/2020,12/09/2024,78.88 MB,"A Clojure 3D Game Engine (Wrapper), Powered by jMonkeyEngine",Clojure,https://github.com/ertugrulcetin/jme-clj
-888,shadow-cljs-tailwindcss,172,19,8,15/03/2021,23/11/2026,1.11 MB,shadow-cljs + tailwindcss,Clojure,https://github.com/jacekschae/shadow-cljs-tailwindcss
-889,arachne-core,172,13,4,07/07/2016,26/10/2018,273.00 KB,The core module for the Arachne web framework,Clojure,https://github.com/arachne-framework/arachne-core
+884,igoki,173,13,50,25/08/2015,20/07/2023,17.44 MB,Clojure Go Kifu recorder and OGS player,Clojure,https://github.com/CmdrDats/igoki
+885,castra,173,25,10,06/06/2013,24/12/2020,1.14 MB,HTTP remote procedure call handler for Clojure.,Clojure,https://github.com/hoplon/castra
+886,jme-clj,172,11,3,15/12/2020,12/09/2024,78.88 MB,"A Clojure 3D Game Engine (Wrapper), Powered by jMonkeyEngine",Clojure,https://github.com/ertugrulcetin/jme-clj
+887,shadow-cljs-tailwindcss,172,19,9,15/03/2021,01/12/2026,1.19 MB,shadow-cljs + tailwindcss,Clojure,https://github.com/jacekschae/shadow-cljs-tailwindcss
+888,arachne-core,172,13,4,07/07/2016,26/10/2018,273.00 KB,The core module for the Arachne web framework,Clojure,https://github.com/arachne-framework/arachne-core
+889,cake,172,12,0,21/05/2010,23/08/2012,3.68 MB,A tasty build tool for Clojure.,Clojure,https://github.com/ninjudd/cake
 890,dumdom,171,10,12,30/05/2018,23/08/2024,468.00 KB,Efficiently render and re-render immutable data,Clojure,https://github.com/cjohansen/dumdom
 891,clj-antlr,171,33,5,26/04/2013,07/02/2025,107.00 KB,Clojure bindings for the ANTLR 4 parser,Clojure,https://github.com/aphyr/clj-antlr
 892,async-webinar,171,15,3,19/08/2014,16/07/2024,16.00 KB,Repository for the front end core.async webinar,Clojure,https://github.com/cognitect/async-webinar
@@ -903,75 +903,75 @@ Ranking,Project Name,Stars,Forks,Open Issues,Created At,Last Commit,Size,Descrip
 902,cljs-noderepl,168,21,5,04/11/2012,21/09/2014,293.00 KB,A ClojureScript REPL running on Node.JS,Clojure,https://github.com/bodil/cljs-noderepl
 903,om-sync,168,11,4,12/02/2014,21/03/2015,350.00 KB,A reusable Om component for keeping local application state in sync with server application state,Clojure,https://github.com/swannodette/om-sync
 904,rustly,168,1,0,29/05/2019,22/03/2020,18.00 KB,A Clojure to Rust transpiler,Clojure,https://github.com/timothypratley/rustly
-905,reforms,168,7,4,17/06/2015,08/02/2017,6.21 MB,"Beautiful Bootstrap 3 forms for Om, Reagent and Rum.",Clojure,https://github.com/bilus/reforms
-906,nasus,168,6,5,04/03/2019,28/12/2021,86.00 KB,Zero-configuration command-line async HTTP files server in Clojure. Like Python's SimpleHTTPServer but scalable.,Clojure,https://github.com/kachayev/nasus
-907,functional-composition,168,32,1,07/10/2012,15/09/2024,316.00 KB,"A live-coding presentation on music theory and Bach's ""Canone alla Quarta"".",Clojure,https://github.com/ctford/functional-composition
-908,solar-system-of-js,167,6,1,24/03/2015,28/07/2015,1.82 MB,Visualize the languages on the JS platform,Clojure,https://github.com/shaunlebron/solar-system-of-js
-909,propaganda,167,16,1,24/06/2013,12/03/2014,866.00 KB,A propagator library for Clojure,Clojure,https://github.com/tgk/propaganda
-910,swarmiji,167,9,2,25/03/2009,18/11/2011,6.25 MB,A distributed computing system that helps writing and running Clojure code in parallel - across cores and processors,Clojure,https://github.com/amitrathore/swarmiji
-911,zmq-async,167,13,3,22/07/2013,23/11/2014,563.00 KB,Threadsafe Clojure core.async interface to ZeroMQ,Clojure,https://github.com/lynaghk/zmq-async
-912,feynman_OS,167,6,2,20/12/2023,17/03/2024,22.01 MB,这是@howie.serious 的《费曼学习法》在笔记落地环节的示范项目。请直接通过网站体验效果。体验后有兴趣，则通过RELEASES 下载 logseq 模板。,Clojure,https://github.com/howie-serious/feynman_OS
-913,tracks,166,3,1,04/10/2016,30/09/2019,147.00 KB,Programming with shapes,Clojure,https://github.com/escherize/tracks
-914,chassis,166,2,0,27/01/2024,28/06/2026,872.00 KB,Fast HTML5 templating in Clojure,Clojure,https://github.com/onionpancakes/chassis
+905,feynman_OS,168,6,2,20/12/2023,17/03/2024,22.01 MB,这是@howie.serious 的《费曼学习法》在笔记落地环节的示范项目。请直接通过网站体验效果。体验后有兴趣，则通过RELEASES 下载 logseq 模板。,Clojure,https://github.com/howie-serious/feynman_OS
+906,reforms,168,7,4,17/06/2015,08/02/2017,6.21 MB,"Beautiful Bootstrap 3 forms for Om, Reagent and Rum.",Clojure,https://github.com/bilus/reforms
+907,nasus,168,6,5,04/03/2019,28/12/2021,86.00 KB,Zero-configuration command-line async HTTP files server in Clojure. Like Python's SimpleHTTPServer but scalable.,Clojure,https://github.com/kachayev/nasus
+908,functional-composition,168,32,1,07/10/2012,15/09/2024,316.00 KB,"A live-coding presentation on music theory and Bach's ""Canone alla Quarta"".",Clojure,https://github.com/ctford/functional-composition
+909,solar-system-of-js,167,6,1,24/03/2015,28/07/2015,1.82 MB,Visualize the languages on the JS platform,Clojure,https://github.com/shaunlebron/solar-system-of-js
+910,propaganda,167,16,1,24/06/2013,12/03/2014,866.00 KB,A propagator library for Clojure,Clojure,https://github.com/tgk/propaganda
+911,swarmiji,167,9,2,25/03/2009,18/11/2011,6.25 MB,A distributed computing system that helps writing and running Clojure code in parallel - across cores and processors,Clojure,https://github.com/amitrathore/swarmiji
+912,zmq-async,167,13,3,22/07/2013,23/11/2014,563.00 KB,Threadsafe Clojure core.async interface to ZeroMQ,Clojure,https://github.com/lynaghk/zmq-async
+913,chassis,167,3,0,27/01/2024,28/06/2026,872.00 KB,Fast HTML5 templating in Clojure,Clojure,https://github.com/onionpancakes/chassis
+914,tracks,166,3,1,04/10/2016,30/09/2019,147.00 KB,Programming with shapes,Clojure,https://github.com/escherize/tracks
 915,intension,166,8,0,07/01/2016,03/03/2017,14.00 KB,Query nested maps/vectors with Datalog,Clojure,https://github.com/alandipert/intension
 916,clojurescript.test,165,32,1,27/02/2013,25/11/2015,975.00 KB,A maximal port of `clojure.test` to ClojureScript. DEPRECATED,Clojure,https://github.com/cemerick/clojurescript.test
-917,macrovich,165,6,7,15/12/2016,13/07/2023,17.00 KB,"A set of three macros to ease writing `*.cljc` supporting Clojure, Clojurescript and self-hosted Clojurescript.",Clojure,https://github.com/cgrand/macrovich
-918,json-html,165,15,0,20/03/2014,30/05/2020,58.00 KB,Provide EDN/JSON and get a DOM node with a human representation of the data,Clojure,https://github.com/yogthos/json-html
-919,digest,165,17,3,28/03/2012,28/07/2023,771.00 KB,"Digest algorithms (md5, sha1 ...) for Clojure",Clojure,https://github.com/clj-commons/digest
-920,ring-middleware-format,165,48,9,15/08/2011,27/04/2022,283.00 KB,Ring middleware for parsing parameters and emitting responses in JSON or other formats,Clojure,https://github.com/ngrunwald/ring-middleware-format
-921,k8s-api,165,15,10,19/12/2019,06/10/2026,1018.00 KB,"Kubernetes client, data driven",Clojure,https://github.com/nubank/k8s-api
-922,skream,165,9,3,19/05/2014,15/10/2026,73.00 KB,Skream is a high-performance time-series library with memory-footprint guarantees.,Clojure,https://github.com/someben/skream
-923,deps-deploy,165,35,16,04/11/2018,02/09/2026,76.00 KB,deploy your stuff ,Clojure,https://github.com/slipset/deps-deploy
-924,special,164,7,2,11/12/2016,21/09/2018,19.00 KB,Special (Conditions).  A condition system for Clojure,Clojure,https://github.com/clojureman/special
-925,clojisr,164,13,25,12/06/2019,19/10/2026,3.17 MB,Clojure speaks statistics - a bridge between Clojure to R,Clojure,https://github.com/scicloj/clojisr
-926,clj-processing,164,12,1,08/09/2008,18/03/2012,635.00 KB,A wrapper for Processing in Clojure.,Clojure,https://github.com/rosado/clj-processing
-927,clojure-linq-examples,164,10,1,29/10/2013,13/02/2020,146.00 KB,C#'s 101 LINQ Samples translated to Clojure ,Clojure,https://github.com/mythz/clojure-linq-examples
+917,clojure-linq-examples,165,10,1,29/10/2013,13/02/2020,146.00 KB,C#'s 101 LINQ Samples translated to Clojure ,Clojure,https://github.com/mythz/clojure-linq-examples
+918,macrovich,165,6,7,15/12/2016,13/07/2023,17.00 KB,"A set of three macros to ease writing `*.cljc` supporting Clojure, Clojurescript and self-hosted Clojurescript.",Clojure,https://github.com/cgrand/macrovich
+919,json-html,165,15,0,20/03/2014,30/05/2020,58.00 KB,Provide EDN/JSON and get a DOM node with a human representation of the data,Clojure,https://github.com/yogthos/json-html
+920,digest,165,17,3,28/03/2012,28/07/2023,771.00 KB,"Digest algorithms (md5, sha1 ...) for Clojure",Clojure,https://github.com/clj-commons/digest
+921,ring-middleware-format,165,48,9,15/08/2011,27/04/2022,283.00 KB,Ring middleware for parsing parameters and emitting responses in JSON or other formats,Clojure,https://github.com/ngrunwald/ring-middleware-format
+922,k8s-api,165,15,10,19/12/2019,06/10/2026,1018.00 KB,"Kubernetes client, data driven",Clojure,https://github.com/nubank/k8s-api
+923,skream,165,9,3,19/05/2014,15/10/2026,73.00 KB,Skream is a high-performance time-series library with memory-footprint guarantees.,Clojure,https://github.com/someben/skream
+924,deps-deploy,165,35,16,04/11/2018,02/09/2026,76.00 KB,deploy your stuff ,Clojure,https://github.com/slipset/deps-deploy
+925,special,164,7,2,11/12/2016,21/09/2018,19.00 KB,Special (Conditions).  A condition system for Clojure,Clojure,https://github.com/clojureman/special
+926,clojisr,164,13,25,12/06/2019,19/10/2026,3.17 MB,Clojure speaks statistics - a bridge between Clojure to R,Clojure,https://github.com/scicloj/clojisr
+927,clj-processing,164,12,1,08/09/2008,18/03/2012,635.00 KB,A wrapper for Processing in Clojure.,Clojure,https://github.com/rosado/clj-processing
 928,matchure,163,8,8,25/04/2010,29/11/2011,813.00 KB,"Powerful, idiomatic pattern matching for clojure",Clojure,https://github.com/dcolthorp/matchure
 929,cljplot,163,7,12,28/03/2019,25/09/2024,70.84 MB,JVM Clojure charting library,Clojure,https://github.com/generateme/cljplot
 930,zookeeper-clj,163,23,20,25/10/2011,15/11/2024,134.00 KB,A Clojure DSL for Apache ZooKeeper,Clojure,https://github.com/liebke/zookeeper-clj
 931,postagga,163,15,12,10/03/2017,15/12/2020,18.08 MB,A Library to parse natural language in pure Clojure and ClojureScript,Clojure,https://github.com/turbopape/postagga
 932,money,163,18,1,11/03/2012,05/08/2025,177.00 KB,A Clojure library that deals with monetary values and currencies. Built on top of Joda Money.,Clojure,https://github.com/clojurewerkz/money
-933,cljs-bootstrap,163,17,3,16/06/2015,27/07/2015,604.00 KB,ClojureScript compiling ClojureScript,Clojure,https://github.com/swannodette/cljs-bootstrap
-934,pg2,163,7,9,30/12/2023,25/11/2026,2.64 MB,A fast PostgreSQL driver for Clojure,Clojure,https://github.com/igrishaev/pg2
-935,release-on-push-action,162,53,20,26/10/2019,23/07/2024,100.00 KB,Github Action to create a git tag + release when pushed to master,Clojure,https://github.com/rymndhng/release-on-push-action
-936,test.generative,162,15,0,23/04/2011,05/01/2026,351.00 KB,Generative test runner,Clojure,https://github.com/clojure/test.generative
-937,clj-postgresql,162,18,9,26/03/2014,07/03/2025,111.00 KB,PostgreSQL helpers for Clojure projects,Clojure,https://github.com/remodoy/clj-postgresql
+933,clj-postgresql,163,18,9,26/03/2014,07/03/2025,111.00 KB,PostgreSQL helpers for Clojure projects,Clojure,https://github.com/remodoy/clj-postgresql
+934,cljs-bootstrap,163,17,3,16/06/2015,27/07/2015,604.00 KB,ClojureScript compiling ClojureScript,Clojure,https://github.com/swannodette/cljs-bootstrap
+935,pg2,163,7,5,30/12/2023,02/12/2026,2.66 MB,A fast PostgreSQL driver for Clojure,Clojure,https://github.com/igrishaev/pg2
+936,release-on-push-action,162,53,20,26/10/2019,23/07/2024,100.00 KB,Github Action to create a git tag + release when pushed to master,Clojure,https://github.com/rymndhng/release-on-push-action
+937,test.generative,162,15,0,23/04/2011,05/01/2026,351.00 KB,Generative test runner,Clojure,https://github.com/clojure/test.generative
 938,clj-record,161,21,0,27/12/2008,27/11/2012,11.99 MB,DEPRECATED: A pseudo-port of ActiveRecord to the Clojure programming language,Clojure,https://github.com/duelinmarkers/clj-record
 939,re-pressed,161,14,0,15/04/2018,01/08/2023,8.07 MB,re-pressed is a clojurescript library that handles keyboard events for re-frame applications.,Clojure,https://github.com/gadfly361/re-pressed
 940,aristotle,161,22,7,01/11/2017,27/01/2025,156.00 KB,"RDF, SPARQL and OWL for Clojure",Clojure,https://github.com/arachne-framework/aristotle
 941,jsx-to-clojurescript,161,11,1,10/05/2016,08/02/2018,145.00 KB,Command and library to convert JSX snippets to Om/Reagent/Rum or other Clojurescript-style format.,Clojure,https://github.com/madvas/jsx-to-clojurescript
 942,system-viz,161,7,2,10/12/2015,10/12/2019,265.00 KB,Graphviz visualization of a component system,Clojure,https://github.com/walmartlabs/system-viz
-943,lazytest,161,16,1,22/02/2010,07/04/2013,2.10 MB,(archived) New test framework for Clojure,Clojure,https://github.com/stuartsierra/lazytest
-944,matchbox,161,17,11,15/02/2015,05/09/2026,391.00 KB,Firebase client for Clojure(Script),Clojure,https://github.com/crisptrutski/matchbox
-945,datascript-chat,160,21,0,28/08/2014,25/01/2016,1.78 MB,Sample SPA using DataScript and core.async,Clojure,https://github.com/tonsky/datascript-chat
-946,org-html-slideshow,160,39,7,28/12/2011,28/10/2020,659.00 KB,JavaScript presentation slides generated from Emacs org-mode,Clojure,https://github.com/relevance/org-html-slideshow
-947,core.unify,160,8,1,12/10/2010,21/05/2026,175.00 KB,Unification library,Clojure,https://github.com/clojure/core.unify
-948,caves,160,21,0,07/07/2012,13/10/2012,173.00 KB,The code for my Caves of Clojure series of blog posts.,Clojure,https://github.com/sjl/caves
-949,less-awful-ssl,160,26,3,30/05/2013,27/04/2026,31.00 KB,"Sssh no tears, only TLS now. For Clojure.",Clojure,https://github.com/aphyr/less-awful-ssl
-950,whidbey,160,10,0,09/05/2014,07/01/2023,145.00 KB,nREPL middleware to pretty-print colored values,Clojure,https://github.com/greglook/whidbey
-951,pulse,159,6,14,09/02/2011,10/11/2014,1.73 MB,DEPRECATED: Real-time Heroku operations dashboard,Clojure,https://github.com/heroku/pulse
-952,clj-wasm,159,4,0,21/11/2019,24/11/2019,9.00 KB,Clojure-flavored WASM's text format,Clojure,https://github.com/roman01la/clj-wasm
-953,datomic-tutorial,159,10,0,14/03/2017,27/03/2017,150.00 KB,,Clojure,https://github.com/ftravers/datomic-tutorial
-954,re-frame-flow,159,3,0,08/05/2021,18/05/2021,1.05 MB,Graph based visualization tool for re-frame event chains,Clojure,https://github.com/ertugrulcetin/re-frame-flow
-955,wah,159,7,0,12/05/2017,28/07/2019,41.00 KB,a slightly higher-level language superset of webassembly,Clojure,https://github.com/tmcw/wah
-956,SICP-Clojure,158,19,0,25/11/2012,22/08/2015,152.00 KB,"Solutions to the SICP exercises, in Clojure.",Clojure,https://github.com/gregsexton/SICP-Clojure
-957,excel-clj,158,10,5,17/04/2019,23/11/2025,989.00 KB,"Write Excel docs & PDFs with Clojure data, from higher level abstractions (tree, table) or via a manual grid specification.",Clojure,https://github.com/matthewdowney/excel-clj
-958,boot-new,158,42,2,31/12/2015,27/06/2019,85.00 KB,Generate new projects based on Boot Templates and/or Leiningen Templates!,Clojure,https://github.com/boot-clj/boot-new
-959,ring-oauth2,158,41,12,05/07/2017,08/07/2024,84.00 KB,OAuth 2.0 client middleware for Ring,Clojure,https://github.com/weavejester/ring-oauth2
-960,om-i,158,3,2,28/02/2015,05/09/2015,220.00 KB,Instrumentation helpers for Om applications,Clojure,https://github.com/PrecursorApp/om-i
+943,hyper,161,14,1,16/02/2026,02/12/2026,2.17 MB,Reactive server-rendered web framework for Clojure,Clojure,https://github.com/dynamic-alpha/hyper
+944,lazytest,161,16,1,22/02/2010,07/04/2013,2.10 MB,(archived) New test framework for Clojure,Clojure,https://github.com/stuartsierra/lazytest
+945,matchbox,161,17,11,15/02/2015,05/09/2026,391.00 KB,Firebase client for Clojure(Script),Clojure,https://github.com/crisptrutski/matchbox
+946,datascript-chat,160,21,0,28/08/2014,25/01/2016,1.78 MB,Sample SPA using DataScript and core.async,Clojure,https://github.com/tonsky/datascript-chat
+947,org-html-slideshow,160,39,7,28/12/2011,28/10/2020,659.00 KB,JavaScript presentation slides generated from Emacs org-mode,Clojure,https://github.com/relevance/org-html-slideshow
+948,core.unify,160,8,1,12/10/2010,21/05/2026,175.00 KB,Unification library,Clojure,https://github.com/clojure/core.unify
+949,caves,160,21,0,07/07/2012,13/10/2012,173.00 KB,The code for my Caves of Clojure series of blog posts.,Clojure,https://github.com/sjl/caves
+950,less-awful-ssl,160,26,3,30/05/2013,27/04/2026,31.00 KB,"Sssh no tears, only TLS now. For Clojure.",Clojure,https://github.com/aphyr/less-awful-ssl
+951,whidbey,160,10,0,09/05/2014,07/01/2023,145.00 KB,nREPL middleware to pretty-print colored values,Clojure,https://github.com/greglook/whidbey
+952,pulse,159,6,14,09/02/2011,10/11/2014,1.73 MB,DEPRECATED: Real-time Heroku operations dashboard,Clojure,https://github.com/heroku/pulse
+953,clj-wasm,159,4,0,21/11/2019,24/11/2019,9.00 KB,Clojure-flavored WASM's text format,Clojure,https://github.com/roman01la/clj-wasm
+954,datomic-tutorial,159,10,0,14/03/2017,27/03/2017,150.00 KB,,Clojure,https://github.com/ftravers/datomic-tutorial
+955,re-frame-flow,159,3,0,08/05/2021,18/05/2021,1.05 MB,Graph based visualization tool for re-frame event chains,Clojure,https://github.com/ertugrulcetin/re-frame-flow
+956,wah,159,7,0,12/05/2017,28/07/2019,41.00 KB,a slightly higher-level language superset of webassembly,Clojure,https://github.com/tmcw/wah
+957,SICP-Clojure,158,19,0,25/11/2012,22/08/2015,152.00 KB,"Solutions to the SICP exercises, in Clojure.",Clojure,https://github.com/gregsexton/SICP-Clojure
+958,excel-clj,158,10,5,17/04/2019,23/11/2025,989.00 KB,"Write Excel docs & PDFs with Clojure data, from higher level abstractions (tree, table) or via a manual grid specification.",Clojure,https://github.com/matthewdowney/excel-clj
+959,boot-new,158,42,2,31/12/2015,27/06/2019,85.00 KB,Generate new projects based on Boot Templates and/or Leiningen Templates!,Clojure,https://github.com/boot-clj/boot-new
+960,ring-oauth2,158,41,12,05/07/2017,08/07/2024,84.00 KB,OAuth 2.0 client middleware for Ring,Clojure,https://github.com/weavejester/ring-oauth2
 961,testcontainers-clj,158,18,12,04/06/2020,30/04/2024,150.00 KB,Control Docker containers from your test lifecycle for Clojure integration tests.,Clojure,https://github.com/testcontainers/testcontainers-clj
 962,Postmortem,158,1,2,09/11/2018,10/12/2024,210.00 KB,A simple debug library for Clojure(Script) that features data-oriented logging and tracing,Clojure,https://github.com/athos/Postmortem
-963,mranderson,157,15,5,24/08/2014,10/09/2026,392.00 KB,Dependency inlining and shadowing,Clojure,https://github.com/benedekfazekas/mranderson
-964,voluble,157,9,11,23/02/2020,18/09/2023,114.00 KB,"Intelligent data generator for Apache Kafka. Generates streams of realistic data with support for cross-topic relationships, tombstoning, configurable rates, and more.",Clojure,https://github.com/MichaelDrogalis/voluble
-965,buddy-core,157,47,10,27/12/2014,18/04/2026,816.00 KB,Cryptographic api for Clojure,Clojure,https://github.com/funcool/buddy-core
-966,powderkeg,157,22,14,02/12/2016,22/09/2018,2.71 MB,Live-coding the cluster!,Clojure,https://github.com/HCADatalab/powderkeg
-967,hyper,157,13,1,16/02/2026,26/11/2026,1.90 MB,Reactive server-rendered web framework for Clojure,Clojure,https://github.com/dynamic-alpha/hyper
-968,reaver,156,14,0,09/12/2014,16/01/2025,25.00 KB,A Clojure library for extracting data from HTML.,Clojure,https://github.com/mischov/reaver
-969,pattern,156,5,1,07/05/2021,17/06/2026,846.00 KB,Pattern is an extensible combinator-based pattern match and substitution library. It's amazingly powerful.,Clojure,https://github.com/pangloss/pattern
+963,pattern,157,5,1,07/05/2021,17/06/2026,846.00 KB,Pattern is an extensible combinator-based pattern match and substitution library. It's amazingly powerful.,Clojure,https://github.com/pangloss/pattern
+964,mranderson,157,15,5,24/08/2014,10/09/2026,392.00 KB,Dependency inlining and shadowing,Clojure,https://github.com/benedekfazekas/mranderson
+965,voluble,157,9,11,23/02/2020,18/09/2023,114.00 KB,"Intelligent data generator for Apache Kafka. Generates streams of realistic data with support for cross-topic relationships, tombstoning, configurable rates, and more.",Clojure,https://github.com/MichaelDrogalis/voluble
+966,buddy-core,157,47,10,27/12/2014,18/04/2026,816.00 KB,Cryptographic api for Clojure,Clojure,https://github.com/funcool/buddy-core
+967,om-i,157,3,2,28/02/2015,05/09/2015,220.00 KB,Instrumentation helpers for Om applications,Clojure,https://github.com/PrecursorApp/om-i
+968,powderkeg,157,22,14,02/12/2016,22/09/2018,2.71 MB,Live-coding the cluster!,Clojure,https://github.com/HCADatalab/powderkeg
+969,reaver,156,14,0,09/12/2014,16/01/2025,25.00 KB,A Clojure library for extracting data from HTML.,Clojure,https://github.com/mischov/reaver
 970,keycloak-clojure,156,28,7,13/12/2017,27/01/2025,11.59 MB,A Clojure library helping the integration of Keycloak with a Clojure Application + a sample SPA Client and API Server demonstrating the Keycloak integration,Clojure,https://github.com/jgrodziski/keycloak-clojure
 971,trikl,156,8,1,12/11/2018,15/11/2022,227.00 KB,Terminal UI library for Clojure,Clojure,https://github.com/lambdaisland/trikl
-972,swank-clojure,156,96,6,04/04/2008,08/09/2016,742.00 KB,Swank/slime support for clojure,Clojure,https://github.com/jochu/swank-clojure
-973,reagent-figwheel,156,9,0,21/10/2014,26/06/2018,102.00 KB,"Leiningen template for Reagent applications in Clojurescript with Figwheel. Optionally includes secretary, cljs.test, garden, less, cider, devcards, cljs-devtools, re-risk",Clojure,https://github.com/gadfly361/reagent-figwheel
+972,reagent-figwheel,156,9,0,21/10/2014,26/06/2018,102.00 KB,"Leiningen template for Reagent applications in Clojurescript with Figwheel. Optionally includes secretary, cljs.test, garden, less, cider, devcards, cljs-devtools, re-risk",Clojure,https://github.com/gadfly361/reagent-figwheel
+973,tempel,156,4,5,16/03/2023,03/12/2026,348.00 KB,Data security framework for Clojure,Clojure,https://github.com/taoensso/tempel
 974,paren-soup,156,14,6,23/07/2015,22/12/2020,15.88 MB,A browser-based editor for ClojureScript,Clojure,https://github.com/oakes/paren-soup
 975,graal-build-time,156,6,1,09/09/2021,07/09/2026,164.00 KB,Initialize Clojure classes at build time with GraalVM native-image,Clojure,https://github.com/clj-easy/graal-build-time
 976,ring-http-response,156,24,3,07/02/2014,16/02/2025,195.00 KB,Handling HTTP Statuses with Clojure(Script),Clojure,https://github.com/metosin/ring-http-response
@@ -979,14 +979,14 @@ Ranking,Project Name,Stars,Forks,Open Issues,Created At,Last Commit,Size,Descrip
 978,clatrix,156,27,14,26/04/2012,11/09/2016,925.00 KB,"A stupid name for a smart matrix library, because who doesn't love smart matrices?",Clojure,https://github.com/tel/clatrix
 979,lein-bin,155,19,10,14/11/2011,11/01/2018,152.00 KB,Standalone console executables for your project.,Clojure,https://github.com/Raynes/lein-bin
 980,full.async,155,8,2,20/02/2015,31/01/2020,629.00 KB,Extensions and helpers for core.async.,Clojure,https://github.com/fullcontact/full.async
-981,tempel,155,4,5,16/03/2023,21/11/2026,343.00 KB,Data security framework for Clojure,Clojure,https://github.com/taoensso/tempel
+981,swank-clojure,155,96,6,04/04/2008,08/09/2016,742.00 KB,Swank/slime support for clojure,Clojure,https://github.com/jochu/swank-clojure
 982,grimoire,155,39,35,01/07/2014,20/11/2018,13.77 MB,Community documentation of Clojure,Clojure,https://github.com/clojure-grimoire/grimoire
 983,vijual,155,29,6,20/01/2010,11/07/2017,550.00 KB,Graph Layout Library For Clojure,Clojure,https://github.com/drcode/vijual
 984,clojure-hadoop,155,38,0,28/07/2009,06/03/2012,210.00 KB,Library to aid writing Hadoop jobs in Clojure.,Clojure,https://github.com/stuartsierra/clojure-hadoop
 985,comportex,155,26,6,29/03/2014,23/09/2016,1.47 MB,Hierarchical Temporal Memory in Clojure,Clojure,https://github.com/htm-community/comportex
 986,compact-uuids,155,5,0,21/11/2017,27/11/2024,19.00 KB,Compact 26-char URL-safe representation of UUIDs,Clojure,https://github.com/tonsky/compact-uuids
 987,bridge,155,9,0,17/02/2018,06/02/2019,205.00 KB,A ClojureBridge event registration system - see readme for blog posts,Clojure,https://github.com/robert-stuttaford/bridge
-988,uclj,154,1,6,21/12/2021,17/11/2026,111.00 KB,"Small, quick, native Clojure interpreter",Clojure,https://github.com/erdos/uclj
+988,uclj,154,1,6,21/12/2021,01/12/2026,114.00 KB,"Small, quick, native Clojure interpreter",Clojure,https://github.com/erdos/uclj
 989,parens-of-the-dead,154,8,0,17/08/2015,18/08/2019,1.04 MB,A series of zombie-themed games written with Clojure and ClojureScript.,Clojure,https://github.com/magnars/parens-of-the-dead
 990,http-client,154,18,0,29/12/2022,25/10/2026,201.00 KB,HTTP client for Clojure and Babashka built on java.net.http,Clojure,https://github.com/babashka/http-client
 991,clj-logging-config,154,23,7,13/07/2011,15/01/2020,115.00 KB,Easy logging configuration for Clojure.,Clojure,https://github.com/malcolmsparks/clj-logging-config

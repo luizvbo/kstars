@@ -1,11 +1,11 @@
 Ranking,Project Name,Stars,Forks,Open Issues,Created At,Last Commit,Size,Description,Language,Repo URL
-1,awesome-go,196179,13776,106,06/07/2014,27/11/2026,13.21 MB,"A curated list of awesome Go frameworks, libraries and software",Go,https://github.com/avelino/awesome-go
-2,ollama,188241,19219,4783,26/06/2023,26/11/2026,95.91 MB,"Get up and running with Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models.",Go,https://github.com/ollama/ollama
-3,go,140161,20161,9954,19/08/2014,26/11/2026,467.64 MB,The Go programming language,Go,https://github.com/golang/go
-4,kubernetes,129382,45070,3233,06/06/2014,26/11/2026,1.50 GB,Production-Grade Container Scheduling and Management,Go,https://github.com/kubernetes/kubernetes
-5,caveman,123091,7201,114,04/04/2026,26/11/2026,22.67 MB,"why use many token when few token do trick. Skill + local proxy for coding agents: shorter answers, smaller tool output, every original recoverable.",Go,https://github.com/JuliusBrussee/caveman
-6,TypeScript,111919,14573,5310,17/06/2014,26/11/2026,2.80 GB,TypeScript is a superset of JavaScript that compiles to clean JavaScript output.,Go,https://github.com/microsoft/TypeScript
-7,frp,110822,15333,52,21/12/2015,10/11/2026,32.42 MB,A fast reverse proxy to help you expose a local server behind a NAT or firewall to the internet.,Go,https://github.com/fatedier/frp
-8,ragflow,94775,11416,1313,12/12/2023,26/11/2026,196.87 MB,RAGFlow is an agent-native database: a Retrieval-Augmented Generation (RAG) engine that grew into context infrastructure.,Go,https://github.com/infiniflow/ragflow
-9,syncthing,90885,5611,404,26/11/2013,26/11/2026,125.02 MB,Open Source Continuous File Synchronization,Go,https://github.com/syncthing/syncthing
-10,hugo,90577,8552,224,04/07/2013,26/11/2026,150.03 MB,The world’s fastest framework for building websites.,Go,https://github.com/gohugoio/hugo
+1,awesome-go,197413,13811,95,06/07/2014,03/12/2026,13.05 MB,"A curated list of awesome Go frameworks, libraries and software",Go,https://github.com/avelino/awesome-go
+2,ollama,189023,19374,4934,26/06/2023,04/12/2026,96.46 MB,"Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models.",Go,https://github.com/ollama/ollama
+3,go,139742,20093,9982,19/08/2014,04/12/2026,470.19 MB,The Go programming language,Go,https://github.com/golang/go
+4,kubernetes,129196,45050,3342,06/06/2014,03/12/2026,1.50 GB,Production-Grade Container Scheduling and Management,Go,https://github.com/kubernetes/kubernetes
+5,caveman,124721,7306,146,04/04/2026,01/12/2026,25.05 MB,"why use many token when few token do trick. Skill + local proxy for coding agents: shorter answers, smaller tool output, every original recoverable.",Go,https://github.com/JuliusBrussee/caveman
+6,TypeScript,111994,14519,5279,17/06/2014,03/12/2026,2.80 GB,TypeScript is a superset of JavaScript that compiles to clean JavaScript output.,Go,https://github.com/microsoft/TypeScript
+7,frp,110988,15344,49,21/12/2015,01/12/2026,32.46 MB,A fast reverse proxy to help you expose a local server behind a NAT or firewall to the internet.,Go,https://github.com/fatedier/frp
+8,ragflow,95117,11501,1375,12/12/2023,03/12/2026,199.17 MB,RAGFlow is an agent-native database: a Retrieval-Augmented Generation (RAG) engine that grew into context infrastructure.,Go,https://github.com/infiniflow/ragflow
+9,syncthing,91244,5640,414,26/11/2013,01/12/2026,124.64 MB,Open Source Continuous File Synchronization,Go,https://github.com/syncthing/syncthing
+10,hugo,90636,8577,224,04/07/2013,03/12/2026,150.20 MB,The world’s fastest framework for building websites.,Go,https://github.com/gohugoio/hugo
